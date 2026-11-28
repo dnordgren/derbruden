@@ -196,6 +196,7 @@ nav,
 main,
 .owner-logo-header,
 .sponsor-ribbon,
+.news-banner,
 .table-container,
 .viz-chart,
 .owner-viz {
@@ -275,6 +276,33 @@ main,
 .sponsor-ribbon a {
   text-decoration: underline;
   text-decoration-color: var(--line);
+}
+
+/* News banner (home page) */
+
+.news-banner {
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+}
+
+.news-banner p {
+  margin: 0;
+}
+
+.news-banner-label {
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--accent);
+  margin-right: 8px;
+}
+
+.news-banner a {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 2px;
 }
 
 /* Nav ticker */

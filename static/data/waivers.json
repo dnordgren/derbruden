@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-01T04:18:14.848Z",
+  "updated": "2026-12-02T12:01:56.537Z",
   "order": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
       "owner": "JH",
       "name": "ORACLE AI",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "moves": 7
     },
@@ -18,93 +18,136 @@
       "teamId": 11,
       "owner": "IK",
       "name": "Olave Garden Breadsticks",
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
-      "ties": 0,
-      "moves": 12
-    },
-    {
-      "rank": 3,
-      "teamId": 7,
-      "owner": "CR",
-      "name": "Apes Together Strong",
-      "wins": 8,
-      "losses": 3,
       "ties": 0,
       "moves": 11
     },
     {
-      "rank": 4,
+      "rank": 3,
       "teamId": 10,
       "owner": "ZS",
       "name": "Tomato Toes",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "moves": 24
     },
     {
-      "rank": 5,
-      "teamId": 2,
-      "owner": "DM",
-      "name": "Cracked Unc",
-      "wins": 8,
-      "losses": 3,
-      "ties": 0,
-      "moves": 21
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "teamId": 4,
       "owner": "AN",
       "name": "El Fusilado",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "moves": 14
     },
     {
-      "rank": 7,
-      "teamId": 9,
-      "owner": "JO",
-      "name": "Adam's Revenge",
-      "wins": 8,
-      "losses": 3,
-      "ties": 0,
-      "moves": 13
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "teamId": 1,
       "owner": "GM",
       "name": "Big Bawls Wub",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "moves": 17
     },
     {
-      "rank": 9,
+      "rank": 6,
       "teamId": 8,
       "owner": "DN",
       "name": "Washington Redskins",
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "moves": 20
     },
     {
-      "rank": 10,
+      "rank": 7,
       "teamId": 5,
       "owner": "AR",
       "name": "Give 'er The Beans ",
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 0,
       "moves": 11
+    },
+    {
+      "rank": 8,
+      "teamId": 7,
+      "owner": "CR",
+      "name": "Apes Together Strong",
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "moves": 11
+    },
+    {
+      "rank": 9,
+      "teamId": 2,
+      "owner": "DM",
+      "name": "Cracked Unc",
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "moves": 22
+    },
+    {
+      "rank": 10,
+      "teamId": 9,
+      "owner": "JO",
+      "name": "Adam's Revenge",
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "moves": 13
     }
   ],
   "moves": [
+    {
+      "id": "336e8d67-a0ff-4a96-b196-cd10dddb9cd9",
+      "date": "2026-12-02T08:53:17.889Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Cam Ward"
+      ],
+      "drops": [
+        "Brandon Aiyuk"
+      ],
+      "bid": null
+    },
+    {
+      "id": "f988d5a7-e46b-42b5-8782-beaa88dca431",
+      "date": "2026-12-02T08:53:17.889Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Joe Milton III"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "dd20d5ad-eb64-4e9e-8081-db89d41f9dd4",
+      "date": "2026-12-02T08:53:17.888Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "Green Bay Packers D/ST"
+      ],
+      "drops": [
+        "Woody Marks"
+      ],
+      "bid": null
+    },
     {
       "id": "819964ee-7aab-4eb7-9209-57eca02049f5",
       "date": "2026-11-26T04:40:10.820Z",
@@ -2243,49 +2286,6 @@
       ],
       "drops": [
         "Kaelon Black"
-      ],
-      "bid": null
-    },
-    {
-      "id": "3ef7cb77-f938-4a49-ba05-b2ad6dd9441f",
-      "date": "2026-09-30T07:00:10.987Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 11,
-      "owner": "IK",
-      "adds": [
-        "Spencer Shrader"
-      ],
-      "drops": [
-        "Jake Bates"
-      ],
-      "bid": null
-    },
-    {
-      "id": "5c9ed301-4f8f-4e04-89a9-5c12b82b831b",
-      "date": "2026-09-30T07:00:10.987Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 7,
-      "owner": "CR",
-      "adds": [
-        "Braelon Allen"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "3b935eec-94ff-4fe0-9082-af7b7e609565",
-      "date": "2026-09-30T07:00:10.986Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 9,
-      "owner": "JO",
-      "adds": [
-        "Ollie Gordon II"
-      ],
-      "drops": [
-        "Darren Waller"
       ],
       "bid": null
     }

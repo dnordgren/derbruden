@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-02T12:01:56.537Z",
+  "updated": "2026-12-03T16:08:07.038Z",
   "order": [
     {
       "rank": 1,
@@ -11,7 +11,7 @@
       "wins": 4,
       "losses": 8,
       "ties": 0,
-      "moves": 7
+      "moves": 6
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "wins": 6,
       "losses": 6,
       "ties": 0,
-      "moves": 11
+      "moves": 10
     },
     {
       "rank": 3,
@@ -35,46 +35,36 @@
     },
     {
       "rank": 4,
-      "teamId": 4,
-      "owner": "AN",
-      "name": "El Fusilado",
-      "wins": 4,
-      "losses": 8,
-      "ties": 0,
-      "moves": 14
-    },
-    {
-      "rank": 5,
       "teamId": 1,
       "owner": "GM",
       "name": "Big Bawls Wub",
       "wins": 3,
       "losses": 9,
       "ties": 0,
-      "moves": 17
+      "moves": 19
     },
     {
-      "rank": 6,
+      "rank": 5,
       "teamId": 8,
       "owner": "DN",
       "name": "Washington Redskins",
       "wins": 7,
       "losses": 5,
       "ties": 0,
-      "moves": 20
+      "moves": 18
     },
     {
-      "rank": 7,
+      "rank": 6,
       "teamId": 5,
       "owner": "AR",
       "name": "Give 'er The Beans ",
       "wins": 6,
       "losses": 6,
       "ties": 0,
-      "moves": 11
+      "moves": 10
     },
     {
-      "rank": 8,
+      "rank": 7,
       "teamId": 7,
       "owner": "CR",
       "name": "Apes Together Strong",
@@ -84,27 +74,170 @@
       "moves": 11
     },
     {
-      "rank": 9,
+      "rank": 8,
       "teamId": 2,
       "owner": "DM",
       "name": "Cracked Unc",
       "wins": 9,
       "losses": 3,
       "ties": 0,
-      "moves": 22
+      "moves": 21
     },
     {
-      "rank": 10,
+      "rank": 9,
       "teamId": 9,
       "owner": "JO",
       "name": "Adam's Revenge",
       "wins": 9,
       "losses": 3,
       "ties": 0,
-      "moves": 13
+      "moves": 15
+    },
+    {
+      "rank": 10,
+      "teamId": 4,
+      "owner": "AN",
+      "name": "El Fusilado",
+      "wins": 4,
+      "losses": 8,
+      "ties": 0,
+      "moves": 16
     }
   ],
   "moves": [
+    {
+      "id": "a96333d2-01b7-4f73-85b7-df670bd8ce3b",
+      "date": "2026-12-03T08:02:48.269Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Brandon Aiyuk"
+      ],
+      "drops": [
+        "Khalil Shakir"
+      ],
+      "bid": null
+    },
+    {
+      "id": "d7b5d850-3f77-4603-b13f-2dd1cdd552f9",
+      "date": "2026-12-02T17:55:47.447Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Houston Texans D/ST"
+      ],
+      "drops": [
+        "New York Giants D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "2d83d8fb-479b-441a-a7be-2b0a7fbaad2b",
+      "date": "2026-12-02T17:55:15.613Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Hunter Henry"
+      ],
+      "drops": [
+        "Colston Loveland"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5efab6a0-d002-45cf-b91d-6e50a2e01cd4",
+      "date": "2026-12-02T16:51:45.361Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "Chicago Bears D/ST"
+      ],
+      "drops": [
+        "Jacksonville Jaguars D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5918bb00-a559-41db-9424-79a85e4cf572",
+      "date": "2026-12-02T13:01:31.780Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Makai Lemon"
+      ],
+      "drops": [
+        "Antonio Williams"
+      ],
+      "bid": null
+    },
+    {
+      "id": "0d7ef68a-d51f-4b74-9fcb-5998ade301a5",
+      "date": "2026-12-02T13:00:04.503Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Josh Cameron"
+      ],
+      "drops": [
+        "Ryan Flournoy"
+      ],
+      "bid": null
+    },
+    {
+      "id": "22f7a7cf-25a0-4c33-adf2-6e93db56ce76",
+      "date": "2026-12-02T12:40:15.555Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Sam Darnold"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "0ef3ebc8-b5dd-46ee-990f-131d29d5ad5f",
+      "date": "2026-12-02T12:09:45.255Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "De'Zhaun Stribling"
+      ],
+      "drops": [
+        "Keenan Allen"
+      ],
+      "bid": null
+    },
+    {
+      "id": "646f6f64-7c7a-4596-ac8b-04e2da6f83df",
+      "date": "2026-12-02T12:06:38.785Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Philadelphia Eagles D/ST"
+      ],
+      "drops": [
+        "Tyler Shough"
+      ],
+      "bid": null
+    },
     {
       "id": "336e8d67-a0ff-4a96-b196-cd10dddb9cd9",
       "date": "2026-12-02T08:53:17.889Z",
@@ -2159,133 +2292,6 @@
       ],
       "drops": [
         "AJ Dillon"
-      ],
-      "bid": null
-    },
-    {
-      "id": "7da3912e-d759-4cad-99d5-3b1c39b02b4b",
-      "date": "2026-10-04T15:00:13.736Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 2,
-      "owner": "DM",
-      "adds": [
-        "George Holani"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "bb045322-bdb5-47af-85ee-ad3077dae325",
-      "date": "2026-10-02T19:08:43.228Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 2,
-      "owner": "DM",
-      "adds": [
-        "Kenyon Sadiq"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "9cdd1a0c-0687-4a60-a905-44105e5aeedc",
-      "date": "2026-10-01T04:22:09.615Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 11,
-      "owner": "IK",
-      "adds": [
-        "Alvin Kamara"
-      ],
-      "drops": [
-        "Kansas City Chiefs D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "06f5a9ab-4624-4fef-b96d-aa373963ce79",
-      "date": "2026-09-30T17:53:27.878Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 5,
-      "owner": "AR",
-      "adds": [
-        "AJ Dillon"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "9199a8fe-835d-4a18-ab6e-d9c7d153ad9f",
-      "date": "2026-09-30T15:01:01.376Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 8,
-      "owner": "DN",
-      "adds": [
-        "Khalil Shakir"
-      ],
-      "drops": [
-        "Denzel Boston"
-      ],
-      "bid": null
-    },
-    {
-      "id": "8870cad1-ea02-4122-aa4d-235c788dbc85",
-      "date": "2026-09-30T15:01:00.880Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 8,
-      "owner": "DN",
-      "adds": [
-        "Green Bay Packers D/ST"
-      ],
-      "drops": [
-        "Carolina Panthers D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "5e8d15ce-1342-4ae5-bd3b-6e348a2b1a4f",
-      "date": "2026-09-30T11:36:17.783Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 7,
-      "owner": "CR",
-      "adds": [
-        "Buffalo Bills D/ST"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "94d4cd84-bf1b-4986-9295-ed5085b30323",
-      "date": "2026-09-30T11:07:03.361Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 4,
-      "owner": "AN",
-      "adds": [
-        "Kalif Raymond"
-      ],
-      "drops": [
-        "Pat Freiermuth"
-      ],
-      "bid": null
-    },
-    {
-      "id": "41016e06-1183-45c4-872a-2cb79eac9b67",
-      "date": "2026-09-30T07:00:10.988Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 12,
-      "owner": "JH",
-      "adds": [
-        "Sam Darnold"
-      ],
-      "drops": [
-        "Kaelon Black"
       ],
       "bid": null
     }

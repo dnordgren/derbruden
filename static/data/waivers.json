@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-03T16:08:07.038Z",
+  "updated": "2026-12-04T21:42:55.913Z",
   "order": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "wins": 6,
       "losses": 6,
       "ties": 0,
-      "moves": 10
+      "moves": 12
     },
     {
       "rank": 3,
@@ -61,7 +61,7 @@
       "wins": 6,
       "losses": 6,
       "ties": 0,
-      "moves": 10
+      "moves": 9
     },
     {
       "rank": 7,
@@ -81,7 +81,7 @@
       "wins": 9,
       "losses": 3,
       "ties": 0,
-      "moves": 21
+      "moves": 20
     },
     {
       "rank": 9,
@@ -105,6 +105,51 @@
     }
   ],
   "moves": [
+    {
+      "id": "37d7b2aa-9ff3-41cb-b8d3-37ab350bd974",
+      "date": "2026-12-04T19:03:38.791Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Malachi Fields"
+      ],
+      "drops": [
+        "Kaelon Black"
+      ],
+      "bid": null
+    },
+    {
+      "id": "92803c30-9f8b-41e0-97a1-6ca724ff6ea2",
+      "date": "2026-12-04T02:40:20.234Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Drew Stevens"
+      ],
+      "drops": [
+        "Samaje Perine"
+      ],
+      "bid": null
+    },
+    {
+      "id": "a32571ad-4419-40bd-94ce-1eb4bbd8926c",
+      "date": "2026-12-04T02:38:03.454Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Kyle Pitts Sr."
+      ],
+      "drops": [
+        "Dallas Goedert"
+      ],
+      "bid": null
+    },
     {
       "id": "a96333d2-01b7-4f73-85b7-df670bd8ce3b",
       "date": "2026-12-03T08:02:48.269Z",
@@ -2249,49 +2294,6 @@
       ],
       "drops": [
         "Dalton Schultz"
-      ],
-      "bid": null
-    },
-    {
-      "id": "f0f7098a-0da6-4be0-a0fc-48c63764963c",
-      "date": "2026-10-07T07:21:08.613Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 1,
-      "owner": "GM",
-      "adds": [
-        "Keon Coleman"
-      ],
-      "drops": [
-        "Tank Bigsby"
-      ],
-      "bid": null
-    },
-    {
-      "id": "b879f8c3-d419-4f13-8ae8-a0b328789bfe",
-      "date": "2026-10-07T07:21:08.613Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 2,
-      "owner": "DM",
-      "adds": [
-        "Denzel Boston"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "b40384ee-9a35-451e-b995-700bc0d3b38b",
-      "date": "2026-10-07T07:21:08.612Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 5,
-      "owner": "AR",
-      "adds": [
-        "Joe Mixon"
-      ],
-      "drops": [
-        "AJ Dillon"
       ],
       "bid": null
     }

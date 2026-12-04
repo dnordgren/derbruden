@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-03T16:08:07.038Z",
+  "updated": "2026-12-04T21:42:55.913Z",
   "players": {
     "2026:3052587": "Baker Mayfield",
     "2026:4383429": "Jacob Saylors",
@@ -151,6 +151,8 @@
     "2026:4360698": "Joe Milton III",
     "2026:4723086": "Colston Loveland",
     "2026:4879194": "Josh Cameron",
-    "2026:-16021": "Philadelphia Eagles D/ST"
+    "2026:-16021": "Philadelphia Eagles D/ST",
+    "2026:3121023": "Dallas Goedert",
+    "2026:5081335": "Drew Stevens"
   }
 }

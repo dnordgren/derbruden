@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-04T21:42:55.913Z",
+  "updated": "2026-12-05T21:37:21.913Z",
   "order": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "wins": 6,
       "losses": 6,
       "ties": 0,
-      "moves": 12
+      "moves": 11
     },
     {
       "rank": 3,
@@ -41,7 +41,7 @@
       "wins": 3,
       "losses": 9,
       "ties": 0,
-      "moves": 19
+      "moves": 20
     },
     {
       "rank": 5,
@@ -105,6 +105,21 @@
     }
   ],
   "moves": [
+    {
+      "id": "74610ee3-0c45-4df0-ad01-3e4ecfd99b9d",
+      "date": "2026-12-04T23:56:18.993Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Khalil Shakir"
+      ],
+      "drops": [
+        "Makai Lemon"
+      ],
+      "bid": null
+    },
     {
       "id": "37d7b2aa-9ff3-41cb-b8d3-37ab350bd974",
       "date": "2026-12-04T19:03:38.791Z",
@@ -2279,21 +2294,6 @@
       ],
       "drops": [
         "Cincinnati Bengals D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "1c580b5f-1132-4a91-998a-a9d9d50d9634",
-      "date": "2026-10-07T07:21:08.614Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 11,
-      "owner": "IK",
-      "adds": [
-        "T.J. Hockenson"
-      ],
-      "drops": [
-        "Dalton Schultz"
       ],
       "bid": null
     }

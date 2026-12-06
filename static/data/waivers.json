@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-05T21:37:21.913Z",
+  "updated": "2026-12-06T21:32:50.945Z",
   "order": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "wins": 6,
       "losses": 6,
       "ties": 0,
-      "moves": 11
+      "moves": 12
     },
     {
       "rank": 3,
@@ -51,7 +51,7 @@
       "wins": 7,
       "losses": 5,
       "ties": 0,
-      "moves": 18
+      "moves": 19
     },
     {
       "rank": 6,
@@ -61,7 +61,7 @@
       "wins": 6,
       "losses": 6,
       "ties": 0,
-      "moves": 9
+      "moves": 8
     },
     {
       "rank": 7,
@@ -71,20 +71,10 @@
       "wins": 9,
       "losses": 3,
       "ties": 0,
-      "moves": 11
+      "moves": 10
     },
     {
       "rank": 8,
-      "teamId": 2,
-      "owner": "DM",
-      "name": "Cracked Unc",
-      "wins": 9,
-      "losses": 3,
-      "ties": 0,
-      "moves": 20
-    },
-    {
-      "rank": 9,
       "teamId": 9,
       "owner": "JO",
       "name": "Adam's Revenge",
@@ -94,17 +84,92 @@
       "moves": 15
     },
     {
-      "rank": 10,
+      "rank": 9,
       "teamId": 4,
       "owner": "AN",
       "name": "El Fusilado",
       "wins": 4,
       "losses": 8,
       "ties": 0,
-      "moves": 16
+      "moves": 15
+    },
+    {
+      "rank": 10,
+      "teamId": 2,
+      "owner": "DM",
+      "name": "Cracked Unc",
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "moves": 21
     }
   ],
   "moves": [
+    {
+      "id": "61fbe15d-1b58-46f2-b8e6-01fc5f7fdd96",
+      "date": "2026-12-06T15:50:31.852Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Keenan Allen"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "d5aad353-c97c-4469-a430-5025242aad14",
+      "date": "2026-12-06T15:49:15.766Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Samaje Perine"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "1ed6aa31-eac3-4e73-9ee4-4726c933ba26",
+      "date": "2026-12-06T14:57:18.329Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Devin Singletary"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "0013d949-fa1a-4832-89ea-c9e519323de6",
+      "date": "2026-12-06T08:37:04.739Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Makai Lemon"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "d1ed864c-4214-4330-afb1-ae0b905cc7b7",
+      "date": "2026-12-06T02:01:03.952Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Cooper Kupp"
+      ],
+      "drops": [],
+      "bid": null
+    },
     {
       "id": "74610ee3-0c45-4df0-ad01-3e4ecfd99b9d",
       "date": "2026-12-04T23:56:18.993Z",
@@ -2223,77 +2288,6 @@
       ],
       "drops": [
         "Kyle Pitts Sr."
-      ],
-      "bid": null
-    },
-    {
-      "id": "983bb70d-94a0-42b0-b24d-5ff75d61ade7",
-      "date": "2026-10-08T12:25:00.825Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 5,
-      "owner": "AR",
-      "adds": [
-        "Will Shipley"
-      ],
-      "drops": [
-        "Joe Mixon"
-      ],
-      "bid": null
-    },
-    {
-      "id": "c9681d0c-6f7a-47c1-aec1-90dca3135fbd",
-      "date": "2026-10-08T00:17:13.909Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 7,
-      "owner": "CR",
-      "adds": [
-        "Jacksonville Jaguars D/ST"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "83d30806-8406-47bf-ad76-c1910091206c",
-      "date": "2026-10-07T15:01:00.315Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 8,
-      "owner": "DN",
-      "adds": [
-        "Indianapolis Colts D/ST"
-      ],
-      "drops": [
-        "Green Bay Packers D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "945a8135-5a39-477b-95e9-95a1603a5bba",
-      "date": "2026-10-07T14:15:05.998Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 2,
-      "owner": "DM",
-      "adds": [
-        "Sione Vaki"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "cb874f95-efde-4a11-9ac5-4926d9c4306c",
-      "date": "2026-10-07T11:08:37.541Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 4,
-      "owner": "AN",
-      "adds": [
-        "Mike Gesicki"
-      ],
-      "drops": [
-        "Cincinnati Bengals D/ST"
       ],
       "bid": null
     }

@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:38:03.404Z",
-  "latestLogDate": "2026-12-05",
+  "updatedAt": "2026-12-06T21:34:01.255Z",
+  "latestLogDate": "2026-12-06",
   "allTime": {
     "firstDate": "2026-11-27",
-    "lastDate": "2026-12-05",
+    "lastDate": "2026-12-06",
     "totals": {
-      "days": 9,
-      "total": 19087,
-      "pageViews": 1380,
-      "humanHits": 2290,
-      "botHits": 16797,
-      "botShare": 0.88,
-      "bytes": 38140288,
-      "avgDailyPageViews": 153.3,
-      "avgDailyVisitors": 63.6,
+      "days": 10,
+      "total": 20968,
+      "pageViews": 1487,
+      "humanHits": 2437,
+      "botHits": 18531,
+      "botShare": 0.8838,
+      "bytes": 41099674,
+      "avgDailyPageViews": 148.7,
+      "avgDailyVisitors": 62.8,
       "peakDay": {
         "date": "2026-11-30",
         "pageViews": 225,
@@ -90,45 +90,45 @@
         "2026-12-05",
         64,
         104,
-        242,
+        256,
         43,
-        2503728
+        2516094
+      ],
+      [
+        "2026-12-06",
+        107,
+        147,
+        1720,
+        56,
+        2947020
       ]
     ]
   },
   "windows": {
     "7d": {
       "days": 7,
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-05",
-      "total": 15858,
-      "humanHits": 1739,
-      "botHits": 14119,
-      "botShare": 0.8903,
-      "pageViews": 1036,
-      "uniqueVisitors": 421,
-      "uniqueClients": 10,
-      "ipOnlyVisitors": 411,
-      "clientsAcrossMultipleIps": 2,
-      "cookieCoverage": 0.0305,
-      "cacheHitRatio": 0.5986,
-      "bytes": 30895797,
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-06",
+      "total": 15306,
+      "humanHits": 1705,
+      "botHits": 13601,
+      "botShare": 0.8886,
+      "pageViews": 1028,
+      "uniqueVisitors": 416,
+      "uniqueClients": 8,
+      "ipOnlyVisitors": 408,
+      "clientsAcrossMultipleIps": 1,
+      "cookieCoverage": 0.0258,
+      "cacheHitRatio": 0.6186,
+      "bytes": 30384399,
       "daily": [
         [
-          "2026-11-28",
-          9,
-          29,
-          181,
-          6,
-          847455
-        ],
-        [
           "2026-11-29",
-          106,
-          154,
-          2108,
-          62,
-          2916427
+          0,
+          2,
+          37,
+          0,
+          293098
         ],
         [
           "2026-11-30",
@@ -174,176 +174,184 @@
           "2026-12-05",
           64,
           104,
-          242,
+          256,
           43,
-          2503728
+          2516094
+        ],
+        [
+          "2026-12-06",
+          107,
+          147,
+          1720,
+          56,
+          2947020
         ]
       ],
       "hours": [
         [
           "00",
-          49,
-          28
+          20,
+          38
         ],
         [
           "01",
-          51,
-          28
+          45,
+          16
         ],
         [
           "02",
-          72,
-          117
+          63,
+          118
         ],
         [
           "03",
           35,
-          33
+          27
         ],
         [
           "04",
-          36,
-          153
+          22,
+          307
         ],
         [
           "05",
-          64,
-          1166
+          61,
+          1150
         ],
         [
           "06",
           16,
-          676
+          683
         ],
         [
           "07",
-          24,
-          770
+          20,
+          383
         ],
         [
           "08",
-          39,
-          1791
+          45,
+          1784
         ],
         [
           "09",
-          60,
-          579
+          63,
+          448
         ],
         [
           "10",
-          274,
+          273,
           1019
         ],
         [
           "11",
-          154,
-          1413
+          160,
+          1263
         ],
         [
           "12",
-          37,
-          606
+          40,
+          928
         ],
         [
           "13",
-          87,
-          368
+          85,
+          693
         ],
         [
           "14",
-          29,
-          578
+          75,
+          858
         ],
         [
           "15",
-          57,
-          375
+          81,
+          415
         ],
         [
           "16",
-          22,
-          390
+          23,
+          165
         ],
         [
           "17",
-          112,
-          45
+          106,
+          42
         ],
         [
           "18",
-          197,
-          589
+          186,
+          96
         ],
         [
           "19",
-          55,
-          492
+          35,
+          234
         ],
         [
           "20",
-          46,
-          330
+          57,
+          352
         ],
         [
           "21",
-          110,
+          104,
           2192
         ],
         [
           "22",
-          32,
-          332
+          26,
+          339
         ],
         [
           "23",
-          81,
-          49
+          64,
+          51
         ]
       ],
       "pages": [
         [
           "/",
-          534
+          525
         ],
         [
           "/drafts.html",
           75
         ],
         [
-          "/sit-start.html",
-          26
-        ],
-        [
           "/about.html",
-          23
+          24
         ],
         [
-          "/gm.html",
-          23
-        ],
-        [
-          "/ik.html",
-          23
+          "/an.html",
+          24
         ],
         [
           "/owners.html",
           23
         ],
         [
-          "/an.html",
-          22
+          "/records.html",
+          23
+        ],
+        [
+          "/zs.html",
+          23
         ],
         [
           "/dn.html",
           22
         ],
         [
-          "/records.html",
+          "/gm.html",
           22
         ],
         [
-          "/zs.html",
+          "/jh.html",
+          22
+        ],
+        [
+          "/playoff-race.html",
           22
         ],
         [
@@ -351,28 +359,28 @@
           21
         ],
         [
-          "/cr.html",
-          21
-        ],
-        [
-          "/playoff-race.html",
-          21
-        ],
-        [
           "/ar.html",
-          20
+          21
         ],
         [
           "/dm.html",
-          20
+          21
         ],
         [
-          "/jh.html",
-          20
+          "/ik.html",
+          21
+        ],
+        [
+          "/sit-start.html",
+          21
         ],
         [
           "/transactions.html",
-          20
+          21
+        ],
+        [
+          "/cr.html",
+          19
         ],
         [
           "/jo.html",
@@ -386,7 +394,7 @@
       "referrers": [
         [
           "(direct)",
-          748
+          761
         ],
         [
           "binance.com",
@@ -405,6 +413,10 @@
           1
         ],
         [
+          "mobilehomebuyers.com",
+          1
+        ],
+        [
           "sumome.com",
           1
         ]
@@ -413,73 +425,73 @@
         "categories": [
           [
             "Scanners & Other",
-            13170
+            12695
           ],
           [
             "CLI & Scripts",
-            590
+            584
           ],
           [
             "Search Crawlers",
-            232
+            199
           ],
           [
             "AI Crawlers",
-            114
+            112
           ],
           [
             "Social Previews",
-            13
+            11
           ]
         ],
         "topPaths": [
           [
-            "/robots.txt",
-            161
+            "/index.php",
+            182
           ],
           [
-            "/index.php",
-            131
+            "/robots.txt",
+            156
           ],
           [
             "/",
-            117
-          ],
-          [
-            "/wp-content/plugins/hellopress/wp_filemanager.php",
-            37
-          ],
-          [
-            "/simple.php",
-            35
-          ],
-          [
-            "/this_is_a_new_hello_world.php",
-            32
-          ],
-          [
-            "/wp-login.php",
-            32
+            151
           ],
           [
             "/wp-admin/",
-            31
+            32
           ],
           [
             "/i.php",
             30
           ],
           [
-            "/ws.php",
-            30
+            "/wp-content/plugins/hellopress/wp_filemanager.php",
+            28
           ],
           [
-            "/myglu.php",
+            "/.env",
             26
           ],
           [
-            "/info.php",
+            "/.git/config",
+            25
+          ],
+          [
+            "/this_is_a_new_hello_world.php",
             24
+          ],
+          [
+            "/wp-login.php",
+            24
+          ],
+          [
+            "/simple.php",
+            23
+          ],
+          [
+            "/.env.backup",
+            21
           ]
         ]
       },
@@ -488,129 +500,129 @@
           "code": "CDG",
           "city": "Paris",
           "country": "FR",
-          "human": 25,
-          "bot": 3587,
-          "total": 3612
+          "human": 21,
+          "bot": 4120,
+          "total": 4141
         },
         {
           "code": "FRA",
           "city": "Frankfurt",
           "country": "DE",
-          "human": 482,
-          "bot": 2802,
-          "total": 3284
-        },
-        {
-          "code": "LAX",
-          "city": "Los Angeles",
-          "country": "US",
-          "human": 56,
-          "bot": 1371,
-          "total": 1427
+          "human": 481,
+          "bot": 2799,
+          "total": 3280
         },
         {
           "code": "SFO",
           "city": "San Francisco",
           "country": "US",
-          "human": 172,
-          "bot": 911,
-          "total": 1083
+          "human": 167,
+          "bot": 717,
+          "total": 884
         },
         {
-          "code": "PHX",
-          "city": "Phoenix",
-          "country": "US",
-          "human": 2,
-          "bot": 955,
-          "total": 957
+          "code": "AMS",
+          "city": "Amsterdam",
+          "country": "NL",
+          "human": 78,
+          "bot": 785,
+          "total": 863
         },
         {
-          "code": "LHR",
-          "city": "London",
-          "country": "GB",
-          "human": 123,
-          "bot": 544,
-          "total": 667
+          "code": "MRS",
+          "city": "Marseille",
+          "country": "FR",
+          "human": 58,
+          "bot": 636,
+          "total": 694
         },
         {
           "code": "DFW",
           "city": "Dallas",
           "country": "US",
           "human": 4,
-          "bot": 643,
-          "total": 647
+          "bot": 640,
+          "total": 644
         },
         {
-          "code": "AMS",
-          "city": "Amsterdam",
-          "country": "NL",
-          "human": 63,
-          "bot": 460,
-          "total": 523
-        },
-        {
-          "code": "MXP",
-          "city": "Milan",
-          "country": "IT",
-          "human": 6,
-          "bot": 512,
-          "total": 518
-        },
-        {
-          "code": "WAW",
-          "city": "Warsaw",
-          "country": "PL",
-          "human": 15,
-          "bot": 457,
-          "total": 472
+          "code": "LAX",
+          "city": "Los Angeles",
+          "country": "US",
+          "human": 39,
+          "bot": 575,
+          "total": 614
         },
         {
           "code": "MIA",
           "city": "Miami",
           "country": "US",
-          "human": 43,
-          "bot": 374,
-          "total": 417
+          "human": 35,
+          "bot": 547,
+          "total": 582
+        },
+        {
+          "code": "MXP",
+          "city": "Milan",
+          "country": "IT",
+          "human": 9,
+          "bot": 529,
+          "total": 538
+        },
+        {
+          "code": "WAW",
+          "city": "Warsaw",
+          "country": "PL",
+          "human": 12,
+          "bot": 504,
+          "total": 516
+        },
+        {
+          "code": "PHX",
+          "city": "Phoenix",
+          "country": "US",
+          "human": 0,
+          "bot": 409,
+          "total": 409
         },
         {
           "code": "JFK",
           "city": "New York",
           "country": "US",
-          "human": 116,
-          "bot": 297,
-          "total": 413
+          "human": 84,
+          "bot": 291,
+          "total": 375
         },
         {
           "code": "ATL",
           "city": "Atlanta",
           "country": "US",
           "human": 20,
-          "bot": 325,
-          "total": 345
+          "bot": 324,
+          "total": 344
         },
         {
           "code": "ORD",
           "city": "Chicago",
           "country": "US",
-          "human": 121,
-          "bot": 163,
-          "total": 284
-        },
-        {
-          "code": "MRS",
-          "city": "Marseille",
-          "country": "FR",
-          "human": 55,
-          "bot": 203,
-          "total": 258
+          "human": 92,
+          "bot": 122,
+          "total": 214
         },
         {
           "code": "IAD",
           "city": "Ashburn / DC",
           "country": "US",
-          "human": 87,
-          "bot": 154,
-          "total": 241
+          "human": 85,
+          "bot": 116,
+          "total": 201
+        },
+        {
+          "code": "TLV",
+          "city": "Tel Aviv",
+          "country": "IL",
+          "human": 69,
+          "bot": 123,
+          "total": 192
         },
         {
           "code": "DUS",
@@ -621,20 +633,28 @@
           "total": 173
         },
         {
-          "code": "TLV",
-          "city": "Tel Aviv",
-          "country": "IL",
-          "human": 74,
-          "bot": 78,
-          "total": 152
+          "code": "LHR",
+          "city": "London",
+          "country": "GB",
+          "human": 117,
+          "bot": 46,
+          "total": 163
         },
         {
           "code": "SEA",
           "city": "Seattle",
           "country": "US",
-          "human": 11,
-          "bot": 60,
-          "total": 71
+          "human": 24,
+          "bot": 62,
+          "total": 86
+        },
+        {
+          "code": "YUL",
+          "city": "Montreal",
+          "country": "CA",
+          "human": 38,
+          "bot": 11,
+          "total": 49
         },
         {
           "code": "DEN",
@@ -648,137 +668,129 @@
           "code": "HIO",
           "city": "Portland",
           "country": "US",
-          "human": 28,
-          "bot": 20,
-          "total": 48
-        },
-        {
-          "code": "MCI",
-          "city": "Kansas City",
-          "country": "US",
-          "human": 37,
-          "bot": 0,
-          "total": 37
+          "human": 25,
+          "bot": 21,
+          "total": 46
         },
         {
           "code": "ARN",
           "city": "Stockholm",
           "country": "SE",
-          "human": 23,
-          "bot": 8,
-          "total": 31
+          "human": 30,
+          "bot": 11,
+          "total": 41
         },
         {
-          "code": "TXL",
-          "city": "Berlin",
-          "country": "DE",
-          "human": 22,
+          "code": "MCI",
+          "city": "Kansas City",
+          "country": "US",
+          "human": 36,
           "bot": 0,
-          "total": 22
+          "total": 36
         },
         {
-          "code": "MUC",
-          "city": "Munich",
-          "country": "DE",
-          "human": 8,
-          "bot": 13,
-          "total": 21
+          "code": "SOF",
+          "city": "Sofia",
+          "country": "BG",
+          "human": 4,
+          "bot": 22,
+          "total": 26
         }
       ],
       "countries": [
         [
-          "US",
-          713,
-          5331
+          "FR",
+          79,
+          4756
         ],
         [
-          "FR",
-          80,
-          3790
+          "US",
+          631,
+          3884
         ],
         [
           "DE",
-          601,
-          2899
-        ],
-        [
-          "GB",
-          125,
-          544
+          600,
+          2896
         ],
         [
           "NL",
-          63,
-          460
+          78,
+          785
         ],
         [
           "IT",
-          6,
-          513
+          9,
+          530
         ],
         [
           "PL",
-          15,
-          457
+          12,
+          504
         ],
         [
           "IL",
-          74,
-          78
+          69,
+          123
+        ],
+        [
+          "GB",
+          119,
+          46
+        ],
+        [
+          "CA",
+          42,
+          14
         ],
         [
           "SE",
-          23,
-          8
+          30,
+          11
+        ],
+        [
+          "BG",
+          4,
+          22
         ],
         [
           "FI",
-          12,
+          11,
           6
         ],
         [
           "CZ",
-          0,
+          1,
           14
         ],
         [
-          "CA",
-          5,
-          5
-        ],
-        [
           "ES",
-          6,
+          7,
           1
         ],
         [
-          "MX",
-          4,
-          1
-        ],
-        [
-          "BG",
-          2,
-          3
+          "Unknown",
+          1,
+          4
         ]
       ]
     },
     "30d": {
       "days": 30,
       "startDate": "2026-11-27",
-      "endDate": "2026-12-05",
-      "total": 19087,
-      "humanHits": 2290,
-      "botHits": 16797,
-      "botShare": 0.88,
-      "pageViews": 1380,
-      "uniqueVisitors": 516,
-      "uniqueClients": 17,
-      "ipOnlyVisitors": 499,
+      "endDate": "2026-12-06",
+      "total": 20968,
+      "humanHits": 2437,
+      "botHits": 18531,
+      "botShare": 0.8838,
+      "pageViews": 1487,
+      "uniqueVisitors": 569,
+      "uniqueClients": 18,
+      "ipOnlyVisitors": 551,
       "clientsAcrossMultipleIps": 2,
-      "cookieCoverage": 0.0576,
-      "cacheHitRatio": 0.5577,
-      "bytes": 38140288,
+      "cookieCoverage": 0.0566,
+      "cacheHitRatio": 0.5561,
+      "bytes": 41099674,
       "daily": [
         [
           "2026-11-27",
@@ -848,209 +860,217 @@
           "2026-12-05",
           64,
           104,
-          242,
+          256,
           43,
-          2503728
+          2516094
+        ],
+        [
+          "2026-12-06",
+          107,
+          147,
+          1720,
+          56,
+          2947020
         ]
       ],
       "hours": [
         [
           "00",
-          58,
-          126
+          61,
+          137
         ],
         [
           "01",
-          64,
-          134
+          67,
+          136
         ],
         [
           "02",
-          80,
-          127
+          83,
+          129
         ],
         [
           "03",
-          57,
-          46
+          58,
+          53
         ],
         [
           "04",
           50,
-          769
+          927
         ],
         [
           "05",
-          150,
-          1185
+          153,
+          1187
         ],
         [
           "06",
-          80,
-          827
+          81,
+          843
         ],
         [
           "07",
-          31,
-          781
+          37,
+          802
         ],
         [
           "08",
-          44,
-          1806
+          50,
+          1815
         ],
         [
           "09",
-          77,
-          583
+          81,
+          601
         ],
         [
           "10",
-          282,
-          1215
+          284,
+          1218
         ],
         [
           "11",
-          154,
-          1531
+          163,
+          1541
         ],
         [
           "12",
-          49,
-          612
+          55,
+          937
         ],
         [
           "13",
-          139,
-          405
+          143,
+          980
         ],
         [
           "14",
-          36,
-          582
+          85,
+          870
         ],
         [
           "15",
-          65,
-          656
+          89,
+          701
         ],
         [
           "16",
-          23,
-          788
+          25,
+          798
         ],
         [
           "17",
           154,
-          258
+          261
         ],
         [
           "18",
-          233,
-          607
+          237,
+          615
         ],
         [
           "19",
           58,
-          509
+          517
         ],
         [
           "20",
-          128,
-          337
+          144,
+          360
         ],
         [
           "21",
-          145,
-          2346
+          146,
+          2522
         ],
         [
           "22",
           43,
-          515
+          523
         ],
         [
           "23",
           90,
-          52
+          58
         ]
       ],
       "pages": [
         [
           "/",
-          667
+          733
         ],
         [
           "/drafts.html",
-          78
+          79
         ],
         [
           "/analytics.html",
-          36
+          38
         ],
         [
           "/about.html",
-          29
-        ],
-        [
-          "/owners.html",
-          29
-        ],
-        [
-          "/sit-start.html",
-          29
-        ],
-        [
-          "/dn.html",
-          27
-        ],
-        [
-          "/gm.html",
-          26
+          33
         ],
         [
           "/ik.html",
-          26
+          30
         ],
         [
-          "/records.html",
-          26
+          "/owners.html",
+          30
         ],
         [
-          "/zs.html",
-          26
+          "/sit-start.html",
+          30
         ],
         [
-          "/cr.html",
-          25
+          "/dn.html",
+          29
         ],
         [
-          "/playoff-race.html",
-          25
-        ],
-        [
-          "/transactions.html",
-          25
-        ],
-        [
-          "/an.html",
-          24
-        ],
-        [
-          "/dm.html",
-          24
+          "/gm.html",
+          29
         ],
         [
           "/jh.html",
-          24
+          28
+        ],
+        [
+          "/records.html",
+          28
+        ],
+        [
+          "/zs.html",
+          28
+        ],
+        [
+          "/cr.html",
+          27
+        ],
+        [
+          "/playoff-race.html",
+          27
+        ],
+        [
+          "/transactions.html",
+          27
+        ],
+        [
+          "/an.html",
+          26
         ],
         [
           "/ar.html",
-          23
+          26
+        ],
+        [
+          "/dm.html",
+          26
         ],
         [
           "/jo.html",
-          20
+          21
         ],
         [
           "/backup/",
@@ -1060,7 +1080,7 @@
       "referrers": [
         [
           "(direct)",
-          1020
+          1109
         ],
         [
           "binance.com",
@@ -1083,6 +1103,10 @@
           1
         ],
         [
+          "mobilehomebuyers.com",
+          1
+        ],
+        [
           "sumome.com",
           1
         ]
@@ -1091,73 +1115,73 @@
         "categories": [
           [
             "Scanners & Other",
-            15736
+            17438
           ],
           [
             "CLI & Scripts",
-            616
+            618
           ],
           [
             "Search Crawlers",
-            293
+            307
           ],
           [
             "AI Crawlers",
-            129
+            143
           ],
           [
             "Social Previews",
-            23
+            25
           ]
         ],
         "topPaths": [
           [
             "/robots.txt",
-            214
-          ],
-          [
-            "/",
-            141
+            232
           ],
           [
             "/index.php",
-            131
+            182
+          ],
+          [
+            "/",
+            181
           ],
           [
             "/wp-content/plugins/hellopress/wp_filemanager.php",
-            50
+            52
           ],
           [
             "/simple.php",
-            46
-          ],
-          [
-            "/this_is_a_new_hello_world.php",
-            44
+            48
           ],
           [
             "/wp-admin/",
-            41
+            48
+          ],
+          [
+            "/this_is_a_new_hello_world.php",
+            46
           ],
           [
             "/myglu.php",
-            38
+            40
           ],
           [
             "/ws.php",
-            38
-          ],
-          [
-            "/power-rankings.html",
-            36
-          ],
-          [
-            "/wp-login.php",
-            36
+            40
           ],
           [
             "/i.php",
-            34
+            39
+          ],
+          [
+            "/wp-login.php",
+            39
+          ],
+          [
+            "/power-rankings.html",
+            37
           ]
         ]
       },
@@ -1166,33 +1190,33 @@
           "code": "CDG",
           "city": "Paris",
           "country": "FR",
-          "human": 60,
-          "bot": 4380,
-          "total": 4440
+          "human": 63,
+          "bot": 4950,
+          "total": 5013
         },
         {
           "code": "FRA",
           "city": "Frankfurt",
           "country": "DE",
-          "human": 614,
-          "bot": 3283,
-          "total": 3897
+          "human": 625,
+          "bot": 3290,
+          "total": 3915
         },
         {
           "code": "SFO",
           "city": "San Francisco",
           "country": "US",
-          "human": 204,
-          "bot": 1411,
-          "total": 1615
+          "human": 207,
+          "bot": 1413,
+          "total": 1620
         },
         {
           "code": "LAX",
           "city": "Los Angeles",
           "country": "US",
-          "human": 62,
-          "bot": 1383,
-          "total": 1445
+          "human": 63,
+          "bot": 1384,
+          "total": 1447
         },
         {
           "code": "LHR",
@@ -1211,12 +1235,28 @@
           "total": 957
         },
         {
+          "code": "AMS",
+          "city": "Amsterdam",
+          "country": "NL",
+          "human": 86,
+          "bot": 797,
+          "total": 883
+        },
+        {
           "code": "MXP",
           "city": "Milan",
           "country": "IT",
-          "human": 8,
-          "bot": 782,
-          "total": 790
+          "human": 11,
+          "bot": 800,
+          "total": 811
+        },
+        {
+          "code": "MRS",
+          "city": "Marseille",
+          "country": "FR",
+          "human": 85,
+          "bot": 661,
+          "total": 746
         },
         {
           "code": "DFW",
@@ -1227,44 +1267,36 @@
           "total": 649
         },
         {
-          "code": "AMS",
-          "city": "Amsterdam",
-          "country": "NL",
-          "human": 66,
-          "bot": 461,
-          "total": 527
+          "code": "MIA",
+          "city": "Miami",
+          "country": "US",
+          "human": 92,
+          "bot": 552,
+          "total": 644
         },
         {
           "code": "WAW",
           "city": "Warsaw",
           "country": "PL",
           "human": 20,
-          "bot": 461,
-          "total": 481
-        },
-        {
-          "code": "MIA",
-          "city": "Miami",
-          "country": "US",
-          "human": 91,
-          "bot": 376,
-          "total": 467
+          "bot": 512,
+          "total": 532
         },
         {
           "code": "JFK",
           "city": "New York",
           "country": "US",
-          "human": 143,
+          "human": 145,
           "bot": 301,
-          "total": 444
+          "total": 446
         },
         {
           "code": "ORD",
           "city": "Chicago",
           "country": "US",
           "human": 177,
-          "bot": 222,
-          "total": 399
+          "bot": 230,
+          "total": 407
         },
         {
           "code": "ATL",
@@ -1278,17 +1310,17 @@
           "code": "IAD",
           "city": "Ashburn / DC",
           "country": "US",
-          "human": 94,
-          "bot": 207,
-          "total": 301
+          "human": 100,
+          "bot": 223,
+          "total": 323
         },
         {
-          "code": "MRS",
-          "city": "Marseille",
-          "country": "FR",
-          "human": 67,
-          "bot": 223,
-          "total": 290
+          "code": "TLV",
+          "city": "Tel Aviv",
+          "country": "IL",
+          "human": 83,
+          "bot": 147,
+          "total": 230
         },
         {
           "code": "DUS",
@@ -1299,28 +1331,28 @@
           "total": 176
         },
         {
-          "code": "TLV",
-          "city": "Tel Aviv",
-          "country": "IL",
-          "human": 81,
-          "bot": 90,
-          "total": 171
-        },
-        {
           "code": "SEA",
           "city": "Seattle",
           "country": "US",
-          "human": 11,
-          "bot": 66,
-          "total": 77
+          "human": 24,
+          "bot": 76,
+          "total": 100
         },
         {
           "code": "HIO",
           "city": "Portland",
           "country": "US",
-          "human": 31,
-          "bot": 26,
-          "total": 57
+          "human": 32,
+          "bot": 30,
+          "total": 62
+        },
+        {
+          "code": "ARN",
+          "city": "Stockholm",
+          "country": "SE",
+          "human": 41,
+          "bot": 14,
+          "total": 55
         },
         {
           "code": "MCI",
@@ -1331,6 +1363,14 @@
           "total": 53
         },
         {
+          "code": "YUL",
+          "city": "Montreal",
+          "country": "CA",
+          "human": 38,
+          "bot": 11,
+          "total": 49
+        },
+        {
           "code": "DEN",
           "city": "Denver",
           "country": "US",
@@ -1339,45 +1379,29 @@
           "total": 49
         },
         {
-          "code": "ARN",
-          "city": "Stockholm",
-          "country": "SE",
-          "human": 32,
-          "bot": 11,
-          "total": 43
-        },
-        {
           "code": "YTO",
           "city": "YTO",
           "country": "Unknown",
           "human": 30,
-          "bot": 4,
-          "total": 34
-        },
-        {
-          "code": "QRO",
-          "city": "Querétaro",
-          "country": "MX",
-          "human": 27,
-          "bot": 1,
-          "total": 28
+          "bot": 5,
+          "total": 35
         }
       ],
       "countries": [
         [
           "US",
-          911,
-          5980
+          942,
+          6200
         ],
         [
           "FR",
-          127,
-          4603
+          148,
+          5611
         ],
         [
           "DE",
-          740,
-          3385
+          754,
+          3392
         ],
         [
           "GB",
@@ -1385,34 +1409,44 @@
           969
         ],
         [
-          "IT",
-          8,
-          783
+          "NL",
+          86,
+          797
         ],
         [
-          "NL",
-          66,
-          461
+          "IT",
+          11,
+          801
         ],
         [
           "PL",
           20,
-          461
+          512
         ],
         [
           "IL",
-          81,
-          90
+          83,
+          147
+        ],
+        [
+          "CA",
+          43,
+          14
         ],
         [
           "SE",
-          32,
-          11
+          41,
+          14
         ],
         [
           "Unknown",
           30,
-          4
+          5
+        ],
+        [
+          "BG",
+          6,
+          23
         ],
         [
           "MX",
@@ -1421,42 +1455,32 @@
         ],
         [
           "FI",
-          13,
+          14,
           12
         ],
         [
           "CZ",
-          0,
-          19
-        ],
-        [
-          "ES",
-          9,
-          2
-        ],
-        [
-          "CA",
-          6,
-          5
+          1,
+          21
         ]
       ]
     },
     "90d": {
       "days": 90,
       "startDate": "2026-11-27",
-      "endDate": "2026-12-05",
-      "total": 19087,
-      "humanHits": 2290,
-      "botHits": 16797,
-      "botShare": 0.88,
-      "pageViews": 1380,
-      "uniqueVisitors": 516,
-      "uniqueClients": 17,
-      "ipOnlyVisitors": 499,
+      "endDate": "2026-12-06",
+      "total": 20968,
+      "humanHits": 2437,
+      "botHits": 18531,
+      "botShare": 0.8838,
+      "pageViews": 1487,
+      "uniqueVisitors": 569,
+      "uniqueClients": 18,
+      "ipOnlyVisitors": 551,
       "clientsAcrossMultipleIps": 2,
-      "cookieCoverage": 0.0576,
-      "cacheHitRatio": 0.5577,
-      "bytes": 38140288,
+      "cookieCoverage": 0.0566,
+      "cacheHitRatio": 0.5561,
+      "bytes": 41099674,
       "daily": [
         [
           "2026-11-27",
@@ -1526,209 +1550,217 @@
           "2026-12-05",
           64,
           104,
-          242,
+          256,
           43,
-          2503728
+          2516094
+        ],
+        [
+          "2026-12-06",
+          107,
+          147,
+          1720,
+          56,
+          2947020
         ]
       ],
       "hours": [
         [
           "00",
-          58,
-          126
+          61,
+          137
         ],
         [
           "01",
-          64,
-          134
+          67,
+          136
         ],
         [
           "02",
-          80,
-          127
+          83,
+          129
         ],
         [
           "03",
-          57,
-          46
+          58,
+          53
         ],
         [
           "04",
           50,
-          769
+          927
         ],
         [
           "05",
-          150,
-          1185
+          153,
+          1187
         ],
         [
           "06",
-          80,
-          827
+          81,
+          843
         ],
         [
           "07",
-          31,
-          781
+          37,
+          802
         ],
         [
           "08",
-          44,
-          1806
+          50,
+          1815
         ],
         [
           "09",
-          77,
-          583
+          81,
+          601
         ],
         [
           "10",
-          282,
-          1215
+          284,
+          1218
         ],
         [
           "11",
-          154,
-          1531
+          163,
+          1541
         ],
         [
           "12",
-          49,
-          612
+          55,
+          937
         ],
         [
           "13",
-          139,
-          405
+          143,
+          980
         ],
         [
           "14",
-          36,
-          582
+          85,
+          870
         ],
         [
           "15",
-          65,
-          656
+          89,
+          701
         ],
         [
           "16",
-          23,
-          788
+          25,
+          798
         ],
         [
           "17",
           154,
-          258
+          261
         ],
         [
           "18",
-          233,
-          607
+          237,
+          615
         ],
         [
           "19",
           58,
-          509
+          517
         ],
         [
           "20",
-          128,
-          337
+          144,
+          360
         ],
         [
           "21",
-          145,
-          2346
+          146,
+          2522
         ],
         [
           "22",
           43,
-          515
+          523
         ],
         [
           "23",
           90,
-          52
+          58
         ]
       ],
       "pages": [
         [
           "/",
-          667
+          733
         ],
         [
           "/drafts.html",
-          78
+          79
         ],
         [
           "/analytics.html",
-          36
+          38
         ],
         [
           "/about.html",
-          29
-        ],
-        [
-          "/owners.html",
-          29
-        ],
-        [
-          "/sit-start.html",
-          29
-        ],
-        [
-          "/dn.html",
-          27
-        ],
-        [
-          "/gm.html",
-          26
+          33
         ],
         [
           "/ik.html",
-          26
+          30
         ],
         [
-          "/records.html",
-          26
+          "/owners.html",
+          30
         ],
         [
-          "/zs.html",
-          26
+          "/sit-start.html",
+          30
         ],
         [
-          "/cr.html",
-          25
+          "/dn.html",
+          29
         ],
         [
-          "/playoff-race.html",
-          25
-        ],
-        [
-          "/transactions.html",
-          25
-        ],
-        [
-          "/an.html",
-          24
-        ],
-        [
-          "/dm.html",
-          24
+          "/gm.html",
+          29
         ],
         [
           "/jh.html",
-          24
+          28
+        ],
+        [
+          "/records.html",
+          28
+        ],
+        [
+          "/zs.html",
+          28
+        ],
+        [
+          "/cr.html",
+          27
+        ],
+        [
+          "/playoff-race.html",
+          27
+        ],
+        [
+          "/transactions.html",
+          27
+        ],
+        [
+          "/an.html",
+          26
         ],
         [
           "/ar.html",
-          23
+          26
+        ],
+        [
+          "/dm.html",
+          26
         ],
         [
           "/jo.html",
-          20
+          21
         ],
         [
           "/backup/",
@@ -1738,7 +1770,7 @@
       "referrers": [
         [
           "(direct)",
-          1020
+          1109
         ],
         [
           "binance.com",
@@ -1761,6 +1793,10 @@
           1
         ],
         [
+          "mobilehomebuyers.com",
+          1
+        ],
+        [
           "sumome.com",
           1
         ]
@@ -1769,73 +1805,73 @@
         "categories": [
           [
             "Scanners & Other",
-            15736
+            17438
           ],
           [
             "CLI & Scripts",
-            616
+            618
           ],
           [
             "Search Crawlers",
-            293
+            307
           ],
           [
             "AI Crawlers",
-            129
+            143
           ],
           [
             "Social Previews",
-            23
+            25
           ]
         ],
         "topPaths": [
           [
             "/robots.txt",
-            214
-          ],
-          [
-            "/",
-            141
+            232
           ],
           [
             "/index.php",
-            131
+            182
+          ],
+          [
+            "/",
+            181
           ],
           [
             "/wp-content/plugins/hellopress/wp_filemanager.php",
-            50
+            52
           ],
           [
             "/simple.php",
-            46
-          ],
-          [
-            "/this_is_a_new_hello_world.php",
-            44
+            48
           ],
           [
             "/wp-admin/",
-            41
+            48
+          ],
+          [
+            "/this_is_a_new_hello_world.php",
+            46
           ],
           [
             "/myglu.php",
-            38
+            40
           ],
           [
             "/ws.php",
-            38
-          ],
-          [
-            "/power-rankings.html",
-            36
-          ],
-          [
-            "/wp-login.php",
-            36
+            40
           ],
           [
             "/i.php",
-            34
+            39
+          ],
+          [
+            "/wp-login.php",
+            39
+          ],
+          [
+            "/power-rankings.html",
+            37
           ]
         ]
       },
@@ -1844,33 +1880,33 @@
           "code": "CDG",
           "city": "Paris",
           "country": "FR",
-          "human": 60,
-          "bot": 4380,
-          "total": 4440
+          "human": 63,
+          "bot": 4950,
+          "total": 5013
         },
         {
           "code": "FRA",
           "city": "Frankfurt",
           "country": "DE",
-          "human": 614,
-          "bot": 3283,
-          "total": 3897
+          "human": 625,
+          "bot": 3290,
+          "total": 3915
         },
         {
           "code": "SFO",
           "city": "San Francisco",
           "country": "US",
-          "human": 204,
-          "bot": 1411,
-          "total": 1615
+          "human": 207,
+          "bot": 1413,
+          "total": 1620
         },
         {
           "code": "LAX",
           "city": "Los Angeles",
           "country": "US",
-          "human": 62,
-          "bot": 1383,
-          "total": 1445
+          "human": 63,
+          "bot": 1384,
+          "total": 1447
         },
         {
           "code": "LHR",
@@ -1889,12 +1925,28 @@
           "total": 957
         },
         {
+          "code": "AMS",
+          "city": "Amsterdam",
+          "country": "NL",
+          "human": 86,
+          "bot": 797,
+          "total": 883
+        },
+        {
           "code": "MXP",
           "city": "Milan",
           "country": "IT",
-          "human": 8,
-          "bot": 782,
-          "total": 790
+          "human": 11,
+          "bot": 800,
+          "total": 811
+        },
+        {
+          "code": "MRS",
+          "city": "Marseille",
+          "country": "FR",
+          "human": 85,
+          "bot": 661,
+          "total": 746
         },
         {
           "code": "DFW",
@@ -1905,44 +1957,36 @@
           "total": 649
         },
         {
-          "code": "AMS",
-          "city": "Amsterdam",
-          "country": "NL",
-          "human": 66,
-          "bot": 461,
-          "total": 527
+          "code": "MIA",
+          "city": "Miami",
+          "country": "US",
+          "human": 92,
+          "bot": 552,
+          "total": 644
         },
         {
           "code": "WAW",
           "city": "Warsaw",
           "country": "PL",
           "human": 20,
-          "bot": 461,
-          "total": 481
-        },
-        {
-          "code": "MIA",
-          "city": "Miami",
-          "country": "US",
-          "human": 91,
-          "bot": 376,
-          "total": 467
+          "bot": 512,
+          "total": 532
         },
         {
           "code": "JFK",
           "city": "New York",
           "country": "US",
-          "human": 143,
+          "human": 145,
           "bot": 301,
-          "total": 444
+          "total": 446
         },
         {
           "code": "ORD",
           "city": "Chicago",
           "country": "US",
           "human": 177,
-          "bot": 222,
-          "total": 399
+          "bot": 230,
+          "total": 407
         },
         {
           "code": "ATL",
@@ -1956,17 +2000,17 @@
           "code": "IAD",
           "city": "Ashburn / DC",
           "country": "US",
-          "human": 94,
-          "bot": 207,
-          "total": 301
+          "human": 100,
+          "bot": 223,
+          "total": 323
         },
         {
-          "code": "MRS",
-          "city": "Marseille",
-          "country": "FR",
-          "human": 67,
-          "bot": 223,
-          "total": 290
+          "code": "TLV",
+          "city": "Tel Aviv",
+          "country": "IL",
+          "human": 83,
+          "bot": 147,
+          "total": 230
         },
         {
           "code": "DUS",
@@ -1977,28 +2021,28 @@
           "total": 176
         },
         {
-          "code": "TLV",
-          "city": "Tel Aviv",
-          "country": "IL",
-          "human": 81,
-          "bot": 90,
-          "total": 171
-        },
-        {
           "code": "SEA",
           "city": "Seattle",
           "country": "US",
-          "human": 11,
-          "bot": 66,
-          "total": 77
+          "human": 24,
+          "bot": 76,
+          "total": 100
         },
         {
           "code": "HIO",
           "city": "Portland",
           "country": "US",
-          "human": 31,
-          "bot": 26,
-          "total": 57
+          "human": 32,
+          "bot": 30,
+          "total": 62
+        },
+        {
+          "code": "ARN",
+          "city": "Stockholm",
+          "country": "SE",
+          "human": 41,
+          "bot": 14,
+          "total": 55
         },
         {
           "code": "MCI",
@@ -2009,6 +2053,14 @@
           "total": 53
         },
         {
+          "code": "YUL",
+          "city": "Montreal",
+          "country": "CA",
+          "human": 38,
+          "bot": 11,
+          "total": 49
+        },
+        {
           "code": "DEN",
           "city": "Denver",
           "country": "US",
@@ -2017,45 +2069,29 @@
           "total": 49
         },
         {
-          "code": "ARN",
-          "city": "Stockholm",
-          "country": "SE",
-          "human": 32,
-          "bot": 11,
-          "total": 43
-        },
-        {
           "code": "YTO",
           "city": "YTO",
           "country": "Unknown",
           "human": 30,
-          "bot": 4,
-          "total": 34
-        },
-        {
-          "code": "QRO",
-          "city": "Querétaro",
-          "country": "MX",
-          "human": 27,
-          "bot": 1,
-          "total": 28
+          "bot": 5,
+          "total": 35
         }
       ],
       "countries": [
         [
           "US",
-          911,
-          5980
+          942,
+          6200
         ],
         [
           "FR",
-          127,
-          4603
+          148,
+          5611
         ],
         [
           "DE",
-          740,
-          3385
+          754,
+          3392
         ],
         [
           "GB",
@@ -2063,34 +2099,44 @@
           969
         ],
         [
-          "IT",
-          8,
-          783
+          "NL",
+          86,
+          797
         ],
         [
-          "NL",
-          66,
-          461
+          "IT",
+          11,
+          801
         ],
         [
           "PL",
           20,
-          461
+          512
         ],
         [
           "IL",
-          81,
-          90
+          83,
+          147
+        ],
+        [
+          "CA",
+          43,
+          14
         ],
         [
           "SE",
-          32,
-          11
+          41,
+          14
         ],
         [
           "Unknown",
           30,
-          4
+          5
+        ],
+        [
+          "BG",
+          6,
+          23
         ],
         [
           "MX",
@@ -2099,23 +2145,13 @@
         ],
         [
           "FI",
-          13,
+          14,
           12
         ],
         [
           "CZ",
-          0,
-          19
-        ],
-        [
-          "ES",
-          9,
-          2
-        ],
-        [
-          "CA",
-          6,
-          5
+          1,
+          21
         ]
       ]
     }

@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-09T00:24:20.622Z",
+  "updated": "2026-12-10T04:45:42.060Z",
   "order": [
     {
       "rank": 1,
@@ -11,65 +11,65 @@
       "wins": 5,
       "losses": 8,
       "ties": 0,
-      "moves": 6
+      "moves": 5
     },
     {
       "rank": 2,
-      "teamId": 11,
-      "owner": "IK",
-      "name": "Olave Garden Breadsticks",
-      "wins": 7,
-      "losses": 6,
-      "ties": 0,
-      "moves": 12
-    },
-    {
-      "rank": 3,
       "teamId": 10,
       "owner": "ZS",
       "name": "Tomato Toes",
       "wins": 4,
       "losses": 9,
       "ties": 0,
-      "moves": 24
+      "moves": 21
     },
     {
-      "rank": 4,
+      "rank": 3,
       "teamId": 1,
       "owner": "GM",
       "name": "Big Bawls Wub",
       "wins": 3,
       "losses": 10,
       "ties": 0,
-      "moves": 20
+      "moves": 19
     },
     {
-      "rank": 5,
+      "rank": 4,
       "teamId": 8,
       "owner": "DN",
       "name": "Washington Redskins",
       "wins": 7,
       "losses": 6,
       "ties": 0,
-      "moves": 19
+      "moves": 17
     },
     {
-      "rank": 6,
-      "teamId": 5,
-      "owner": "AR",
-      "name": "Give 'er The Beans ",
-      "wins": 6,
-      "losses": 7,
-      "ties": 0,
-      "moves": 8
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "teamId": 7,
       "owner": "CR",
       "name": "Apes Together Strong",
       "wins": 10,
       "losses": 3,
+      "ties": 0,
+      "moves": 10
+    },
+    {
+      "rank": 6,
+      "teamId": 4,
+      "owner": "AN",
+      "name": "El Fusilado",
+      "wins": 4,
+      "losses": 9,
+      "ties": 0,
+      "moves": 14
+    },
+    {
+      "rank": 7,
+      "teamId": 5,
+      "owner": "AR",
+      "name": "Give 'er The Beans ",
+      "wins": 6,
+      "losses": 7,
       "ties": 0,
       "moves": 10
     },
@@ -81,30 +81,158 @@
       "wins": 9,
       "losses": 4,
       "ties": 0,
-      "moves": 15
+      "moves": 16
     },
     {
       "rank": 9,
-      "teamId": 4,
-      "owner": "AN",
-      "name": "El Fusilado",
-      "wins": 4,
-      "losses": 9,
-      "ties": 0,
-      "moves": 15
-    },
-    {
-      "rank": 10,
       "teamId": 2,
       "owner": "DM",
       "name": "Cracked Unc",
       "wins": 10,
       "losses": 3,
       "ties": 0,
-      "moves": 21
+      "moves": 24
+    },
+    {
+      "rank": 10,
+      "teamId": 11,
+      "owner": "IK",
+      "name": "Olave Garden Breadsticks",
+      "wins": 7,
+      "losses": 6,
+      "ties": 0,
+      "moves": 14
     }
   ],
   "moves": [
+    {
+      "id": "6ae5f7ad-5468-4eea-8f00-71a576504576",
+      "date": "2026-12-09T20:11:42.587Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 5,
+      "owner": "AR",
+      "adds": [
+        "Jason Sanders"
+      ],
+      "drops": [
+        "Deshaun Watson",
+        "Brandon Aubrey"
+      ],
+      "bid": null
+    },
+    {
+      "id": "0f245232-07b7-4123-9e9d-71ebf18a40ca",
+      "date": "2026-12-09T15:46:32.721Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Shedeur Sanders"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "72fc1488-43cb-4592-99ca-e8e6b05967dd",
+      "date": "2026-12-09T15:46:10.026Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Baker Mayfield"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "b3e6a014-20b4-47d0-8360-231137a8a5c4",
+      "date": "2026-12-09T15:42:42.122Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Pat Bryant"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "c1c2a7c5-3d86-4dbe-b789-19b2b81c54cf",
+      "date": "2026-12-09T09:16:25.896Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Isiah Pacheco"
+      ],
+      "drops": [
+        "Drew Stevens"
+      ],
+      "bid": null
+    },
+    {
+      "id": "572e2bce-048a-487e-b518-61e6ec344713",
+      "date": "2026-12-09T09:16:25.896Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Sione Vaki"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "20aa2c55-36bc-4776-9f66-667489616b73",
+      "date": "2026-12-09T09:16:25.895Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 5,
+      "owner": "AR",
+      "adds": [
+        "Emanuel Wilson"
+      ],
+      "drops": [
+        "Jordyn Tyson"
+      ],
+      "bid": null
+    },
+    {
+      "id": "827e960e-6ff2-4a60-8f33-cec359b76ccd",
+      "date": "2026-12-09T09:16:25.895Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Justice Hill"
+      ],
+      "drops": [
+        "Chris Rodriguez Jr."
+      ],
+      "bid": null
+    },
+    {
+      "id": "7048438a-a9cd-4e39-80f3-7fd52511ce28",
+      "date": "2026-12-09T09:16:25.895Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "AJ Barner"
+      ],
+      "drops": [
+        "Devin Singletary"
+      ],
+      "bid": null
+    },
     {
       "id": "61fbe15d-1b58-46f2-b8e6-01fc5f7fdd96",
       "date": "2026-12-06T15:50:31.852Z",
@@ -2153,141 +2281,6 @@
       ],
       "drops": [
         "Cincinnati Bengals D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "a8be155e-ab2e-4ce1-b981-3ae279e2c236",
-      "date": "2026-10-14T07:13:35.777Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 1,
-      "owner": "GM",
-      "adds": [
-        "Tyler Loop"
-      ],
-      "drops": [
-        "Evan McPherson"
-      ],
-      "bid": null
-    },
-    {
-      "id": "79a615ce-d781-4682-b9c5-ea1d0d37141c",
-      "date": "2026-10-14T07:13:35.777Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 2,
-      "owner": "DM",
-      "adds": [
-        "San Francisco 49ers D/ST"
-      ],
-      "drops": [
-        "Sione Vaki"
-      ],
-      "bid": null
-    },
-    {
-      "id": "42a7637a-ab6a-4711-91a0-bd4df7621eeb",
-      "date": "2026-10-14T07:13:35.776Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 8,
-      "owner": "DN",
-      "adds": [
-        "MarShawn Lloyd"
-      ],
-      "drops": [
-        "Caleb Douglas"
-      ],
-      "bid": null
-    },
-    {
-      "id": "fb7e1a23-db52-4638-8981-4347220cd711",
-      "date": "2026-10-14T07:13:35.776Z",
-      "event": "WAIVER",
-      "status": "EXECUTED",
-      "teamId": 4,
-      "owner": "AN",
-      "adds": [
-        "Jordan Love"
-      ],
-      "drops": [
-        "Kalif Raymond"
-      ],
-      "bid": null
-    },
-    {
-      "id": "32103ea0-f528-4264-8ec4-dc3f553a210c",
-      "date": "2026-10-11T15:35:06.570Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 10,
-      "owner": "ZS",
-      "adds": [
-        "Jake Bates"
-      ],
-      "drops": [
-        "Harrison Butker"
-      ],
-      "bid": null
-    },
-    {
-      "id": "d971643e-251f-48dd-89b9-6856560ebcaa",
-      "date": "2026-10-11T15:34:54.593Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 10,
-      "owner": "ZS",
-      "adds": [
-        "Chicago Bears D/ST"
-      ],
-      "drops": [
-        "San Francisco 49ers D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "5ce5e50a-f30b-4789-a502-783a44b5de68",
-      "date": "2026-10-11T15:34:32.206Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 10,
-      "owner": "ZS",
-      "adds": [
-        "Jacoby Brissett"
-      ],
-      "drops": [
-        "Blake Corum"
-      ],
-      "bid": null
-    },
-    {
-      "id": "d590ea04-5e5c-41df-b0e8-cf67e293c565",
-      "date": "2026-10-11T12:31:28.408Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 8,
-      "owner": "DN",
-      "adds": [
-        "Cincinnati Bengals D/ST"
-      ],
-      "drops": [
-        "Indianapolis Colts D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "7c35c78f-226b-46d8-b0d0-c6d894307f84",
-      "date": "2026-10-09T00:51:22.515Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 12,
-      "owner": "JH",
-      "adds": [
-        "Matt Gay"
-      ],
-      "drops": [
-        "Kyle Pitts Sr."
       ],
       "bid": null
     }

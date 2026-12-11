@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-10T04:45:42.060Z",
+  "updated": "2026-12-11T06:51:07.278Z",
   "order": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "wins": 4,
       "losses": 9,
       "ties": 0,
-      "moves": 21
+      "moves": 23
     },
     {
       "rank": 3,
@@ -41,7 +41,7 @@
       "wins": 7,
       "losses": 6,
       "ties": 0,
-      "moves": 17
+      "moves": 16
     },
     {
       "rank": 5,
@@ -51,7 +51,7 @@
       "wins": 10,
       "losses": 3,
       "ties": 0,
-      "moves": 10
+      "moves": 9
     },
     {
       "rank": 6,
@@ -71,7 +71,7 @@
       "wins": 6,
       "losses": 7,
       "ties": 0,
-      "moves": 10
+      "moves": 11
     },
     {
       "rank": 8,
@@ -91,7 +91,7 @@
       "wins": 10,
       "losses": 3,
       "ties": 0,
-      "moves": 24
+      "moves": 23
     },
     {
       "rank": 10,
@@ -105,6 +105,47 @@
     }
   ],
   "moves": [
+    {
+      "id": "96ede1c5-ce0e-4e7c-a99d-b497b65a08fd",
+      "date": "2026-12-10T16:23:16.560Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 5,
+      "owner": "AR",
+      "adds": [
+        "Joe Mixon"
+      ],
+      "drops": [
+        "Austin Ekeler"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5d15bfff-c7aa-4cd7-a1b1-1fef107c9af6",
+      "date": "2026-12-10T15:52:42.708Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Las Vegas Raiders D/ST"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "5b2e5e50-b4f8-467f-93bb-d9db8d90efba",
+      "date": "2026-12-10T15:51:38.566Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Woody Marks"
+      ],
+      "drops": [],
+      "bid": null
+    },
     {
       "id": "6ae5f7ad-5468-4eea-8f00-71a576504576",
       "date": "2026-12-09T20:11:42.587Z",
@@ -2236,51 +2277,6 @@
       ],
       "drops": [
         "Harrison Mevis"
-      ],
-      "bid": null
-    },
-    {
-      "id": "987e9bb3-deda-42f8-b0b3-764fa1aa67c0",
-      "date": "2026-10-14T13:31:53.848Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 7,
-      "owner": "CR",
-      "adds": [
-        "Kirk Cousins"
-      ],
-      "drops": [
-        "Jacksonville Jaguars D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "67bc68d2-3877-4547-bcfb-e4df32d5348d",
-      "date": "2026-10-14T11:02:32.480Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 2,
-      "owner": "DM",
-      "adds": [
-        "Dominic Zvada"
-      ],
-      "drops": [
-        "Josh Downs"
-      ],
-      "bid": null
-    },
-    {
-      "id": "173b60b7-baa3-4b53-95be-6bd47794123f",
-      "date": "2026-10-14T07:14:19.461Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 8,
-      "owner": "DN",
-      "adds": [
-        "Kansas City Chiefs D/ST"
-      ],
-      "drops": [
-        "Cincinnati Bengals D/ST"
       ],
       "bid": null
     }

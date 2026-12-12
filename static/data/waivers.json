@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-11T06:51:07.278Z",
+  "updated": "2026-12-12T06:49:10.050Z",
   "order": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "wins": 4,
       "losses": 9,
       "ties": 0,
-      "moves": 23
+      "moves": 24
     },
     {
       "rank": 3,
@@ -31,7 +31,7 @@
       "wins": 3,
       "losses": 10,
       "ties": 0,
-      "moves": 19
+      "moves": 18
     },
     {
       "rank": 4,
@@ -81,7 +81,7 @@
       "wins": 9,
       "losses": 4,
       "ties": 0,
-      "moves": 16
+      "moves": 15
     },
     {
       "rank": 9,
@@ -91,7 +91,7 @@
       "wins": 10,
       "losses": 3,
       "ties": 0,
-      "moves": 23
+      "moves": 24
     },
     {
       "rank": 10,
@@ -105,6 +105,32 @@
     }
   ],
   "moves": [
+    {
+      "id": "652a6f2a-3180-4c01-8791-d31b86f25960",
+      "date": "2026-12-12T01:44:44.622Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Dylan Sampson"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "5641c3e6-8eb9-4258-aae8-b65bcfe33c4a",
+      "date": "2026-12-11T17:15:11.264Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Ameer Abdullah"
+      ],
+      "drops": [],
+      "bid": null
+    },
     {
       "id": "96ede1c5-ce0e-4e7c-a99d-b497b65a08fd",
       "date": "2026-12-10T16:23:16.560Z",
@@ -2247,36 +2273,6 @@
       ],
       "drops": [
         "Tyjae Spears"
-      ],
-      "bid": null
-    },
-    {
-      "id": "ff620d44-5ed2-4bb0-8417-d0f48649aaac",
-      "date": "2026-10-15T00:07:39.352Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 1,
-      "owner": "GM",
-      "adds": [
-        "Blake Corum"
-      ],
-      "drops": [
-        "Jake Ferguson"
-      ],
-      "bid": null
-    },
-    {
-      "id": "07604b17-1ffa-47fa-8c71-f18082181a9b",
-      "date": "2026-10-14T13:32:34.863Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 9,
-      "owner": "JO",
-      "adds": [
-        "Harrison Butker"
-      ],
-      "drops": [
-        "Harrison Mevis"
       ],
       "bid": null
     }

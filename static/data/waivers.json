@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-12T06:49:10.050Z",
+  "updated": "2026-12-13T05:25:05.072Z",
   "order": [
     {
       "rank": 1,
@@ -41,7 +41,7 @@
       "wins": 7,
       "losses": 6,
       "ties": 0,
-      "moves": 16
+      "moves": 18
     },
     {
       "rank": 5,
@@ -81,7 +81,7 @@
       "wins": 9,
       "losses": 4,
       "ties": 0,
-      "moves": 15
+      "moves": 14
     },
     {
       "rank": 9,
@@ -101,10 +101,41 @@
       "wins": 7,
       "losses": 6,
       "ties": 0,
-      "moves": 14
+      "moves": 13
     }
   ],
   "moves": [
+    {
+      "id": "f7313365-8c3b-421b-94b8-02d407ae3863",
+      "date": "2026-12-13T02:50:21.351Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Cade Otton"
+      ],
+      "drops": [
+        "Xavier Worthy",
+        "Kenny Gainwell"
+      ],
+      "bid": null
+    },
+    {
+      "id": "ea9b1a16-5eac-4769-ba36-a1f8d1787030",
+      "date": "2026-12-13T02:32:02.820Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Jacksonville Jaguars D/ST"
+      ],
+      "drops": [
+        "Buffalo Bills D/ST"
+      ],
+      "bid": null
+    },
     {
       "id": "652a6f2a-3180-4c01-8791-d31b86f25960",
       "date": "2026-12-12T01:44:44.622Z",
@@ -2243,36 +2274,6 @@
       ],
       "drops": [
         "Mike Gesicki"
-      ],
-      "bid": null
-    },
-    {
-      "id": "13ccca52-6b3b-48f4-af63-e84c6c39816f",
-      "date": "2026-10-15T01:45:33.197Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 11,
-      "owner": "IK",
-      "adds": [
-        "Pat Freiermuth"
-      ],
-      "drops": [
-        "T.J. Hockenson"
-      ],
-      "bid": null
-    },
-    {
-      "id": "59020702-979c-4873-b933-2db16c7ca6c6",
-      "date": "2026-10-15T00:24:36.556Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 9,
-      "owner": "JO",
-      "adds": [
-        "Hunter Henry"
-      ],
-      "drops": [
-        "Tyjae Spears"
       ],
       "bid": null
     }

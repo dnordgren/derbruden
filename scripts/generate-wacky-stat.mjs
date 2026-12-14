@@ -67,13 +67,16 @@ export const MAX_SEASON_RANK = 3
 // ESPN payload extraction (pure; unit-tested)
 // ---------------------------------------------------------------------------
 
-// One decided regular-season game from a season payload's schedule.
-// Undecided/future games (winner UNDECIDED, 0-0) and playoff-tier games
-// are dropped so records match the site's regular-season convention.
-export function extractWeeklyGames(league, season) {
+// One decided game from a season payload's schedule. Undecided/future
+// games (winner UNDECIDED, 0-0) are dropped. Playoff-tier games are
+// dropped by default so the history baseline matches the site's
+// regular-season convention; pass { includePlayoffs: true } for the
+// current week's games, which count playoff games ranked against that
+// regular-season baseline.
+export function extractWeeklyGames(league, season, { includePlayoffs = false } = {}) {
   const games = []
   for (const m of league.schedule || []) {
-    if (m.playoffTierType && m.playoffTierType !== 'NONE') continue
+    if (!includePlayoffs && m.playoffTierType && m.playoffTierType !== 'NONE') continue
     if (m.winner !== 'HOME' && m.winner !== 'AWAY') continue
     if (!m.home || !m.away) continue
     const homePts = Number(m.home.totalPoints) || 0
@@ -101,6 +104,8 @@ export function extractWeeklyGames(league, season) {
 // totals are summed from the roster pull's live starter points, and
 // the leader is the provisional winner. Games with a missing roster or
 // an exactly tied total have no provisional winner and are skipped.
+// Playoff games count here (ranked against the regular-season history
+// baseline); only the history baseline is regular-season-only.
 // Same game shape as extractWeeklyGames, plus provisional: true.
 export function liveGames(league, season, week, rostersByTeam) {
   const round2 = n => Math.round(n * 100) / 100
@@ -108,7 +113,6 @@ export function liveGames(league, season, week, rostersByTeam) {
   const games = []
   for (const m of league.schedule || []) {
     if (m.matchupPeriodId !== week) continue
-    if (m.playoffTierType && m.playoffTierType !== 'NONE') continue
     if (!m.home || !m.away) continue
     const home = rostersByTeam[m.home.teamId]
     const away = rostersByTeam[m.away.teamId]
@@ -902,11 +906,11 @@ async function main() {
   if (args.snapshot) {
     // Raw schedule entries for the week, decided or not — extractWeeklyGames
     // only returns decided games, which is exactly what a live snapshot
-    // must NOT filter to.
+    // must NOT filter to. Playoff games count (ranked against the
+    // regular-season history baseline); only the history baseline is
+    // regular-season-only.
     const games = (targetLeague.schedule || [])
-      .filter(
-        m => m.matchupPeriodId === week && (!m.playoffTierType || m.playoffTierType === 'NONE') && m.home && m.away
-      )
+      .filter(m => m.matchupPeriodId === week && m.home && m.away)
       .map(m => ({
         week: m.matchupPeriodId,
         homeId: m.home.teamId,
@@ -944,7 +948,10 @@ async function main() {
     seasonGames.set(y, extractWeeklyGames(league, y))
   }
   const history = buildHistory(seasonGames, season, week)
-  let games = seasonGames.get(season).filter(g => g.week === week)
+  // The current week's decided games include playoffs (ranked against
+  // the regular-season history baseline above); the seasonGames map
+  // stays regular-season-only so the baseline is unaffected.
+  let games = extractWeeklyGames(targetLeague, season, { includePlayoffs: true }).filter(g => g.week === week)
   const teams = extractTeams(targetLeague)
 
   // Roster weeks for the target week (required) and every history week

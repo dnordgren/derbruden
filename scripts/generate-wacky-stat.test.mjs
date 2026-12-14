@@ -86,6 +86,24 @@ test('extractWeeklyGames keeps decided regular-season games only', () => {
   assert.equal(games[0].winnerId, 1)
 })
 
+test('extractWeeklyGames includes decided playoff games with includePlayoffs', () => {
+  const league = {
+    schedule: [
+      {
+        matchupPeriodId: 15,
+        winner: 'AWAY',
+        playoffTierType: 'WINNERS_BRACKET',
+        home: { teamId: 1, totalPoints: 90 },
+        away: { teamId: 2, totalPoints: 95 },
+      },
+    ],
+  }
+  const games = extractWeeklyGames(league, 2026, { includePlayoffs: true })
+  assert.equal(games.length, 1)
+  assert.equal(games[0].margin, 5)
+  assert.equal(games[0].winnerId, 2)
+})
+
 test('buildHistory excludes the target week and later seasons', () => {
   const map = new Map([
     [2025, [game(2025, 13, 150, 90)]],
@@ -347,7 +365,7 @@ test('liveGames sums starters only, picks the provisional winner, rounds to 2dp'
     2: rosterOf([50.05, 30.05]),
   }
   const games = liveGames(LIVE_LEAGUE, 2026, 10, rosters)
-  assert.equal(games.length, 1) // other matchups lack rosters / are playoff / wrong week
+  assert.equal(games.length, 1) // other matchups lack rosters / are the wrong week
   const g = games[0]
   assert.equal(g.homePts, 100.3)
   assert.equal(g.awayPts, 80.1)
@@ -357,6 +375,19 @@ test('liveGames sums starters only, picks the provisional winner, rounds to 2dp'
   assert.equal(g.loserPts, 80.1)
   assert.equal(g.margin, 20.2)
   assert.equal(g.provisional, true)
+})
+
+test('liveGames includes a playoff matchup with rosters', () => {
+  const rosters = {
+    7: rosterOf([70, 40]),
+    8: rosterOf([60, 30]),
+  }
+  const games = liveGames(LIVE_LEAGUE, 2026, 10, rosters)
+  assert.equal(games.length, 1)
+  assert.equal(games[0].winnerId, 7)
+  assert.equal(games[0].winnerPts, 110)
+  assert.equal(games[0].loserPts, 90)
+  assert.equal(games[0].provisional, true)
 })
 
 test('liveGames skips an exactly tied matchup (no provisional winner yet)', () => {

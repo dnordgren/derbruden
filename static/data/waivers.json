@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-13T05:25:05.072Z",
+  "updated": "2026-12-14T04:41:52.001Z",
   "order": [
     {
       "rank": 1,
@@ -61,7 +61,7 @@
       "wins": 4,
       "losses": 9,
       "ties": 0,
-      "moves": 14
+      "moves": 13
     },
     {
       "rank": 7,
@@ -81,7 +81,7 @@
       "wins": 9,
       "losses": 4,
       "ties": 0,
-      "moves": 14
+      "moves": 15
     },
     {
       "rank": 9,
@@ -105,6 +105,21 @@
     }
   ],
   "moves": [
+    {
+      "id": "ea231ed4-9498-4237-a321-d433ccdffb5c",
+      "date": "2026-12-13T17:54:51.897Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Carolina Panthers D/ST"
+      ],
+      "drops": [
+        "Houston Texans D/ST"
+      ],
+      "bid": null
+    },
     {
       "id": "f7313365-8c3b-421b-94b8-02d407ae3863",
       "date": "2026-12-13T02:50:21.351Z",
@@ -2259,21 +2274,6 @@
       ],
       "drops": [
         "Brian Thomas Jr."
-      ],
-      "bid": null
-    },
-    {
-      "id": "16090149-d7c4-4875-8d0f-69a838d3ab20",
-      "date": "2026-10-15T11:06:50.015Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 4,
-      "owner": "AN",
-      "adds": [
-        "Evan McPherson"
-      ],
-      "drops": [
-        "Mike Gesicki"
       ],
       "bid": null
     }

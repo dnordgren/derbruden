@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-16T06:49:29.434Z",
+  "updated": "2026-12-16T21:57:47.250Z",
   "order": [
     {
       "rank": 1,
@@ -15,26 +15,16 @@
     },
     {
       "rank": 2,
-      "teamId": 10,
-      "owner": "ZS",
-      "name": "Tomato Toes",
-      "wins": 4,
-      "losses": 9,
-      "ties": 0,
-      "moves": 24
-    },
-    {
-      "rank": 3,
       "teamId": 1,
       "owner": "GM",
       "name": "Big Bawls Wub",
       "wins": 3,
       "losses": 10,
       "ties": 0,
-      "moves": 18
+      "moves": 17
     },
     {
-      "rank": 4,
+      "rank": 3,
       "teamId": 8,
       "owner": "DN",
       "name": "Washington Redskins",
@@ -44,7 +34,7 @@
       "moves": 18
     },
     {
-      "rank": 5,
+      "rank": 4,
       "teamId": 7,
       "owner": "CR",
       "name": "Apes Together Strong",
@@ -54,7 +44,7 @@
       "moves": 9
     },
     {
-      "rank": 6,
+      "rank": 5,
       "teamId": 4,
       "owner": "AN",
       "name": "El Fusilado",
@@ -64,7 +54,7 @@
       "moves": 13
     },
     {
-      "rank": 7,
+      "rank": 6,
       "teamId": 5,
       "owner": "AR",
       "name": "Give 'er The Beans ",
@@ -74,7 +64,7 @@
       "moves": 11
     },
     {
-      "rank": 8,
+      "rank": 7,
       "teamId": 9,
       "owner": "JO",
       "name": "Adam's Revenge",
@@ -84,12 +74,22 @@
       "moves": 15
     },
     {
-      "rank": 9,
+      "rank": 8,
       "teamId": 2,
       "owner": "DM",
       "name": "Cracked Unc",
       "wins": 10,
       "losses": 3,
+      "ties": 0,
+      "moves": 24
+    },
+    {
+      "rank": 9,
+      "teamId": 10,
+      "owner": "ZS",
+      "name": "Tomato Toes",
+      "wins": 4,
+      "losses": 9,
       "ties": 0,
       "moves": 24
     },
@@ -101,10 +101,38 @@
       "wins": 7,
       "losses": 6,
       "ties": 0,
-      "moves": 13
+      "moves": 14
     }
   ],
   "moves": [
+    {
+      "id": "7366ba3f-797b-48f3-b396-3ac6e00b0566",
+      "date": "2026-12-16T08:46:16.482Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Sean Tucker"
+      ],
+      "drops": [
+        "AJ Barner"
+      ],
+      "bid": null
+    },
+    {
+      "id": "559fc0a2-00c7-4ee7-9ae0-115dfe329447",
+      "date": "2026-12-16T08:46:16.482Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Kansas City Chiefs D/ST"
+      ],
+      "drops": [],
+      "bid": null
+    },
     {
       "id": "ea231ed4-9498-4237-a321-d433ccdffb5c",
       "date": "2026-12-13T17:54:51.897Z",
@@ -2244,36 +2272,6 @@
       ],
       "drops": [
         "Romeo Doubs"
-      ],
-      "bid": null
-    },
-    {
-      "id": "b6856d90-ad2a-490f-ae64-a1404f97801e",
-      "date": "2026-10-15T23:32:12.173Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 1,
-      "owner": "GM",
-      "adds": [
-        "Indianapolis Colts D/ST"
-      ],
-      "drops": [
-        "Keon Coleman"
-      ],
-      "bid": null
-    },
-    {
-      "id": "987bbc41-9a98-4ce0-8f53-feab132bb9c4",
-      "date": "2026-10-15T13:14:22.588Z",
-      "event": "FREEAGENT",
-      "status": "EXECUTED",
-      "teamId": 10,
-      "owner": "ZS",
-      "adds": [
-        "Wan'Dale Robinson"
-      ],
-      "drops": [
-        "Brian Thomas Jr."
       ],
       "bid": null
     }

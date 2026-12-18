@@ -235,15 +235,16 @@ roast-trade.mjs posted-trades.json --dry-run` prints the research packet;
 ## Transactions
 
 - `scripts/generate-waivers.mjs` fetches `view=mTeam` (teams carry
-  `waiverRank`, lower is better priority) and waiver transactions
-  (`view=mTransactions2`, filter types `FREEAGENT` + `WAIVER`) and merges them
-  into a season ledger in `static/data/waivers.json`, keyed by transaction id
-  (fresh records win, so a PROPOSED claim that later executes updates in
-  place). ESPN's transaction feed only covers the current scoring week, so
-  rebuilding the file from scratch each run would drop every prior week;
-  the ledger keeps the season's history, newest first, capped at 150 moves.
-  A run whose fetch comes back empty keeps the existing ledger and only
-  logs a warning.
+  `waiverRank`, lower is better priority, and the response carries the
+  current `scoringPeriodId`) and waiver transactions
+  (`view=mTransactions2&scoringPeriodId=1..N`, filter types `FREEAGENT` +
+  `WAIVER`) and merges them into a full-season ledger in
+  `static/data/waivers.json`, keyed by transaction id (fresh records win,
+  so a PROPOSED claim that later executes updates in place). Fetching
+  every scoring period keeps the ledger self-healing if a daily run is
+  missed, and keeping the ledger uncapped (newest first) preserves full
+  season history and accurate move totals. A run whose fetch comes back
+  empty keeps the existing ledger and only logs a warning.
 - Needs BOTH `ESPN_S2` and `SWID` (same auth quirk as trades). Player names
   resolve from `sports.core.api.espn.com`; cache lives in
   `scripts/waiver-players.json` keyed `<season>:<playerId>`, pruned to the
@@ -252,7 +253,7 @@ roast-trade.mjs posted-trades.json --dry-run` prints the research packet;
   for DST) publishes `transactions.html` + `waivers.json` with a two-path
   invalidation, then commits when files changed. Idle runs change nothing.
 - Moves keep statuses EXECUTED and PROPOSED only; declined/failed claims are
-  dropped. List is capped at the 150 most recent.
+  dropped. The full season is retained with no move cap.
 - `deploy-static` excludes `data/waivers.json` from the recursive rm/sync
   (like `trades.json`) so full deploys never delete it or give it immutable
   caching.

@@ -3,9 +3,9 @@
 // this season's waiver moves, then writes static/data/waivers.json for
 // src/transactions.html to render client-side.
 //
-// The JSON is rebuilt from scratch on every run, so only the current season
-// is ever retained. The player-name cache (scripts/waiver-players.json) is
-// pruned to the current season too.
+// Moves are merged into a full-season ledger (newest first, uncapped) for
+// the current season, and the player-name cache (scripts/waiver-players.json)
+// is pruned to the current season too.
 //
 // Usage:
 //   node scripts/generate-waivers.mjs [--dry-run]
@@ -28,7 +28,6 @@ const CORE_BASE = 'https://sports.core.api.espn.com/v2/sports/football/leagues/n
 
 const MOVE_TYPES = ['FREEAGENT', 'WAIVER']
 const KEPT_STATUSES = new Set(['EXECUTED', 'PROPOSED'])
-const MAX_MOVES = 150
 
 const CONFIG_KEYS = ['LEAGUE_ID', 'LEAGUE_YEAR', 'ESPN_S2', 'SWID', 'LEAGUE_HOST', 'WAIVERS_FILE']
 
@@ -145,14 +144,13 @@ function loadPreviousMoves(file, season) {
 
 // Merge one run's transactions into the season ledger, keyed by transaction
 // id (fresh records win, so a PROPOSED claim that later executes updates in
-// place). ESPN's transaction feed only covers the current scoring week, so
-// rebuilding the file from scratch each run would drop every prior week;
-// the ledger keeps the season's history. Newest first, capped at maxMoves.
-export function mergeMoves(previous, fresh, maxMoves = MAX_MOVES) {
+// place). Keeping the full season ledger uncapped ensures the waiver-order
+// move counts and table reflect every move of the season. Newest first.
+export function mergeMoves(previous, fresh) {
   const byId = new Map()
   for (const m of previous ?? []) if (m?.id != null) byId.set(String(m.id), m)
   for (const m of fresh ?? []) if (m?.id != null) byId.set(String(m.id), m)
-  return [...byId.values()].sort((a, b) => new Date(b.date ?? 0) - new Date(a.date ?? 0)).slice(0, maxMoves)
+  return [...byId.values()].sort((a, b) => new Date(b.date ?? 0) - new Date(a.date ?? 0))
 }
 
 // Only the current season stays in the cache file.
@@ -193,18 +191,37 @@ async function fetchTeams(fetchImpl, url, env) {
   const data = await fetchJson(fetchImpl, `${url}?view=mTeam`, {
     headers: { Cookie: authCookie(env) },
   })
-  return Array.isArray(data.teams) ? data.teams : []
+  const teams = Array.isArray(data.teams) ? data.teams : []
+  const scoringPeriodId =
+    Number.isInteger(data.scoringPeriodId) && data.scoringPeriodId > 0 ? data.scoringPeriodId : null
+  return { teams, scoringPeriodId }
 }
 
-async function fetchMovesRaw(fetchImpl, url, env) {
+async function fetchMovesForPeriod(fetchImpl, url, env, period) {
   const filter = { transactions: { filterType: { value: MOVE_TYPES } } }
-  const data = await fetchJson(fetchImpl, `${url}?view=mTransactions2`, {
+  const query = period != null ? `view=mTransactions2&scoringPeriodId=${period}` : 'view=mTransactions2'
+  const data = await fetchJson(fetchImpl, `${url}?${query}`, {
     headers: {
       Cookie: authCookie(env),
       'X-Fantasy-Filter': JSON.stringify(filter),
     },
   })
   return Array.isArray(data.transactions) ? data.transactions : []
+}
+
+async function fetchMovesRaw(fetchImpl, url, env, maxPeriod) {
+  if (!Number.isInteger(maxPeriod) || maxPeriod <= 0) {
+    return fetchMovesForPeriod(fetchImpl, url, env, null)
+  }
+  const byId = new Map()
+  for (let period = 1; period <= maxPeriod; period++) {
+    const txs = await fetchMovesForPeriod(fetchImpl, url, env, period)
+    for (const tx of txs) {
+      const id = tx?.id ?? tx?.transactionId
+      if (id != null) byId.set(String(id), tx)
+    }
+  }
+  return [...byId.values()]
 }
 
 // Season year: Aug-Dec maps to the current calendar year, Jan-Jul to the
@@ -229,7 +246,8 @@ export async function main(argv, fetchImpl = globalThis.fetch, paths = {}) {
   const players = prunePlayers(loadPlayerCache(playersFile), season)
 
   const url = leagueUrl(env)
-  const [teams, raw] = await Promise.all([fetchTeams(fetchImpl, url, env), fetchMovesRaw(fetchImpl, url, env)])
+  const { teams, scoringPeriodId } = await fetchTeams(fetchImpl, url, env)
+  const raw = await fetchMovesRaw(fetchImpl, url, env, scoringPeriodId)
 
   // Resolve every name first so no move ever shows a "Player N" placeholder.
   const kept = raw.filter(tx => KEPT_STATUSES.has(tx.status))
@@ -251,10 +269,9 @@ export async function main(argv, fetchImpl = globalThis.fetch, paths = {}) {
     .filter(Boolean)
     .sort((a, b) => new Date(b.date ?? 0) - new Date(a.date ?? 0))
 
-  // ESPN's transaction feed only covers the current scoring week, so the
-  // published file is a season ledger: merge this run's moves into it
-  // instead of replacing it. A quiet run (no new transactions) leaves the
-  // ledger untouched.
+  // Merge every period's moves into the existing season ledger so prior
+  // history survives even if ESPN returns empty or ages out an earlier period.
+  // A quiet run (no transactions returned) leaves the ledger untouched.
   const previousMoves = loadPreviousMoves(dataFile, season) ?? []
   if (withNames.length === 0 && previousMoves.length > 0) {
     console.warn(

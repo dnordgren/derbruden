@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-17T18:43:52.804Z",
+  "updated": "2026-12-18T01:53:43.602Z",
   "order": [
     {
       "rank": 1,
@@ -11,7 +11,7 @@
       "wins": 5,
       "losses": 8,
       "ties": 0,
-      "moves": 5
+      "moves": 8
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "wins": 3,
       "losses": 10,
       "ties": 0,
-      "moves": 17
+      "moves": 28
     },
     {
       "rank": 3,
@@ -31,7 +31,7 @@
       "wins": 7,
       "losses": 6,
       "ties": 0,
-      "moves": 18
+      "moves": 30
     },
     {
       "rank": 4,
@@ -41,7 +41,7 @@
       "wins": 10,
       "losses": 3,
       "ties": 0,
-      "moves": 9
+      "moves": 14
     },
     {
       "rank": 5,
@@ -51,7 +51,7 @@
       "wins": 4,
       "losses": 9,
       "ties": 0,
-      "moves": 12
+      "moves": 23
     },
     {
       "rank": 6,
@@ -61,7 +61,7 @@
       "wins": 6,
       "losses": 7,
       "ties": 0,
-      "moves": 11
+      "moves": 15
     },
     {
       "rank": 7,
@@ -71,7 +71,7 @@
       "wins": 9,
       "losses": 4,
       "ties": 0,
-      "moves": 15
+      "moves": 19
     },
     {
       "rank": 8,
@@ -81,7 +81,7 @@
       "wins": 10,
       "losses": 3,
       "ties": 0,
-      "moves": 25
+      "moves": 40
     },
     {
       "rank": 9,
@@ -91,7 +91,7 @@
       "wins": 4,
       "losses": 9,
       "ties": 0,
-      "moves": 24
+      "moves": 31
     },
     {
       "rank": 10,
@@ -101,10 +101,23 @@
       "wins": 7,
       "losses": 6,
       "ties": 0,
-      "moves": 14
+      "moves": 23
     }
   ],
   "moves": [
+    {
+      "id": "7e1398ea-78ae-4ed5-a5e7-c6a29fe0c0a1",
+      "date": "2026-12-17T21:04:18.308Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "New York Giants D/ST"
+      ],
+      "drops": [],
+      "bid": null
+    },
     {
       "id": "3c5c4aa5-9b1f-4ec3-b56a-b16230b0a620",
       "date": "2026-12-17T14:40:40.188Z",
@@ -2269,6 +2282,1170 @@
       "owner": "ZS",
       "adds": [
         "Blake Grupe"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "c620eeb7-0a18-4f21-b043-519854cc1a10",
+      "date": "2026-10-15T23:42:08.688Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Dameon Pierce"
+      ],
+      "drops": [
+        "Romeo Doubs"
+      ],
+      "bid": null
+    },
+    {
+      "id": "b6856d90-ad2a-490f-ae64-a1404f97801e",
+      "date": "2026-10-15T23:32:12.173Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Indianapolis Colts D/ST"
+      ],
+      "drops": [
+        "Keon Coleman"
+      ],
+      "bid": null
+    },
+    {
+      "id": "987bbc41-9a98-4ce0-8f53-feab132bb9c4",
+      "date": "2026-10-15T13:14:22.588Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Wan'Dale Robinson"
+      ],
+      "drops": [
+        "Brian Thomas Jr."
+      ],
+      "bid": null
+    },
+    {
+      "id": "16090149-d7c4-4875-8d0f-69a838d3ab20",
+      "date": "2026-10-15T11:06:50.015Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Evan McPherson"
+      ],
+      "drops": [
+        "Mike Gesicki"
+      ],
+      "bid": null
+    },
+    {
+      "id": "13ccca52-6b3b-48f4-af63-e84c6c39816f",
+      "date": "2026-10-15T01:45:33.197Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Pat Freiermuth"
+      ],
+      "drops": [
+        "T.J. Hockenson"
+      ],
+      "bid": null
+    },
+    {
+      "id": "59020702-979c-4873-b933-2db16c7ca6c6",
+      "date": "2026-10-15T00:24:36.556Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Hunter Henry"
+      ],
+      "drops": [
+        "Tyjae Spears"
+      ],
+      "bid": null
+    },
+    {
+      "id": "ff620d44-5ed2-4bb0-8417-d0f48649aaac",
+      "date": "2026-10-15T00:07:39.352Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Blake Corum"
+      ],
+      "drops": [
+        "Jake Ferguson"
+      ],
+      "bid": null
+    },
+    {
+      "id": "07604b17-1ffa-47fa-8c71-f18082181a9b",
+      "date": "2026-10-14T13:32:34.863Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Harrison Butker"
+      ],
+      "drops": [
+        "Harrison Mevis"
+      ],
+      "bid": null
+    },
+    {
+      "id": "987e9bb3-deda-42f8-b0b3-764fa1aa67c0",
+      "date": "2026-10-14T13:31:53.848Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "Kirk Cousins"
+      ],
+      "drops": [
+        "Jacksonville Jaguars D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "67bc68d2-3877-4547-bcfb-e4df32d5348d",
+      "date": "2026-10-14T11:02:32.480Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Dominic Zvada"
+      ],
+      "drops": [
+        "Josh Downs"
+      ],
+      "bid": null
+    },
+    {
+      "id": "173b60b7-baa3-4b53-95be-6bd47794123f",
+      "date": "2026-10-14T07:14:19.461Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Kansas City Chiefs D/ST"
+      ],
+      "drops": [
+        "Cincinnati Bengals D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "a8be155e-ab2e-4ce1-b981-3ae279e2c236",
+      "date": "2026-10-14T07:13:35.777Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Tyler Loop"
+      ],
+      "drops": [
+        "Evan McPherson"
+      ],
+      "bid": null
+    },
+    {
+      "id": "79a615ce-d781-4682-b9c5-ea1d0d37141c",
+      "date": "2026-10-14T07:13:35.777Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "San Francisco 49ers D/ST"
+      ],
+      "drops": [
+        "Sione Vaki"
+      ],
+      "bid": null
+    },
+    {
+      "id": "42a7637a-ab6a-4711-91a0-bd4df7621eeb",
+      "date": "2026-10-14T07:13:35.776Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "MarShawn Lloyd"
+      ],
+      "drops": [
+        "Caleb Douglas"
+      ],
+      "bid": null
+    },
+    {
+      "id": "fb7e1a23-db52-4638-8981-4347220cd711",
+      "date": "2026-10-14T07:13:35.776Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Jordan Love"
+      ],
+      "drops": [
+        "Kalif Raymond"
+      ],
+      "bid": null
+    },
+    {
+      "id": "32103ea0-f528-4264-8ec4-dc3f553a210c",
+      "date": "2026-10-11T15:35:06.570Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Jake Bates"
+      ],
+      "drops": [
+        "Harrison Butker"
+      ],
+      "bid": null
+    },
+    {
+      "id": "d971643e-251f-48dd-89b9-6856560ebcaa",
+      "date": "2026-10-11T15:34:54.593Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Chicago Bears D/ST"
+      ],
+      "drops": [
+        "San Francisco 49ers D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5ce5e50a-f30b-4789-a502-783a44b5de68",
+      "date": "2026-10-11T15:34:32.206Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Jacoby Brissett"
+      ],
+      "drops": [
+        "Blake Corum"
+      ],
+      "bid": null
+    },
+    {
+      "id": "d590ea04-5e5c-41df-b0e8-cf67e293c565",
+      "date": "2026-10-11T12:31:28.408Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Cincinnati Bengals D/ST"
+      ],
+      "drops": [
+        "Indianapolis Colts D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "7c35c78f-226b-46d8-b0d0-c6d894307f84",
+      "date": "2026-10-09T00:51:22.515Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 12,
+      "owner": "JH",
+      "adds": [
+        "Matt Gay"
+      ],
+      "drops": [
+        "Kyle Pitts Sr."
+      ],
+      "bid": null
+    },
+    {
+      "id": "983bb70d-94a0-42b0-b24d-5ff75d61ade7",
+      "date": "2026-10-08T12:25:00.825Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 5,
+      "owner": "AR",
+      "adds": [
+        "Will Shipley"
+      ],
+      "drops": [
+        "Joe Mixon"
+      ],
+      "bid": null
+    },
+    {
+      "id": "c9681d0c-6f7a-47c1-aec1-90dca3135fbd",
+      "date": "2026-10-08T00:17:13.909Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "Jacksonville Jaguars D/ST"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "83d30806-8406-47bf-ad76-c1910091206c",
+      "date": "2026-10-07T15:01:00.315Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Indianapolis Colts D/ST"
+      ],
+      "drops": [
+        "Green Bay Packers D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "945a8135-5a39-477b-95e9-95a1603a5bba",
+      "date": "2026-10-07T14:15:05.998Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Sione Vaki"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "cb874f95-efde-4a11-9ac5-4926d9c4306c",
+      "date": "2026-10-07T11:08:37.541Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Mike Gesicki"
+      ],
+      "drops": [
+        "Cincinnati Bengals D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "1c580b5f-1132-4a91-998a-a9d9d50d9634",
+      "date": "2026-10-07T07:21:08.614Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "T.J. Hockenson"
+      ],
+      "drops": [
+        "Dalton Schultz"
+      ],
+      "bid": null
+    },
+    {
+      "id": "f0f7098a-0da6-4be0-a0fc-48c63764963c",
+      "date": "2026-10-07T07:21:08.613Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Keon Coleman"
+      ],
+      "drops": [
+        "Tank Bigsby"
+      ],
+      "bid": null
+    },
+    {
+      "id": "b879f8c3-d419-4f13-8ae8-a0b328789bfe",
+      "date": "2026-10-07T07:21:08.613Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Denzel Boston"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "b40384ee-9a35-451e-b995-700bc0d3b38b",
+      "date": "2026-10-07T07:21:08.612Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 5,
+      "owner": "AR",
+      "adds": [
+        "Joe Mixon"
+      ],
+      "drops": [
+        "AJ Dillon"
+      ],
+      "bid": null
+    },
+    {
+      "id": "7da3912e-d759-4cad-99d5-3b1c39b02b4b",
+      "date": "2026-10-04T15:00:13.736Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "George Holani"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "bb045322-bdb5-47af-85ee-ad3077dae325",
+      "date": "2026-10-02T19:08:43.228Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Kenyon Sadiq"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "9cdd1a0c-0687-4a60-a905-44105e5aeedc",
+      "date": "2026-10-01T04:22:09.615Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Alvin Kamara"
+      ],
+      "drops": [
+        "Kansas City Chiefs D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "06f5a9ab-4624-4fef-b96d-aa373963ce79",
+      "date": "2026-09-30T17:53:27.878Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 5,
+      "owner": "AR",
+      "adds": [
+        "AJ Dillon"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "9199a8fe-835d-4a18-ab6e-d9c7d153ad9f",
+      "date": "2026-09-30T15:01:01.376Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Khalil Shakir"
+      ],
+      "drops": [
+        "Denzel Boston"
+      ],
+      "bid": null
+    },
+    {
+      "id": "8870cad1-ea02-4122-aa4d-235c788dbc85",
+      "date": "2026-09-30T15:01:00.880Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Green Bay Packers D/ST"
+      ],
+      "drops": [
+        "Carolina Panthers D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5e8d15ce-1342-4ae5-bd3b-6e348a2b1a4f",
+      "date": "2026-09-30T11:36:17.783Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "Buffalo Bills D/ST"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "94d4cd84-bf1b-4986-9295-ed5085b30323",
+      "date": "2026-09-30T11:07:03.361Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Kalif Raymond"
+      ],
+      "drops": [
+        "Pat Freiermuth"
+      ],
+      "bid": null
+    },
+    {
+      "id": "41016e06-1183-45c4-872a-2cb79eac9b67",
+      "date": "2026-09-30T07:00:10.988Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 12,
+      "owner": "JH",
+      "adds": [
+        "Sam Darnold"
+      ],
+      "drops": [
+        "Kaelon Black"
+      ],
+      "bid": null
+    },
+    {
+      "id": "3ef7cb77-f938-4a49-ba05-b2ad6dd9441f",
+      "date": "2026-09-30T07:00:10.987Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Spencer Shrader"
+      ],
+      "drops": [
+        "Jake Bates"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5c9ed301-4f8f-4e04-89a9-5c12b82b831b",
+      "date": "2026-09-30T07:00:10.987Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "Braelon Allen"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "3b935eec-94ff-4fe0-9082-af7b7e609565",
+      "date": "2026-09-30T07:00:10.986Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Ollie Gordon II"
+      ],
+      "drops": [
+        "Darren Waller"
+      ],
+      "bid": null
+    },
+    {
+      "id": "d691c317-6660-4fbc-b511-bc6fba553448",
+      "date": "2026-09-30T07:00:10.986Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 12,
+      "owner": "JH",
+      "adds": [
+        "Juwan Johnson"
+      ],
+      "drops": [
+        "Rashid Shaheed"
+      ],
+      "bid": null
+    },
+    {
+      "id": "b523c8aa-53a1-45eb-9f65-09bb6317b621",
+      "date": "2026-09-27T16:36:13.251Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Tre Tucker"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "bff8821c-7bff-426c-b677-31bd78aab41d",
+      "date": "2026-09-27T15:53:21.080Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Emanuel Wilson"
+      ],
+      "drops": [
+        "Jonah Coleman"
+      ],
+      "bid": null
+    },
+    {
+      "id": "e85b9726-c892-42c3-8a35-51fdaceba78b",
+      "date": "2026-09-27T13:42:22.412Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Tyreek Hill"
+      ],
+      "drops": [
+        "Quentin Johnston"
+      ],
+      "bid": null
+    },
+    {
+      "id": "07256b4e-650e-44fc-be59-dab3c0dc5254",
+      "date": "2026-09-27T13:19:40.118Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Trevor Lawrence"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "209b41f2-b392-491e-9714-66e873e1a537",
+      "date": "2026-09-26T00:28:03.856Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Chase McLaughlin"
+      ],
+      "drops": [
+        "Eddy Pineiro"
+      ],
+      "bid": null
+    },
+    {
+      "id": "25e814ac-a175-4437-b497-8e2680cc02b6",
+      "date": "2026-09-25T13:41:24.368Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Harrison Butker"
+      ],
+      "drops": [
+        "Cameron Dicker"
+      ],
+      "bid": null
+    },
+    {
+      "id": "612e8f57-0088-4bd8-a0cf-a75e87d986ca",
+      "date": "2026-09-24T07:38:42.974Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Kyler Murray"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "a6231f82-8e2e-46fd-8d17-2b5ce2cb4776",
+      "date": "2026-09-23T16:57:08.556Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Cincinnati Bengals D/ST"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "6bb74752-2959-45a9-8751-0c230ecc7e6a",
+      "date": "2026-09-23T13:14:27.116Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Darren Waller"
+      ],
+      "drops": [
+        "Makai Lemon"
+      ],
+      "bid": null
+    },
+    {
+      "id": "12a8f906-bafe-44a9-be50-9d0fe103172b",
+      "date": "2026-09-23T12:06:01.294Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Tank Bigsby"
+      ],
+      "drops": [
+        "Alec Pierce"
+      ],
+      "bid": null
+    },
+    {
+      "id": "b777d4cc-d669-4c46-86cd-6423ce10c448",
+      "date": "2026-09-23T07:34:37.173Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Carolina Panthers D/ST"
+      ],
+      "drops": [
+        "Los Angeles Chargers D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "25821642-3b29-4e29-8f23-93dfb2024c12",
+      "date": "2026-09-23T07:20:02.705Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Evan McPherson"
+      ],
+      "drops": [
+        "Chris Boswell"
+      ],
+      "bid": null
+    },
+    {
+      "id": "a4a92063-303c-4b42-9803-b484a98cd866",
+      "date": "2026-09-23T07:20:02.704Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Josh Downs"
+      ],
+      "drops": [
+        "MarShawn Lloyd"
+      ],
+      "bid": null
+    },
+    {
+      "id": "0c544136-9838-443a-a559-6d1419ee3273",
+      "date": "2026-09-23T07:20:02.703Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Minnesota Vikings D/ST"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "56c564d5-bbf0-49d5-91f2-0d4916367c50",
+      "date": "2026-09-23T07:20:02.703Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Jonah Coleman"
+      ],
+      "drops": [
+        "Tampa Bay Buccaneers D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "3bcc73a5-a76d-4a3c-aef5-3ba03f108bd0",
+      "date": "2026-09-23T07:20:02.686Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Tyler Shough"
+      ],
+      "drops": [
+        "Devin Singletary"
+      ],
+      "bid": null
+    },
+    {
+      "id": "7e7514c6-5c22-41f4-a186-6a98f44b1176",
+      "date": "2026-09-23T07:20:02.686Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 5,
+      "owner": "AR",
+      "adds": [
+        "Bryce Young"
+      ],
+      "drops": [
+        "Kyler Murray"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5a9f575f-f158-4a07-8911-9d5f71e26e70",
+      "date": "2026-09-23T07:20:02.686Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Denzel Boston"
+      ],
+      "drops": [
+        "Tyler Allgeier"
+      ],
+      "bid": null
+    },
+    {
+      "id": "16511eca-09fb-438c-bdbe-3711b9d951f3",
+      "date": "2026-09-23T07:20:02.685Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Dalton Schultz"
+      ],
+      "drops": [
+        "Michael Mayer"
+      ],
+      "bid": null
+    },
+    {
+      "id": "e18a457e-5413-408b-a554-0cf9cf169db2",
+      "date": "2026-09-20T19:48:40.088Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Trevor Lawrence"
+      ],
+      "drops": [
+        "Malachi Fields"
+      ],
+      "bid": null
+    },
+    {
+      "id": "b9bd47e3-647d-4beb-8eca-2cb01192c9f3",
+      "date": "2026-09-20T16:06:46.428Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Kansas City Chiefs D/ST"
+      ],
+      "drops": [
+        "Keenan Allen"
+      ],
+      "bid": null
+    },
+    {
+      "id": "20dcbf71-88d0-4f62-b3c7-ef7ddd904d37",
+      "date": "2026-09-20T14:04:25.556Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Devin Singletary"
+      ],
+      "drops": [
+        "Jonah Coleman"
+      ],
+      "bid": null
+    },
+    {
+      "id": "fa95b00a-b40c-4cdb-b95a-345532343f00",
+      "date": "2026-09-18T17:30:47.203Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Romeo Doubs"
+      ],
+      "drops": [
+        "De'Zhaun Stribling"
+      ],
+      "bid": null
+    },
+    {
+      "id": "4f2922cf-c194-4589-9099-6b394c6fc4c5",
+      "date": "2026-09-18T11:56:56.125Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Jayden Reed"
+      ],
+      "drops": [
+        "Tre Tucker"
+      ],
+      "bid": null
+    },
+    {
+      "id": "7ac17f1b-647a-4e94-957a-41b4f8cf6168",
+      "date": "2026-09-17T13:46:30.079Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "San Francisco 49ers D/ST"
+      ],
+      "drops": [
+        "Jacksonville Jaguars D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "0450c20b-228a-46d3-893f-34916787f206",
+      "date": "2026-09-17T04:49:28.814Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Caleb Douglas"
+      ],
+      "drops": [
+        "Jayden Reed"
+      ],
+      "bid": null
+    },
+    {
+      "id": "61f35b81-e277-418d-9093-1780a901683e",
+      "date": "2026-09-16T13:59:29.698Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Tampa Bay Buccaneers D/ST"
+      ],
+      "drops": [
+        "Baker Mayfield"
+      ],
+      "bid": null
+    },
+    {
+      "id": "1347c2c6-77bb-4017-bb7d-2f818718fd7c",
+      "date": "2026-09-16T07:24:51.942Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Devaughn Vele"
+      ],
+      "drops": [
+        "Tyrone Tracy Jr."
+      ],
+      "bid": null
+    },
+    {
+      "id": "08b78e38-d226-463c-829a-8e41f5fdd879",
+      "date": "2026-09-16T07:24:51.942Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 4,
+      "owner": "AN",
+      "adds": [
+        "Pat Freiermuth"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "25a94efc-c944-4235-98aa-adf01d0cf50d",
+      "date": "2026-09-16T07:24:51.942Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Dontayvion Wicks"
+      ],
+      "drops": [
+        "Jacob Saylors"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5737956b-bd50-46a2-9dd5-e6a97ca6fa53",
+      "date": "2026-09-16T07:24:51.940Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "Jalen Coker"
+      ],
+      "drops": [
+        "Wan'Dale Robinson"
+      ],
+      "bid": null
+    },
+    {
+      "id": "c8802cfc-512a-4274-bc46-89ed81e28e4b",
+      "date": "2026-09-13T18:45:37.190Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Tyler Allgeier"
+      ],
+      "drops": [
+        "Minnesota Vikings D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "8fa1c1fe-5ebd-4270-bcbf-f06bf9da01b4",
+      "date": "2026-09-13T16:55:45.686Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Malachi Fields"
+      ],
+      "drops": [
+        "Trevor Lawrence"
+      ],
+      "bid": null
+    },
+    {
+      "id": "dede75f1-65c8-49a3-a292-aa28a662c882",
+      "date": "2026-09-13T14:44:50.704Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 8,
+      "owner": "DN",
+      "adds": [
+        "Los Angeles Chargers D/ST"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "ffdfdcde-4417-4847-811a-b2399b7bdbb1",
+      "date": "2026-09-13T12:31:18.678Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 10,
+      "owner": "ZS",
+      "adds": [
+        "Jacksonville Jaguars D/ST"
+      ],
+      "drops": [
+        "Detroit Lions D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "fac8107e-55cc-40c4-8f92-80f646284fb5",
+      "date": "2026-09-12T13:48:40.350Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Michael Mayer"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "ba9bb403-be7f-4327-b842-d458a1cef4c5",
+      "date": "2026-09-10T13:04:06.607Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Jacob Saylors"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "bf10d81d-51d2-4c6f-af04-8f61efa165e5",
+      "date": "2026-09-10T07:26:20.823Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 1,
+      "owner": "GM",
+      "adds": [
+        "Baker Mayfield"
       ],
       "drops": [],
       "bid": null

@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-18T01:53:43.602Z",
+  "updated": "2026-12-18T18:29:12.717Z",
   "order": [
     {
       "rank": 1,
@@ -71,7 +71,7 @@
       "wins": 9,
       "losses": 4,
       "ties": 0,
-      "moves": 19
+      "moves": 20
     },
     {
       "rank": 8,
@@ -105,6 +105,21 @@
     }
   ],
   "moves": [
+    {
+      "id": "7af65797-7fcd-4348-94c9-6b710249c6fc",
+      "date": "2026-12-18T02:28:15.217Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 9,
+      "owner": "JO",
+      "adds": [
+        "Drew Stevens"
+      ],
+      "drops": [
+        "Dominic Zvada"
+      ],
+      "bid": null
+    },
     {
       "id": "7e1398ea-78ae-4ed5-a5e7-c6a29fe0c0a1",
       "date": "2026-12-17T21:04:18.308Z",

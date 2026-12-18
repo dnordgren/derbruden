@@ -198,19 +198,92 @@ test('mergeMoves unions by id, prefers fresh records, sorts newest first', () =>
   const old = { id: 'a', date: '2026-09-10T00:00:00Z', status: 'PROPOSED' }
   const updated = { id: 'a', date: '2026-09-10T00:00:00Z', status: 'EXECUTED' }
   const fresh = { id: 'b', date: '2026-09-16T00:00:00Z', status: 'EXECUTED' }
-  const merged = mergeMoves([old], [updated, fresh], 10)
+  const merged = mergeMoves([old], [updated, fresh])
   assert.equal(merged.length, 2)
   assert.equal(merged[0].id, 'b')
   assert.equal(merged[1].status, 'EXECUTED')
 })
 
-test('mergeMoves caps at maxMoves keeping the newest', () => {
-  const mk = i => ({ id: String(i), date: `2026-09-${String(i + 1).padStart(2, '0')}T00:00:00Z` })
-  const merged = mergeMoves([mk(0), mk(1)], [mk(2), mk(3)], 3)
-  assert.deepEqual(
-    merged.map(m => m.id),
-    ['3', '2', '1']
-  )
+test('mergeMoves retains full season history past 150 moves', () => {
+  const mk = i => ({ id: String(i), date: new Date(Date.UTC(2026, 8, 1) + i * 3600_000).toISOString() })
+  const prev = Array.from({ length: 140 }, (_, i) => mk(i))
+  const fresh = Array.from({ length: 60 }, (_, i) => mk(140 + i))
+  const merged = mergeMoves(prev, fresh)
+  assert.equal(merged.length, 200)
+  assert.equal(merged[0].id, '199')
+  assert.equal(merged[199].id, '0')
+})
+
+test('main fetches every scoring period 1..scoringPeriodId and deduplicates by id', async () => {
+  const periodsSeen = []
+  const byPeriod = {
+    1: [
+      {
+        id: 'w1-move',
+        type: 'FREEAGENT',
+        status: 'EXECUTED',
+        teamId: 1,
+        processDate: new Date('2026-09-10T12:00:00Z').getTime(),
+        items: [{ type: 'ADD', playerId: 101 }],
+      },
+      {
+        id: 'carry-move',
+        type: 'WAIVER',
+        status: 'PROPOSED',
+        teamId: 1,
+        proposedDate: new Date('2026-09-14T12:00:00Z').getTime(),
+        items: [{ type: 'ADD', playerId: 102 }],
+      },
+    ],
+    2: [
+      {
+        id: 'carry-move',
+        type: 'WAIVER',
+        status: 'EXECUTED',
+        teamId: 1,
+        processDate: new Date('2026-09-16T08:00:00Z').getTime(),
+        items: [{ type: 'ADD', playerId: 102 }],
+      },
+    ],
+  }
+  const fetchImpl = async url => {
+    const u = String(url)
+    if (u.includes('view=mTeam')) return jsonRes({ scoringPeriodId: 2, teams: [{ id: 1, waiverRank: 1, name: 'T' }] })
+    if (u.includes('view=mTransactions2')) {
+      const m = u.match(/scoringPeriodId=(\d+)/)
+      assert.ok(m, `expected scoringPeriodId in ${u}`)
+      const p = Number(m[1])
+      periodsSeen.push(p)
+      return jsonRes({ transactions: byPeriod[p] ?? [] })
+    }
+    if (u.includes('/athletes/101')) return jsonRes({ displayName: 'Week One Guy' })
+    if (u.includes('/athletes/102')) return jsonRes({ displayName: 'Week Two Guy' })
+    throw new Error(`unexpected fetch: ${u}`)
+  }
+  const saved = {}
+  for (const k of ['LEAGUE_ID', 'LEAGUE_YEAR', 'ESPN_S2', 'SWID']) {
+    saved[k] = process.env[k]
+    process.env[k] = k === 'LEAGUE_YEAR' ? '2026' : 'x'
+  }
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'waivers-'))
+  const dataFile = path.join(dir, 'waivers.json')
+  const playersFile = path.join(dir, 'waiver-players.json')
+  try {
+    const code = await main([], fetchImpl, { dataFile, playersFile })
+    assert.equal(code, 0)
+  } finally {
+    for (const k of Object.keys(saved)) {
+      if (saved[k] === undefined) delete process.env[k]
+      else process.env[k] = saved[k]
+    }
+  }
+  assert.deepEqual(periodsSeen, [1, 2])
+  const written = JSON.parse(fs.readFileSync(dataFile, 'utf8'))
+  assert.equal(written.moves.length, 2)
+  assert.equal(written.moves[0].id, 'carry-move')
+  assert.equal(written.moves[0].status, 'EXECUTED')
+  assert.equal(written.moves[1].id, 'w1-move')
+  assert.equal(written.order[0].moves, 2)
 })
 
 test('main merges a fresh fetch into the existing season ledger', async () => {

@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-22T20:04:28.124Z",
+  "updated": "2026-12-23T19:43:53.530Z",
   "players": {
     "2026:3052587": "Baker Mayfield",
     "2026:4383429": "Jacob Saylors",
@@ -168,6 +168,8 @@
     "2026:4243331": "Cade Otton",
     "2026:4683062": "Xavier Worthy",
     "2026:4430871": "Sean Tucker",
-    "2026:4601080": "Raheim Sanders"
+    "2026:4601080": "Raheim Sanders",
+    "2026:-16018": "New Orleans Saints D/ST",
+    "2026:4837248": "Fernando Mendoza"
   }
 }

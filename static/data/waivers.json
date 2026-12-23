@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-22T20:04:28.124Z",
+  "updated": "2026-12-23T19:43:53.530Z",
   "order": [
     {
       "rank": 1,
@@ -35,16 +35,6 @@
     },
     {
       "rank": 4,
-      "teamId": 7,
-      "owner": "CR",
-      "name": "Apes Together Strong",
-      "wins": 10,
-      "losses": 3,
-      "ties": 0,
-      "moves": 14
-    },
-    {
-      "rank": 5,
       "teamId": 4,
       "owner": "AN",
       "name": "El Fusilado",
@@ -54,7 +44,7 @@
       "moves": 23
     },
     {
-      "rank": 6,
+      "rank": 5,
       "teamId": 5,
       "owner": "AR",
       "name": "Give 'er The Beans ",
@@ -64,7 +54,7 @@
       "moves": 15
     },
     {
-      "rank": 7,
+      "rank": 6,
       "teamId": 9,
       "owner": "JO",
       "name": "Adam's Revenge",
@@ -74,17 +64,17 @@
       "moves": 20
     },
     {
-      "rank": 8,
+      "rank": 7,
       "teamId": 2,
       "owner": "DM",
       "name": "Cracked Unc",
       "wins": 10,
       "losses": 3,
       "ties": 0,
-      "moves": 42
+      "moves": 44
     },
     {
-      "rank": 9,
+      "rank": 8,
       "teamId": 10,
       "owner": "ZS",
       "name": "Tomato Toes",
@@ -94,7 +84,7 @@
       "moves": 31
     },
     {
-      "rank": 10,
+      "rank": 9,
       "teamId": 11,
       "owner": "IK",
       "name": "Olave Garden Breadsticks",
@@ -102,9 +92,90 @@
       "losses": 6,
       "ties": 0,
       "moves": 23
+    },
+    {
+      "rank": 10,
+      "teamId": 7,
+      "owner": "CR",
+      "name": "Apes Together Strong",
+      "wins": 10,
+      "losses": 3,
+      "ties": 0,
+      "moves": 17
     }
   ],
   "moves": [
+    {
+      "id": "b27454c1-c2d0-4145-8219-07911af1156e",
+      "date": "2026-12-23T14:08:58.175Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Makai Lemon"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "f88ad975-3d48-47ba-94a7-caf502003ec5",
+      "date": "2026-12-23T12:47:54.240Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 2,
+      "owner": "DM",
+      "adds": [
+        "Justin Herbert"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "7e45a0bf-e48d-4986-ad8a-f3945b345568",
+      "date": "2026-12-23T09:11:45.387Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "Detroit Lions D/ST"
+      ],
+      "drops": [
+        "Jacory Croskey-Merritt"
+      ],
+      "bid": null
+    },
+    {
+      "id": "344d715a-c8e6-4c9e-bbde-4bff8f17f376",
+      "date": "2026-12-23T09:11:45.386Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "New Orleans Saints D/ST"
+      ],
+      "drops": [
+        "Chicago Bears D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "52ed0d0f-3d3b-4ac2-aaaa-4b43f1d773b9",
+      "date": "2026-12-23T09:11:45.386Z",
+      "event": "WAIVER",
+      "status": "EXECUTED",
+      "teamId": 7,
+      "owner": "CR",
+      "adds": [
+        "Fernando Mendoza"
+      ],
+      "drops": [
+        "Jalen Coker"
+      ],
+      "bid": null
+    },
     {
       "id": "696affef-8e93-4477-b4f4-6fbf2119c842",
       "date": "2026-12-20T20:51:01.090Z",

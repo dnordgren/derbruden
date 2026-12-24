@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-23T19:43:53.530Z",
+  "updated": "2026-12-24T19:42:24.525Z",
   "order": [
     {
       "rank": 1,
@@ -91,7 +91,7 @@
       "wins": 7,
       "losses": 6,
       "ties": 0,
-      "moves": 23
+      "moves": 24
     },
     {
       "rank": 10,
@@ -105,6 +105,21 @@
     }
   ],
   "moves": [
+    {
+      "id": "320645c0-4165-48ad-878f-78ae5b6df6e6",
+      "date": "2026-12-23T21:37:15.480Z",
+      "event": "FREEAGENT",
+      "status": "EXECUTED",
+      "teamId": 11,
+      "owner": "IK",
+      "adds": [
+        "Gunnar Helm"
+      ],
+      "drops": [
+        "Brenton Strange"
+      ],
+      "bid": null
+    },
     {
       "id": "b27454c1-c2d0-4145-8219-07911af1156e",
       "date": "2026-12-23T14:08:58.175Z",

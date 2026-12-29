@@ -4,6 +4,7 @@ import {
   candidateSwapsForTeam,
   computeSeasonWhatIfs,
   computeStandings,
+  DEFAULT_WINDOW,
   evaluateSwap,
   extractPlayerStats,
   FINISH_RANK,
@@ -16,6 +17,7 @@ import {
 const STANDARD_SLOTS = [0, 2, 2, 4, 4, 6, 16, 17, 23]
 
 test('candidateSwapsForTeam enforces sliding window and excludes keepers and own picks', () => {
+  assert.equal(DEFAULT_WINDOW, 6)
   const picks = [
     { overallPickNumber: 1, roundId: 1, roundPickNumber: 1, teamId: 1, playerId: 101, keeper: false },
     { overallPickNumber: 2, roundId: 1, roundPickNumber: 2, teamId: 2, playerId: 102, keeper: false },

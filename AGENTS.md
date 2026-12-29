@@ -233,8 +233,8 @@ roast-trade.mjs posted-trades.json --dry-run` prints the research packet;
 - Rerun each year after the live draft finishes.
 - Draft What-Ifs (`make whatif`, `scripts/generate-draft-what-if.mjs`):
   replays each owner's non-keeper picks against every non-keeper player
-  taken by another team within the next 10 overall picks (1-round sliding
-  window) using weekly optimal-lineup deltas against actual rosters, then
+  taken by another team within the next 6 overall picks (sliding window)
+  using weekly optimal-lineup deltas against actual rosters, then
   simulates regular-season standings and the 6-team playoff bracket
   match-by-match. Keeps up to 2 independent swaps per owner (distinct
   drafted picks and candidates), writes `static/data/draft-what-if.json`

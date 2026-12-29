@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Draft What-If generator. For a season (default 2026), evaluates each
 // owner's non-keeper draft picks against every non-keeper player drafted by
-// another team within the next 10 overall picks (a 1-round sliding window).
+// another team within the next 6 overall picks (a sliding window).
 //
 // Each swap is scored via weekly optimal-lineup replay against the owner's
 // actual rostered pool (reusing generate-sit-start's optimalLineup engine),
@@ -38,7 +38,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 const USER_AGENT = 'derbruden.com draft what-if generator'
 const DEFAULT_SEASON = 2026
-export const DEFAULT_WINDOW = 10
+export const DEFAULT_WINDOW = 6
 export const MAX_WHATIFS_PER_OWNER = 2
 
 const CACHE_DIR = path.join(__dirname, '.whatif-cache')
@@ -1264,7 +1264,7 @@ export function renderPageContent(data) {
     .join('\n')
 
   return `<p class="section-note"><a href="./drafts.html#draft-${data.season}">&larr; Back to ${data.season} draft board</a> &middot; Updated ${escapeHtml(data.generated)}</p>
-<p class="intro">What if each owner had taken one different player they passed over within the next <strong>${data.windowSize} picks</strong> (a 1-round sliding window, keepers excluded)? Every swap is replayed week-by-week through each owner's actual rosters using optimal-lineup math, then fed into the ${data.season} standings and 6-team playoff bracket. Up to ${data.limitPerOwner} independent what-ifs per owner. ${escapeHtml(playoffStatus)}</p>
+<p class="intro">What if each owner had taken one different player they passed over within the next <strong>${data.windowSize} picks</strong> (sliding window, keepers excluded)? Every swap is replayed week-by-week through each owner's actual rosters using optimal-lineup math, then fed into the ${data.season} standings and 6-team playoff bracket. Up to ${data.limitPerOwner} independent what-ifs per owner. ${escapeHtml(playoffStatus)}</p>
 ${renderPlayoffHighlights(data)}
 <h2>League summary</h2>
 <p class="section-note">Ranked by each owner's biggest single-pick regular-season net PF gain. Click an owner code to jump to both of their what-ifs and match-by-match playoff replays.</p>
@@ -1273,7 +1273,7 @@ ${renderSummaryTable(data)}
 ${ownerSections}
 <details class="methodology">
   <summary>How this works</summary>
-  <p><strong>Candidate window:</strong> For each non-keeper pick an owner made in the ${data.season} draft, we test every non-keeper player drafted by another team within the next ${data.windowSize} overall picks (1 full round ahead, crossing round boundaries so picks near the snake turn get the same pool size). All ${data.keeperCount} keepers are excluded on both sides—you cannot swap out your own keeper or claim someone else's.</p>
+  <p><strong>Candidate window:</strong> For each non-keeper pick an owner made in the ${data.season} draft, we test every non-keeper player drafted by another team within the next ${data.windowSize} overall picks (crossing round boundaries so picks near the snake turn get the same pool size). All ${data.keeperCount} keepers are excluded on both sides—you cannot swap out your own keeper or claim someone else's.</p>
   <p><strong>Lineup-aware replay:</strong> For every regular-season week (Weeks 1&ndash;${data.regWeeks}) and decided playoff week, we take the owner's actual rostered pool from ESPN, remove the drafted player if rostered, insert the passed-over player with their actual NFL score and slot eligibility, and compute the change in optimal legal starting lineup score (using the league's 2026 slot counts and benching negative scores for 0, matching <a href="./sit-start.html">Sit/Start</a>). This keeps roster context intact: passing on a backup QB when you already have a top starter only credits weeks the missed player actually improves your starting lineup.</p>
   <p><strong>Standings &amp; match-by-match playoffs:</strong> Adding each week's lineup delta to the owner's actual weekly score (holding all other teams' scores fixed) reveals flipped regular-season games, new W-L records (updating opponents' records in flipped matchups), and re-seeded 10-team standings (wins, then PF). Using those hypothetical seeds, we simulate the 6-team playoff bracket match-by-match (top 2 seeds get a W14 bye; W14 #4 vs #5 and #3 vs #6; W15 #1 vs W(4/5) and #2 vs W(3/6); W16 Championship once finalized), applying the swap's playoff-week lineup deltas to the target owner.</p>
   <p><strong>Selection:</strong> Each owner's top ${data.limitPerOwner} positive regular-season swaps are shown independently, restricted to distinct drafted picks and distinct missed players. Caveat: if an owner dropped a drafted bust early and added a waiver replacement, removing the bust in later weeks leaves the waiver player intact—a slight upper bound noted for transparency.</p>

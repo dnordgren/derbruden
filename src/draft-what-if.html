@@ -204,7 +204,7 @@
     </div>
     <!-- DRAFT_WHATIF_START -->
 <p class="section-note"><a href="./drafts.html#draft-2026">&larr; Back to 2026 draft board</a> &middot; Updated 2026-12-29</p>
-<p class="intro">What if each owner had taken one different player they passed over within the next <strong>6 picks</strong> (sliding window, keepers excluded)? Every swap is replayed week-by-week through each owner's actual rosters using optimal-lineup math, then fed into the 2026 standings and 6-team playoff bracket. Up to 2 independent what-ifs per owner. Playoff replay covers decided weeks (W14, W15); championship week (W16) is still in progress.</p>
+<p class="intro">What if each owner had taken one different player they passed over within the next <strong>6 picks</strong>? Analyzed via a sliding window with keepers excluded. Every swap is replayed week-by-week through each owner's actual rosters using optimal-lineup math, then fed into the 2026 standings and 6-team playoff bracket.</p>
 <h2>Playoff swing highlights</h2>
 <p class="section-note">Swaps across the league that would have flipped a playoff berth or carried an owner deeper in the 2026 bracket.</p>
 <div class="highlights-grid"><a class="highlight-card" href="#owner-ik-1">
@@ -401,7 +401,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -412,6 +413,7 @@
         <td class="number">195.5 &rarr; 202.7</td>
         <td>CR (109.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -421,6 +423,7 @@
         <td class="number">135.3 &rarr; 136.1</td>
         <td>AR (149.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -430,6 +433,7 @@
         <td class="number">100.0 &rarr; 103.4</td>
         <td>JH (116.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -439,6 +443,7 @@
         <td class="number">120.5 &rarr; 133.4</td>
         <td>DN (149.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -448,6 +453,7 @@
         <td class="number">114.8 &rarr; 111.7</td>
         <td>DM (183.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -457,6 +463,7 @@
         <td class="number">119.4 &rarr; 135.1</td>
         <td>GM (78.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -466,6 +473,7 @@
         <td class="number">118.6 &rarr; 119.9</td>
         <td>AN (114.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -475,6 +483,7 @@
         <td class="number">109.7 &rarr; 121.2</td>
         <td>ZS (122.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -484,6 +493,7 @@
         <td class="number">157.7 &rarr; 157.7</td>
         <td>JO (108.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -493,6 +503,7 @@
         <td class="number">94.9 &rarr; 129.7</td>
         <td>CR (150.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -502,6 +513,7 @@
         <td class="number">105.8 &rarr; 128.6</td>
         <td>AR (90.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -511,6 +523,7 @@
         <td class="number">167.1 &rarr; 199.7</td>
         <td>JH (139.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -520,6 +533,7 @@
         <td class="number">120.4 &rarr; 120.4</td>
         <td>DN (116.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -529,6 +543,7 @@
         <td class="number">122.4 &rarr; 157.6</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -538,6 +553,7 @@
         <td class="number">143.1 &rarr; 161.6</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -604,7 +620,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -615,6 +632,7 @@
         <td class="number">195.5 &rarr; 195.5</td>
         <td>CR (109.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -624,6 +642,7 @@
         <td class="number">135.3 &rarr; 135.3</td>
         <td>AR (149.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -633,6 +652,7 @@
         <td class="number">100.0 &rarr; 102.0</td>
         <td>JH (116.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -642,6 +662,7 @@
         <td class="number">120.5 &rarr; 120.5</td>
         <td>DN (149.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -651,6 +672,7 @@
         <td class="number">114.8 &rarr; 119.0</td>
         <td>DM (183.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -660,6 +682,7 @@
         <td class="number">119.4 &rarr; 122.1</td>
         <td>GM (78.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -669,6 +692,7 @@
         <td class="number">118.6 &rarr; 148.4</td>
         <td>AN (114.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W8</td>
@@ -677,7 +701,8 @@
         <td class="number delta-pos">+16.3</td>
         <td class="number">109.7 &rarr; 126.0</td>
         <td>ZS (122.8)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -687,6 +712,7 @@
         <td class="number">157.7 &rarr; 157.7</td>
         <td>JO (108.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -696,6 +722,7 @@
         <td class="number">94.9 &rarr; 115.9</td>
         <td>CR (150.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -705,6 +732,7 @@
         <td class="number">105.8 &rarr; 114.1</td>
         <td>AR (90.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -714,6 +742,7 @@
         <td class="number">167.1 &rarr; 167.1</td>
         <td>JH (139.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -723,6 +752,7 @@
         <td class="number">120.4 &rarr; 120.4</td>
         <td>DN (116.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -732,6 +762,7 @@
         <td class="number">122.4 &rarr; 138.4</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -741,6 +772,7 @@
         <td class="number">143.1 &rarr; 154.9</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -813,7 +845,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="row-flip">
@@ -823,7 +856,8 @@
         <td class="number delta-pos">+24.9</td>
         <td class="number">126.7 &rarr; 151.6</td>
         <td>DN (136.4)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -833,6 +867,7 @@
         <td class="number">132.6 &rarr; 133.7</td>
         <td>DM (98.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -842,6 +877,7 @@
         <td class="number">116.8 &rarr; 119.2</td>
         <td>IK (100.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -851,6 +887,7 @@
         <td class="number">105.4 &rarr; 106.4</td>
         <td>AN (122.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -860,6 +897,7 @@
         <td class="number">168.3 &rarr; 181.8</td>
         <td>ZS (105.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -869,6 +907,7 @@
         <td class="number">84.7 &rarr; 87.2</td>
         <td>JO (111.0)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -878,6 +917,7 @@
         <td class="number">90.6 &rarr; 95.1</td>
         <td>CR (103.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -887,6 +927,7 @@
         <td class="number">122.7 &rarr; 137.5</td>
         <td>AR (121.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W9</td>
@@ -895,7 +936,8 @@
         <td class="number delta-pos">+24.3</td>
         <td class="number">86.4 &rarr; 110.7</td>
         <td>GM (92.6)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -905,6 +947,7 @@
         <td class="number">129.1 &rarr; 132.4</td>
         <td>DN (138.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -914,6 +957,7 @@
         <td class="number">102.6 &rarr; 102.6</td>
         <td>DM (130.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -923,6 +967,7 @@
         <td class="number">139.0 &rarr; 143.8</td>
         <td>IK (167.1)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -932,6 +977,7 @@
         <td class="number">107.7 &rarr; 116.8</td>
         <td>AN (100.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -941,6 +987,7 @@
         <td class="number">132.8 &rarr; 140.7</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -950,6 +997,7 @@
         <td class="number">115.1 &rarr; 128.6</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -1006,7 +1054,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -1017,6 +1066,7 @@
         <td class="number">126.7 &rarr; 128.9</td>
         <td>DN (136.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -1026,6 +1076,7 @@
         <td class="number">132.6 &rarr; 147.6</td>
         <td>DM (98.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -1035,6 +1086,7 @@
         <td class="number">116.8 &rarr; 142.0</td>
         <td>IK (100.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -1044,6 +1096,7 @@
         <td class="number">105.4 &rarr; 110.5</td>
         <td>AN (122.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -1053,6 +1106,7 @@
         <td class="number">168.3 &rarr; 169.6</td>
         <td>ZS (105.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -1062,6 +1116,7 @@
         <td class="number">84.7 &rarr; 101.1</td>
         <td>JO (111.0)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -1071,6 +1126,7 @@
         <td class="number">90.6 &rarr; 102.2</td>
         <td>CR (103.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -1080,6 +1136,7 @@
         <td class="number">122.7 &rarr; 122.7</td>
         <td>AR (121.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -1089,6 +1146,7 @@
         <td class="number">86.4 &rarr; 90.9</td>
         <td>GM (92.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -1098,6 +1156,7 @@
         <td class="number">129.1 &rarr; 137.2</td>
         <td>DN (138.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -1107,6 +1166,7 @@
         <td class="number">102.6 &rarr; 119.6</td>
         <td>DM (130.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -1116,6 +1176,7 @@
         <td class="number">139.0 &rarr; 139.0</td>
         <td>IK (167.1)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -1125,6 +1186,7 @@
         <td class="number">107.7 &rarr; 121.2</td>
         <td>AN (100.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -1134,6 +1196,7 @@
         <td class="number">132.8 &rarr; 134.7</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -1143,6 +1206,7 @@
         <td class="number">115.1 &rarr; 118.9</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -1215,7 +1279,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -1226,6 +1291,7 @@
         <td class="number">114.8 &rarr; 104.2</td>
         <td>JO (118.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -1235,6 +1301,7 @@
         <td class="number">62.8 &rarr; 66.9</td>
         <td>CR (140.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -1244,6 +1311,7 @@
         <td class="number">127.7 &rarr; 127.7</td>
         <td>AR (141.1)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -1253,6 +1321,7 @@
         <td class="number">122.4 &rarr; 122.4</td>
         <td>JH (105.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W5</td>
@@ -1261,7 +1330,8 @@
         <td class="number delta-pos">+26.5</td>
         <td class="number">128.3 &rarr; 154.8</td>
         <td>DN (131.3)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -1271,6 +1341,7 @@
         <td class="number">125.3 &rarr; 125.3</td>
         <td>DM (115.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W7</td>
@@ -1279,7 +1350,8 @@
         <td class="number delta-pos">+9.3</td>
         <td class="number">114.4 &rarr; 123.7</td>
         <td>IK (118.6)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -1289,6 +1361,7 @@
         <td class="number">157.4 &rarr; 168.3</td>
         <td>GM (131.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -1298,6 +1371,7 @@
         <td class="number">164.7 &rarr; 188.2</td>
         <td>ZS (129.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -1307,6 +1381,7 @@
         <td class="number">94.2 &rarr; 94.2</td>
         <td>JO (145.1)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -1316,6 +1391,7 @@
         <td class="number">101.2 &rarr; 118.3</td>
         <td>CR (119.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -1325,6 +1401,7 @@
         <td class="number">71.6 &rarr; 98.5</td>
         <td>AR (156.5)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W13</td>
@@ -1333,7 +1410,8 @@
         <td class="number delta-pos">+11.5</td>
         <td class="number">100.2 &rarr; 111.7</td>
         <td>JH (107.7)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -1343,6 +1421,7 @@
         <td class="number">118.6 &rarr; 121.3</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -1352,6 +1431,7 @@
         <td class="number">109.4 &rarr; 109.4</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -1408,7 +1488,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -1419,6 +1500,7 @@
         <td class="number">114.8 &rarr; 99.5</td>
         <td>JO (118.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -1428,6 +1510,7 @@
         <td class="number">62.8 &rarr; 69.5</td>
         <td>CR (140.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -1437,6 +1520,7 @@
         <td class="number">127.7 &rarr; 132.8</td>
         <td>AR (141.1)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -1446,6 +1530,7 @@
         <td class="number">122.4 &rarr; 134.2</td>
         <td>JH (105.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -1455,6 +1540,7 @@
         <td class="number">128.3 &rarr; 128.3</td>
         <td>DN (131.3)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -1464,6 +1550,7 @@
         <td class="number">125.3 &rarr; 136.6</td>
         <td>DM (115.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -1473,6 +1560,7 @@
         <td class="number">114.4 &rarr; 114.4</td>
         <td>IK (118.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -1482,6 +1570,7 @@
         <td class="number">157.4 &rarr; 168.7</td>
         <td>GM (131.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -1491,6 +1580,7 @@
         <td class="number">164.7 &rarr; 173.3</td>
         <td>ZS (129.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -1500,6 +1590,7 @@
         <td class="number">94.2 &rarr; 122.4</td>
         <td>JO (145.1)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W11</td>
@@ -1508,7 +1599,8 @@
         <td class="number delta-pos">+25.6</td>
         <td class="number">101.2 &rarr; 126.8</td>
         <td>CR (119.4)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -1518,6 +1610,7 @@
         <td class="number">71.6 &rarr; 113.3</td>
         <td>AR (156.5)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -1527,6 +1620,7 @@
         <td class="number">100.2 &rarr; 103.6</td>
         <td>JH (107.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -1536,6 +1630,7 @@
         <td class="number">118.6 &rarr; 156.5</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -1545,6 +1640,7 @@
         <td class="number">109.4 &rarr; 131.0</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -1617,7 +1713,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -1628,6 +1725,7 @@
         <td class="number">88.7 &rarr; 104.6</td>
         <td>DM (107.9)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -1637,6 +1735,7 @@
         <td class="number">149.2 &rarr; 158.3</td>
         <td>IK (135.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -1646,6 +1745,7 @@
         <td class="number">141.1 &rarr; 149.5</td>
         <td>AN (127.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -1655,6 +1755,7 @@
         <td class="number">118.6 &rarr; 128.5</td>
         <td>ZS (101.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -1664,6 +1765,7 @@
         <td class="number">125.4 &rarr; 125.4</td>
         <td>JO (74.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -1673,6 +1775,7 @@
         <td class="number">104.6 &rarr; 114.0</td>
         <td>CR (119.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -1682,6 +1785,7 @@
         <td class="number">156.2 &rarr; 156.2</td>
         <td>GM (85.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W8</td>
@@ -1690,7 +1794,8 @@
         <td class="number delta-pos">+18.7</td>
         <td class="number">121.1 &rarr; 139.8</td>
         <td>JH (122.7)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -1700,6 +1805,7 @@
         <td class="number">118.5 &rarr; 125.2</td>
         <td>DN (128.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -1709,6 +1815,7 @@
         <td class="number">108.4 &rarr; 135.9</td>
         <td>DM (147.9)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W11</td>
@@ -1717,7 +1824,8 @@
         <td class="number delta-pos">+16.7</td>
         <td class="number">90.2 &rarr; 106.9</td>
         <td>IK (105.8)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -1727,6 +1835,7 @@
         <td class="number">156.5 &rarr; 183.4</td>
         <td>AN (71.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -1736,6 +1845,7 @@
         <td class="number">98.3 &rarr; 94.0</td>
         <td>ZS (105.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -1745,6 +1855,7 @@
         <td class="number">200.4 &rarr; 230.0</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -1754,6 +1865,7 @@
         <td class="number">100.3 &rarr; 119.2</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -1820,7 +1932,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -1831,6 +1944,7 @@
         <td class="number">88.7 &rarr; 88.7</td>
         <td>DM (107.9)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -1840,6 +1954,7 @@
         <td class="number">149.2 &rarr; 155.1</td>
         <td>IK (135.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -1849,6 +1964,7 @@
         <td class="number">141.1 &rarr; 141.1</td>
         <td>AN (127.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -1858,6 +1974,7 @@
         <td class="number">118.6 &rarr; 118.6</td>
         <td>ZS (101.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -1867,6 +1984,7 @@
         <td class="number">125.4 &rarr; 136.4</td>
         <td>JO (74.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -1876,6 +1994,7 @@
         <td class="number">104.6 &rarr; 113.2</td>
         <td>CR (119.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -1885,6 +2004,7 @@
         <td class="number">156.2 &rarr; 158.2</td>
         <td>GM (85.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W8</td>
@@ -1893,7 +2013,8 @@
         <td class="number delta-pos">+9.1</td>
         <td class="number">121.1 &rarr; 130.2</td>
         <td>JH (122.7)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -1903,6 +2024,7 @@
         <td class="number">118.5 &rarr; 124.4</td>
         <td>DN (128.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -1912,6 +2034,7 @@
         <td class="number">108.4 &rarr; 122.6</td>
         <td>DM (147.9)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -1921,6 +2044,7 @@
         <td class="number">90.2 &rarr; 90.2</td>
         <td>IK (105.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -1930,6 +2054,7 @@
         <td class="number">156.5 &rarr; 167.9</td>
         <td>AN (71.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W13</td>
@@ -1938,7 +2063,8 @@
         <td class="number delta-pos">+9.3</td>
         <td class="number">98.3 &rarr; 107.6</td>
         <td>ZS (105.2)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -1948,6 +2074,7 @@
         <td class="number">200.4 &rarr; 197.6</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -1957,6 +2084,7 @@
         <td class="number">100.3 &rarr; 120.6</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -2029,7 +2157,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -2040,6 +2169,7 @@
         <td class="number">109.7 &rarr; 137.2</td>
         <td>IK (195.5)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -2049,6 +2179,7 @@
         <td class="number">140.8 &rarr; 153.8</td>
         <td>AN (62.8)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W3</td>
@@ -2057,7 +2188,8 @@
         <td class="number delta-pos">+14.6</td>
         <td class="number">132.7 &rarr; 147.3</td>
         <td>ZS (132.7)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -2067,6 +2199,7 @@
         <td class="number">98.8 &rarr; 120.6</td>
         <td>JO (137.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -2076,6 +2209,7 @@
         <td class="number">149.5 &rarr; 149.5</td>
         <td>GM (130.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -2085,6 +2219,7 @@
         <td class="number">119.8 &rarr; 135.1</td>
         <td>AR (104.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -2094,6 +2229,7 @@
         <td class="number">103.2 &rarr; 103.2</td>
         <td>JH (90.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -2103,6 +2239,7 @@
         <td class="number">158.7 &rarr; 158.7</td>
         <td>DN (128.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -2112,6 +2249,7 @@
         <td class="number">148.3 &rarr; 178.2</td>
         <td>DM (100.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -2121,6 +2259,7 @@
         <td class="number">150.8 &rarr; 150.8</td>
         <td>IK (94.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -2130,6 +2269,7 @@
         <td class="number">119.4 &rarr; 119.4</td>
         <td>AN (101.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -2139,6 +2279,7 @@
         <td class="number">121.7 &rarr; 121.7</td>
         <td>ZS (75.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -2148,6 +2289,7 @@
         <td class="number">107.6 &rarr; 113.8</td>
         <td>JO (82.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -2157,6 +2299,7 @@
         <td class="number">107.2 &rarr; 107.2</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -2166,6 +2309,7 @@
         <td class="number">104.5 &rarr; 120.8</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -2232,7 +2376,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -2243,6 +2388,7 @@
         <td class="number">109.7 &rarr; 122.7</td>
         <td>IK (195.5)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -2252,6 +2398,7 @@
         <td class="number">140.8 &rarr; 140.8</td>
         <td>AN (62.8)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W3</td>
@@ -2260,7 +2407,8 @@
         <td class="number delta-pos">+5.5</td>
         <td class="number">132.7 &rarr; 138.2</td>
         <td>ZS (132.7)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -2270,6 +2418,7 @@
         <td class="number">98.8 &rarr; 100.3</td>
         <td>JO (137.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -2279,6 +2428,7 @@
         <td class="number">149.5 &rarr; 149.5</td>
         <td>GM (130.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -2288,6 +2438,7 @@
         <td class="number">119.8 &rarr; 123.8</td>
         <td>AR (104.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -2297,6 +2448,7 @@
         <td class="number">103.2 &rarr; 113.7</td>
         <td>JH (90.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -2306,6 +2458,7 @@
         <td class="number">158.7 &rarr; 158.7</td>
         <td>DN (128.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -2315,6 +2468,7 @@
         <td class="number">148.3 &rarr; 148.3</td>
         <td>DM (100.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -2324,6 +2478,7 @@
         <td class="number">150.8 &rarr; 150.8</td>
         <td>IK (94.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -2333,6 +2488,7 @@
         <td class="number">119.4 &rarr; 121.9</td>
         <td>AN (101.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -2342,6 +2498,7 @@
         <td class="number">121.7 &rarr; 146.7</td>
         <td>ZS (75.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -2351,6 +2508,7 @@
         <td class="number">107.6 &rarr; 107.6</td>
         <td>JO (82.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -2360,6 +2518,7 @@
         <td class="number">107.2 &rarr; 109.2</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -2369,6 +2528,7 @@
         <td class="number">104.5 &rarr; 105.5</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -2431,7 +2591,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -2442,6 +2603,7 @@
         <td class="number">119.9 &rarr; 122.6</td>
         <td>GM (129.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -2451,6 +2613,7 @@
         <td class="number">86.1 &rarr; 93.6</td>
         <td>JO (104.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -2460,6 +2623,7 @@
         <td class="number">132.7 &rarr; 142.5</td>
         <td>CR (132.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W4</td>
@@ -2468,7 +2632,8 @@
         <td class="number delta-pos">+24.0</td>
         <td class="number">101.5 &rarr; 125.5</td>
         <td>AR (118.6)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -2478,6 +2643,7 @@
         <td class="number">105.7 &rarr; 121.0</td>
         <td>JH (168.3)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W6</td>
@@ -2486,7 +2652,8 @@
         <td class="number delta-pos">+8.7</td>
         <td class="number">93.7 &rarr; 102.4</td>
         <td>DN (99.2)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -2496,6 +2663,7 @@
         <td class="number">84.3 &rarr; 93.7</td>
         <td>DM (117.9)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -2505,6 +2673,7 @@
         <td class="number">122.8 &rarr; 134.2</td>
         <td>IK (109.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -2514,6 +2683,7 @@
         <td class="number">129.7 &rarr; 129.7</td>
         <td>AN (164.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -2523,6 +2693,7 @@
         <td class="number">171.5 &rarr; 171.5</td>
         <td>GM (106.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -2532,6 +2703,7 @@
         <td class="number">103.0 &rarr; 100.6</td>
         <td>JO (158.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -2541,6 +2713,7 @@
         <td class="number">75.1 &rarr; 79.7</td>
         <td>CR (121.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W13</td>
@@ -2549,7 +2722,8 @@
         <td class="number delta-neg">-7.6</td>
         <td class="number">105.2 &rarr; 97.6</td>
         <td>AR (98.3)</td>
-        <td><strong>W &rarr; L</strong></td>
+        <td>W</td>
+        <td><strong class="res-loss">W &rarr; L</strong></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -2559,6 +2733,7 @@
         <td class="number">120.2 &rarr; 116.7</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -2568,6 +2743,7 @@
         <td class="number">142.4 &rarr; 141.4</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -2624,7 +2800,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -2635,6 +2812,7 @@
         <td class="number">119.9 &rarr; 116.1</td>
         <td>GM (129.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -2644,6 +2822,7 @@
         <td class="number">86.1 &rarr; 93.6</td>
         <td>JO (104.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -2653,6 +2832,7 @@
         <td class="number">132.7 &rarr; 135.0</td>
         <td>CR (132.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -2662,6 +2842,7 @@
         <td class="number">101.5 &rarr; 116.1</td>
         <td>AR (118.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -2671,6 +2852,7 @@
         <td class="number">105.7 &rarr; 109.4</td>
         <td>JH (168.3)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -2680,6 +2862,7 @@
         <td class="number">93.7 &rarr; 93.7</td>
         <td>DN (99.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -2689,6 +2872,7 @@
         <td class="number">84.3 &rarr; 103.7</td>
         <td>DM (117.9)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -2698,6 +2882,7 @@
         <td class="number">122.8 &rarr; 156.4</td>
         <td>IK (109.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -2707,6 +2892,7 @@
         <td class="number">129.7 &rarr; 142.8</td>
         <td>AN (164.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -2716,6 +2902,7 @@
         <td class="number">171.5 &rarr; 174.2</td>
         <td>GM (106.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -2725,6 +2912,7 @@
         <td class="number">103.0 &rarr; 110.3</td>
         <td>JO (158.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -2734,6 +2922,7 @@
         <td class="number">75.1 &rarr; 75.1</td>
         <td>CR (121.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -2743,6 +2932,7 @@
         <td class="number">105.2 &rarr; 105.2</td>
         <td>AR (98.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -2752,6 +2942,7 @@
         <td class="number">120.2 &rarr; 120.2</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -2761,6 +2952,7 @@
         <td class="number">142.4 &rarr; 148.2</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -2833,7 +3025,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -2844,6 +3037,7 @@
         <td class="number">136.4 &rarr; 151.6</td>
         <td>JH (126.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -2853,6 +3047,7 @@
         <td class="number">85.5 &rarr; 94.4</td>
         <td>GM (107.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -2862,6 +3057,7 @@
         <td class="number">123.5 &rarr; 129.0</td>
         <td>DM (138.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -2871,6 +3067,7 @@
         <td class="number">149.7 &rarr; 170.9</td>
         <td>IK (120.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -2880,6 +3077,7 @@
         <td class="number">131.3 &rarr; 131.3</td>
         <td>AN (128.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -2889,6 +3087,7 @@
         <td class="number">99.2 &rarr; 113.9</td>
         <td>ZS (93.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -2898,6 +3097,7 @@
         <td class="number">131.2 &rarr; 120.7</td>
         <td>JO (138.0)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -2907,6 +3107,7 @@
         <td class="number">128.7 &rarr; 130.4</td>
         <td>CR (158.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -2916,6 +3117,7 @@
         <td class="number">128.2 &rarr; 131.0</td>
         <td>AR (118.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -2925,6 +3127,7 @@
         <td class="number">138.4 &rarr; 163.2</td>
         <td>JH (129.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -2934,6 +3137,7 @@
         <td class="number">117.9 &rarr; 139.0</td>
         <td>GM (100.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -2943,6 +3147,7 @@
         <td class="number">106.2 &rarr; 145.8</td>
         <td>DM (178.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W13</td>
@@ -2951,7 +3156,8 @@
         <td class="number delta-pos">+3.5</td>
         <td class="number">116.9 &rarr; 120.4</td>
         <td>IK (120.4)</td>
-        <td><strong>L &rarr; T</strong></td>
+        <td>L</td>
+        <td><strong class="">L &rarr; T</strong></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -2961,6 +3167,7 @@
         <td class="number">151.7 &rarr; 177.1</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -2970,6 +3177,7 @@
         <td class="number">111.1 &rarr; 117.6</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -3036,7 +3244,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -3047,6 +3256,7 @@
         <td class="number">136.4 &rarr; 136.4</td>
         <td>JH (126.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -3056,6 +3266,7 @@
         <td class="number">85.5 &rarr; 87.0</td>
         <td>GM (107.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -3065,6 +3276,7 @@
         <td class="number">123.5 &rarr; 127.6</td>
         <td>DM (138.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -3074,6 +3286,7 @@
         <td class="number">149.7 &rarr; 154.5</td>
         <td>IK (120.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -3083,6 +3296,7 @@
         <td class="number">131.3 &rarr; 131.3</td>
         <td>AN (128.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -3092,6 +3306,7 @@
         <td class="number">99.2 &rarr; 100.9</td>
         <td>ZS (93.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W7</td>
@@ -3100,7 +3315,8 @@
         <td class="number delta-pos">+24.4</td>
         <td class="number">131.2 &rarr; 155.6</td>
         <td>JO (138.0)</td>
-        <td><strong>L &rarr; W</strong></td>
+        <td>L</td>
+        <td><strong class="res-win">L &rarr; W</strong></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -3110,6 +3326,7 @@
         <td class="number">128.7 &rarr; 143.3</td>
         <td>CR (158.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -3119,6 +3336,7 @@
         <td class="number">128.2 &rarr; 128.2</td>
         <td>AR (118.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -3128,6 +3346,7 @@
         <td class="number">138.4 &rarr; 149.4</td>
         <td>JH (129.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -3137,6 +3356,7 @@
         <td class="number">117.9 &rarr; 124.5</td>
         <td>GM (100.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -3146,6 +3366,7 @@
         <td class="number">106.2 &rarr; 112.5</td>
         <td>DM (178.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="row-flip">
         <td class="number">W13</td>
@@ -3154,7 +3375,8 @@
         <td class="number delta-pos">+3.5</td>
         <td class="number">116.9 &rarr; 120.4</td>
         <td>IK (120.4)</td>
-        <td><strong>L &rarr; T</strong></td>
+        <td>L</td>
+        <td><strong class="">L &rarr; T</strong></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -3164,6 +3386,7 @@
         <td class="number">151.7 &rarr; 164.1</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -3173,6 +3396,7 @@
         <td class="number">111.1 &rarr; 122.2</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -3245,7 +3469,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -3256,6 +3481,7 @@
         <td class="number">107.9 &rarr; 111.2</td>
         <td>AR (88.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -3265,6 +3491,7 @@
         <td class="number">98.6 &rarr; 98.6</td>
         <td>JH (132.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -3274,6 +3501,7 @@
         <td class="number">138.7 &rarr; 138.7</td>
         <td>DN (123.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -3283,6 +3511,7 @@
         <td class="number">149.8 &rarr; 149.8</td>
         <td>GM (95.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -3292,6 +3521,7 @@
         <td class="number">183.2 &rarr; 206.4</td>
         <td>IK (114.8)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -3301,6 +3531,7 @@
         <td class="number">115.7 &rarr; 115.7</td>
         <td>AN (125.3)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -3310,6 +3541,7 @@
         <td class="number">117.9 &rarr; 136.4</td>
         <td>ZS (84.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -3319,6 +3551,7 @@
         <td class="number">104.2 &rarr; 113.7</td>
         <td>JO (89.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -3328,6 +3561,7 @@
         <td class="number">100.2 &rarr; 117.9</td>
         <td>CR (148.3)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -3337,6 +3571,7 @@
         <td class="number">147.9 &rarr; 147.9</td>
         <td>AR (108.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -3346,6 +3581,7 @@
         <td class="number">130.8 &rarr; 149.5</td>
         <td>JH (102.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -3355,6 +3591,7 @@
         <td class="number">178.2 &rarr; 194.9</td>
         <td>DN (106.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -3364,6 +3601,7 @@
         <td class="number">112.6 &rarr; 130.1</td>
         <td>GM (87.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -3373,6 +3611,7 @@
         <td class="number">130.5 &rarr; 134.4</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -3382,6 +3621,7 @@
         <td class="number">140.3 &rarr; 140.3</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -3448,7 +3688,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -3459,6 +3700,7 @@
         <td class="number">107.9 &rarr; 107.9</td>
         <td>AR (88.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -3468,6 +3710,7 @@
         <td class="number">98.6 &rarr; 98.6</td>
         <td>JH (132.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -3477,6 +3720,7 @@
         <td class="number">138.7 &rarr; 138.7</td>
         <td>DN (123.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -3486,6 +3730,7 @@
         <td class="number">149.8 &rarr; 149.8</td>
         <td>GM (95.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -3495,6 +3740,7 @@
         <td class="number">183.2 &rarr; 183.2</td>
         <td>IK (114.8)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -3504,6 +3750,7 @@
         <td class="number">115.7 &rarr; 115.7</td>
         <td>AN (125.3)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -3513,6 +3760,7 @@
         <td class="number">117.9 &rarr; 118.8</td>
         <td>ZS (84.3)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -3522,6 +3770,7 @@
         <td class="number">104.2 &rarr; 111.1</td>
         <td>JO (89.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -3531,6 +3780,7 @@
         <td class="number">100.2 &rarr; 107.2</td>
         <td>CR (148.3)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -3540,6 +3790,7 @@
         <td class="number">147.9 &rarr; 147.9</td>
         <td>AR (108.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -3549,6 +3800,7 @@
         <td class="number">130.8 &rarr; 164.9</td>
         <td>JH (102.6)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -3558,6 +3810,7 @@
         <td class="number">178.2 &rarr; 178.2</td>
         <td>DN (106.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -3567,6 +3820,7 @@
         <td class="number">112.6 &rarr; 126.6</td>
         <td>GM (87.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -3576,6 +3830,7 @@
         <td class="number">130.5 &rarr; 135.0</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -3585,6 +3840,7 @@
         <td class="number">140.3 &rarr; 140.6</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -3647,7 +3903,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -3658,6 +3915,7 @@
         <td class="number">129.2 &rarr; 157.3</td>
         <td>ZS (119.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -3667,6 +3925,7 @@
         <td class="number">107.4 &rarr; 127.4</td>
         <td>DN (85.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -3676,6 +3935,7 @@
         <td class="number">104.0 &rarr; 116.3</td>
         <td>JO (120.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -3685,6 +3945,7 @@
         <td class="number">95.9 &rarr; 120.7</td>
         <td>DM (149.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -3694,6 +3955,7 @@
         <td class="number">130.4 &rarr; 130.4</td>
         <td>CR (149.5)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -3703,6 +3965,7 @@
         <td class="number">78.7 &rarr; 101.9</td>
         <td>IK (119.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -3712,6 +3975,7 @@
         <td class="number">85.5 &rarr; 80.3</td>
         <td>AR (156.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -3721,6 +3985,7 @@
         <td class="number">131.3 &rarr; 131.3</td>
         <td>AN (157.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -3730,6 +3995,7 @@
         <td class="number">92.6 &rarr; 121.7</td>
         <td>JH (86.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -3739,6 +4005,7 @@
         <td class="number">106.9 &rarr; 106.9</td>
         <td>ZS (171.5)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -3748,6 +4015,7 @@
         <td class="number">100.2 &rarr; 90.4</td>
         <td>DN (117.9)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -3757,6 +4025,7 @@
         <td class="number">91.1 &rarr; 91.1</td>
         <td>JO (139.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -3766,6 +4035,7 @@
         <td class="number">87.2 &rarr; 81.4</td>
         <td>DM (112.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -3775,6 +4045,7 @@
         <td class="number">110.6 &rarr; 111.2</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -3784,6 +4055,7 @@
         <td class="number">141.6 &rarr; 161.5</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -3840,7 +4112,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -3851,6 +4124,7 @@
         <td class="number">129.2 &rarr; 134.2</td>
         <td>ZS (119.9)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -3860,6 +4134,7 @@
         <td class="number">107.4 &rarr; 107.4</td>
         <td>DN (85.5)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -3869,6 +4144,7 @@
         <td class="number">104.0 &rarr; 110.9</td>
         <td>JO (120.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -3878,6 +4154,7 @@
         <td class="number">95.9 &rarr; 98.0</td>
         <td>DM (149.8)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -3887,6 +4164,7 @@
         <td class="number">130.4 &rarr; 142.5</td>
         <td>CR (149.5)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -3896,6 +4174,7 @@
         <td class="number">78.7 &rarr; 96.2</td>
         <td>IK (119.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -3905,6 +4184,7 @@
         <td class="number">85.5 &rarr; 88.6</td>
         <td>AR (156.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -3914,6 +4194,7 @@
         <td class="number">131.3 &rarr; 136.3</td>
         <td>AN (157.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -3923,6 +4204,7 @@
         <td class="number">92.6 &rarr; 114.6</td>
         <td>JH (86.4)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -3932,6 +4214,7 @@
         <td class="number">106.9 &rarr; 114.8</td>
         <td>ZS (171.5)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -3941,6 +4224,7 @@
         <td class="number">100.2 &rarr; 100.2</td>
         <td>DN (117.9)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -3950,6 +4234,7 @@
         <td class="number">91.1 &rarr; 91.1</td>
         <td>JO (139.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -3959,6 +4244,7 @@
         <td class="number">87.2 &rarr; 102.2</td>
         <td>DM (112.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -3968,6 +4254,7 @@
         <td class="number">110.6 &rarr; 126.0</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -3977,6 +4264,7 @@
         <td class="number">141.6 &rarr; 141.6</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -4049,7 +4337,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -4060,6 +4349,7 @@
         <td class="number">118.8 &rarr; 145.6</td>
         <td>AN (114.8)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -4069,6 +4359,7 @@
         <td class="number">104.6 &rarr; 111.1</td>
         <td>ZS (86.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -4078,6 +4369,7 @@
         <td class="number">120.6 &rarr; 120.6</td>
         <td>GM (104.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -4087,6 +4379,7 @@
         <td class="number">137.6 &rarr; 138.5</td>
         <td>CR (98.8)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -4096,6 +4389,7 @@
         <td class="number">74.3 &rarr; 100.8</td>
         <td>AR (125.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -4105,6 +4399,7 @@
         <td class="number">111.0 &rarr; 119.6</td>
         <td>JH (84.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -4114,6 +4409,7 @@
         <td class="number">138.0 &rarr; 138.0</td>
         <td>DN (131.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -4123,6 +4419,7 @@
         <td class="number">89.0 &rarr; 89.0</td>
         <td>DM (104.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -4132,6 +4429,7 @@
         <td class="number">108.3 &rarr; 115.2</td>
         <td>IK (157.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -4141,6 +4439,7 @@
         <td class="number">145.1 &rarr; 166.1</td>
         <td>AN (94.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -4150,6 +4449,7 @@
         <td class="number">158.2 &rarr; 158.2</td>
         <td>ZS (103.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -4159,6 +4459,7 @@
         <td class="number">139.6 &rarr; 143.6</td>
         <td>GM (91.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -4168,6 +4469,7 @@
         <td class="number">82.5 &rarr; 95.2</td>
         <td>CR (107.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -4177,6 +4479,7 @@
         <td class="number">96.1 &rarr; 106.4</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -4186,6 +4489,7 @@
         <td class="number">113.8 &rarr; 113.8</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>
@@ -4252,7 +4556,8 @@
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody><tr class="">
@@ -4263,6 +4568,7 @@
         <td class="number">118.8 &rarr; 122.2</td>
         <td>AN (114.8)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W2</td>
@@ -4272,6 +4578,7 @@
         <td class="number">104.6 &rarr; 121.1</td>
         <td>ZS (86.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W3</td>
@@ -4281,6 +4588,7 @@
         <td class="number">120.6 &rarr; 131.1</td>
         <td>GM (104.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W4</td>
@@ -4290,6 +4598,7 @@
         <td class="number">137.6 &rarr; 152.4</td>
         <td>CR (98.8)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W5</td>
@@ -4299,6 +4608,7 @@
         <td class="number">74.3 &rarr; 74.3</td>
         <td>AR (125.4)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W6</td>
@@ -4308,6 +4618,7 @@
         <td class="number">111.0 &rarr; 126.1</td>
         <td>JH (84.7)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W7</td>
@@ -4317,6 +4628,7 @@
         <td class="number">138.0 &rarr; 132.5</td>
         <td>DN (131.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W8</td>
@@ -4326,6 +4638,7 @@
         <td class="number">89.0 &rarr; 89.0</td>
         <td>DM (104.2)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W9</td>
@@ -4335,6 +4648,7 @@
         <td class="number">108.3 &rarr; 137.2</td>
         <td>IK (157.7)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W10</td>
@@ -4344,6 +4658,7 @@
         <td class="number">145.1 &rarr; 145.1</td>
         <td>AN (94.2)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W11</td>
@@ -4353,6 +4668,7 @@
         <td class="number">158.2 &rarr; 139.6</td>
         <td>ZS (103.0)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W12</td>
@@ -4362,6 +4678,7 @@
         <td class="number">139.6 &rarr; 139.6</td>
         <td>GM (91.1)</td>
         <td>W</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W13</td>
@@ -4371,6 +4688,7 @@
         <td class="number">82.5 &rarr; 97.5</td>
         <td>CR (107.6)</td>
         <td>L</td>
+        <td><span class="meta">&mdash;</span></td>
       </tr>
 <tr class="">
         <td class="number">W14*</td>
@@ -4380,6 +4698,7 @@
         <td class="number">96.1 &rarr; 96.1</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr>
 <tr class="">
         <td class="number">W15*</td>
@@ -4389,6 +4708,7 @@
         <td class="number">113.8 &rarr; 119.6</td>
         <td>&mdash;</td>
         <td>Playoff</td>
+        <td><span class="meta">See bracket</span></td>
       </tr></tbody>
     </table></div>
   </details>

@@ -1109,9 +1109,13 @@ function renderWeeklyDetails(w) {
     .map(r => {
       const opp = r.oppOwner ? `${escapeHtml(r.oppOwner)} (${fmt1(r.oppScore)})` : '&mdash;'
       const score = r.actualTeamScore != null ? `${fmt1(r.actualTeamScore)} &rarr; ${fmt1(r.hypTeamScore)}` : '&mdash;'
-      const flip = r.flipped
-        ? `<strong>${r.actualOutcome} &rarr; ${r.hypOutcome}</strong>`
-        : r.actualOutcome || (r.phase === 'playoff' ? 'Playoff' : '&mdash;')
+      const actual = r.actualOutcome || (r.phase === 'playoff' ? 'Playoff' : '&mdash;')
+      const diffCls = r.hypOutcome === 'W' ? 'res-win' : r.hypOutcome === 'L' ? 'res-loss' : ''
+      const diff = r.flipped
+        ? `<strong class="${diffCls}">${r.actualOutcome} &rarr; ${r.hypOutcome}</strong>`
+        : r.phase === 'playoff'
+          ? '<span class="meta">See bracket</span>'
+          : '<span class="meta">&mdash;</span>'
       const deltaCls = r.delta > 0.05 ? 'delta-pos' : r.delta < -0.05 ? 'delta-neg' : ''
       return `<tr class="${r.flipped ? 'row-flip' : ''}">
         <td class="number">W${r.week}${r.phase === 'playoff' ? '*' : ''}</td>
@@ -1120,7 +1124,8 @@ function renderWeeklyDetails(w) {
         <td class="number ${deltaCls}">${fmtSigned1(r.delta)}</td>
         <td class="number">${score}</td>
         <td>${opp}</td>
-        <td>${flip}</td>
+        <td>${actual}</td>
+        <td>${diff}</td>
       </tr>`
     })
     .join('\n')
@@ -1136,7 +1141,8 @@ function renderWeeklyDetails(w) {
           <th scope="col" class="number">Lineup &Delta;</th>
           <th scope="col" class="number">Team score</th>
           <th scope="col">Opponent</th>
-          <th scope="col">Outcome</th>
+          <th scope="col">Actual</th>
+          <th scope="col">Diff</th>
         </tr>
       </thead>
       <tbody>${rows}</tbody>
@@ -1293,11 +1299,6 @@ ${rows}
 }
 
 export function renderPageContent(data) {
-  const playoffStatus =
-    data.pendingPlayoffWeeks.length > 0
-      ? `Playoff replay covers decided weeks (${data.decidedPlayoffWeeks.map(w => `W${w}`).join(', ')}); championship week (${data.pendingPlayoffWeeks.map(w => `W${w}`).join(', ')}) is still in progress.`
-      : `Playoff replay covers all decided playoff weeks (${data.decidedPlayoffWeeks.map(w => `W${w}`).join(', ')}).`
-
   const ownerSections = data.owners
     .map(o => {
       const items =
@@ -1315,7 +1316,7 @@ export function renderPageContent(data) {
     .join('\n')
 
   return `<p class="section-note"><a href="./drafts.html#draft-${data.season}">&larr; Back to ${data.season} draft board</a> &middot; Updated ${escapeHtml(data.generated)}</p>
-<p class="intro">What if each owner had taken one different player they passed over within the next <strong>${data.windowSize} picks</strong> (sliding window, keepers excluded)? Every swap is replayed week-by-week through each owner's actual rosters using optimal-lineup math, then fed into the ${data.season} standings and 6-team playoff bracket. Up to ${data.limitPerOwner} independent what-ifs per owner. ${escapeHtml(playoffStatus)}</p>
+<p class="intro">What if each owner had taken one different player they passed over within the next <strong>${data.windowSize} picks</strong>? Analyzed via a sliding window with keepers excluded. Every swap is replayed week-by-week through each owner's actual rosters using optimal-lineup math, then fed into the ${data.season} standings and 6-team playoff bracket.</p>
 ${renderPlayoffHighlights(data)}
 <h2>League summary</h2>
 <p class="section-note">Sorted by playoff impact, then regular-season wins added, then net PF. Click an owner code to jump to both of their what-ifs and match-by-match playoff replays.</p>

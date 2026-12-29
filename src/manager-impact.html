@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manager Impact Award | DerBruden</title>
+    <meta
+      name="description"
+      content="How Der Bruden managers changed their season through lineup decisions, waiver moves, and trades."
+    />
+    <!--#include file="partials/head-common.html" -->
+    <style>
+      .award-hero {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 1.25rem;
+      }
+      .award-label {
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .award-toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        align-items: center;
+        margin-block: 1rem;
+      }
+      .award-toolbar label {
+        font-weight: 700;
+      }
+      .award-toolbar select {
+        font: inherit;
+        color: inherit;
+        background: var(--surface);
+        padding: 0.25rem 0.5rem;
+      }
+      .award-panel {
+        margin-block: 1.25rem;
+        border: 1px solid var(--line);
+        border-radius: 0.5rem;
+        padding: 1rem;
+      }
+      .award-panel > :first-child {
+        margin-top: 0;
+      }
+      .award-panel > :last-child {
+        margin-bottom: 0;
+      }
+      .award-panel details + details {
+        margin-top: 0.75rem;
+      }
+      .award-panel summary {
+        cursor: pointer;
+        font-weight: 700;
+      }
+      .award-panel .stats-table td:first-child {
+        white-space: nowrap;
+      }
+    </style>
+    <script defer src="./static/js/manager-impact.js?v=1"></script>
+  </head>
+  <body>
+    <!--#include file="partials/site-header.html" -->
+    <!--#include file="partials/nav.html" -->
+    <main id="main">
+      <header class="award-hero">
+        <p class="award-label">Der Bruden League Award</p>
+        <h1>Manager Impact Award</h1>
+        <p>Who changed their season the most through lineup calls, waiver moves, and trades?</p>
+      </header>
+      <div class="award-toolbar">
+        <label for="impact-season">Season</label>
+        <select id="impact-season" disabled></select>
+      </div>
+      <p id="impact-status" role="status">Loading manager impact data…</p>
+      <noscript><p>Enable JavaScript to load the leaderboard and matchup receipts.</p></noscript>
+      <section id="impact-leaderboard" class="award-panel" aria-labelledby="impact-heading" hidden>
+        <h2 id="impact-heading">Leaderboard</h2>
+        <div class="table-container">
+          <table class="stats-table">
+            <caption class="visually-hidden">
+              Manager impact by owner
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Owner</th>
+                <th scope="col" class="number">Perfect</th>
+                <th scope="col" class="number">Perfect flips</th>
+                <th scope="col" class="number">Avoidable losses</th>
+                <th scope="col" class="number">Waiver net</th>
+                <th scope="col" class="number">Trade net</th>
+                <th scope="col">Playoffs</th>
+                <th scope="col" class="number">Award score</th>
+              </tr>
+            </thead>
+            <tbody id="impact-rows"></tbody>
+          </table>
+        </div>
+      </section>
+      <section id="impact-receipts" class="award-panel" aria-labelledby="receipts-heading" hidden>
+        <h2 id="receipts-heading">Receipts</h2>
+        <p class="section-note">See the matchup scores and estimated roster changes behind the numbers.</p>
+        <div id="impact-details"></div>
+      </section>
+      <section class="award-panel" aria-labelledby="method-heading">
+        <h2 id="method-heading">How it works</h2>
+        <dl>
+          <dt><strong>Lineup calls</strong></dt>
+          <dd>
+            A perfect lineup scores the maximum possible from that week's roster. A perfect flip is a win where
+            league-average lineup efficiency on that same roster would have lost. An avoidable loss is the reverse: an
+            average lineup would have won. Ties don't count as flips.
+          </dd>
+          <dt><strong>Roster moves</strong></dt>
+          <dd>
+            Waiver and trade net are estimated points gained or lost versus keeping the old roster. The replay compares
+            optimal legal lineups so it doesn't count the same start/sit decision again. Only full regular-season weeks
+            are credited; draft picks and consolation games are excluded. Pending or unverified moves aren't scored as
+            zero.
+          </dd>
+          <dt><strong>Season finish</strong></dt>
+          <dd>
+            Reaching the championship bracket and winning games in it count toward the award. Consolation games don't
+            count.
+          </dd>
+        </dl>
+        <p class="section-note" id="impact-formula">
+          Scoring: +0.25 per perfect lineup, +1 per perfect flip, −1 per avoidable loss, +1 per 50 net roster points, +2
+          for a playoff berth, and +1.5 per playoff win. Everyone is eligible.
+        </p>
+        <p>
+          <a href="./sit-start.html">Full sit/start and Manager Wins Added stats</a> ·
+          <a href="./transactions.html">Transaction history</a>
+        </p>
+      </section>
+    </main>
+    <!--#include file="partials/footer.html" -->
+  </body>
+</html>

@@ -49,6 +49,8 @@ test('mapMove groups adds and drops with owner and bid', () => {
   assert.equal(move.owner, 'JO')
   assert.deepEqual(move.adds, ['Jason Myers'])
   assert.deepEqual(move.drops, ['Seahawks D/ST'])
+  assert.deepEqual(move.addIds, [4040715])
+  assert.deepEqual(move.dropIds, [-16005])
   assert.equal(move.bid, 3)
   assert.equal(move.date, new Date(1756000000000).toISOString())
 })

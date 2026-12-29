@@ -68,6 +68,8 @@ export function mapMove(tx, playerNames, season) {
   const items = Array.isArray(tx.items) ? tx.items : []
   const adds = []
   const drops = []
+  const addIds = []
+  const dropIds = []
   // FAAB bids sit on the transaction; totalValue on items is the fallback.
   let bid = Number(tx.bidAmount)
   if (!Number.isFinite(bid) || bid < 0) bid = 0
@@ -80,10 +82,12 @@ export function mapMove(tx, playerNames, season) {
     const name = scoped ?? playerNames[`${playerId}`] ?? playerNames[playerId] ?? (fallback || `Player ${playerId}`)
     if (item.type === 'ADD') {
       adds.push(name)
+      addIds.push(Number(playerId))
       const value = Number(item.totalValue)
       if (Number.isFinite(value) && value > bid) bid = value
     } else if (item.type === 'DROP') {
       drops.push(name)
+      dropIds.push(Number(playerId))
     }
   }
 
@@ -99,6 +103,8 @@ export function mapMove(tx, playerNames, season) {
     owner: ownerFor(tx.teamId),
     adds,
     drops,
+    addIds,
+    dropIds,
     bid: bid > 0 ? bid : null,
   }
 }

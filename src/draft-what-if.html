@@ -6,13 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DerBruden.com | 2026 Draft What-Ifs</title>
   <meta property="og:title" content="DerBruden.com | 2026 Draft What-Ifs">
-  <meta property="og:description" content="Top 2 draft regrets per owner from the 2026 Der Bruden draft, replayed week-by-week through standings and the playoff bracket.">
+  <meta property="og:description" content="How many more games would you have won if you didn't suck at drafting?">
   <meta property="og:url" content="https://derbruden.com/draft-what-if.html">
   <meta property="og:image" content="https://derbruden.com/static/img/league-logo.webp?v=1">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="DerBruden.com | 2026 Draft What-Ifs">
-  <meta name="twitter:description" content="Lineup-aware 2026 draft what-ifs with match-by-match playoff replay.">
+  <meta name="twitter:description" content="How many more games would you have won if you didn't suck at drafting?">
   <meta name="twitter:image" content="https://derbruden.com/static/img/league-logo.webp?v=1">
   <!--#include file="partials/head-common.html" -->
   <style>
@@ -4718,8 +4718,8 @@
   <summary>How this works</summary>
   <p><strong>Candidate window:</strong> For each non-keeper pick an owner made in the 2026 draft, we test every non-keeper player drafted by another team within the next 6 overall picks (crossing round boundaries so picks near the snake turn get the same pool size). All 10 keepers are excluded on both sides—you cannot swap out your own keeper or claim someone else's.</p>
   <p><strong>Lineup-aware replay:</strong> For every regular-season week (Weeks 1&ndash;13) and decided playoff week, we take the owner's actual rostered pool from ESPN, remove the drafted player if rostered, insert the passed-over player with their actual NFL score and slot eligibility, and compute the change in optimal legal starting lineup score (using the league's 2026 slot counts and benching negative scores for 0, matching <a href="./sit-start.html">Sit/Start</a>). This keeps roster context intact: passing on a backup QB when you already have a top starter only credits weeks the missed player actually improves your starting lineup.</p>
-  <p><strong>Standings &amp; match-by-match playoffs:</strong> Adding each week's lineup delta to the owner's actual weekly score (holding all other teams' scores fixed) reveals flipped regular-season games, new W-L records (updating opponents' records in flipped matchups), and re-seeded 10-team standings (wins, then PF). Using those hypothetical seeds, we simulate the 6-team playoff bracket match-by-match (top 2 seeds get a W14 bye; W14 #4 vs #5 and #3 vs #6; W15 #1 vs W(4/5) and #2 vs W(3/6); W16 Championship once finalized), applying the swap's playoff-week lineup deltas to the target owner.</p>
-  <p><strong>Selection:</strong> Each owner's top 2 positive regular-season swaps are shown independently, restricted to distinct drafted picks and distinct missed players. Caveat: if an owner dropped a drafted bust early and added a waiver replacement, removing the bust in later weeks leaves the waiver player intact—a slight upper bound noted for transparency.</p>
+  <p><strong>Standings &amp; match-by-match playoffs:</strong> Adding each week's lineup delta to the owner's actual weekly score (holding all other teams' scores fixed) reveals flipped regular-season games, new W-L records (updating opponents' records in flipped matchups), and re-seeded 10-team standings (wins, then PF). This holds the gap between actual and optimal scoring fixed; it doesn't predict which starters a manager would have picked. Using those hypothetical seeds, we simulate the 6-team playoff bracket match-by-match (top 2 seeds get a W14 bye; W14 #4 vs #5 and #3 vs #6; W15 #1 vs W(4/5) and #2 vs W(3/6); W16 Championship once finalized), applying the swap's playoff-week lineup deltas to the target owner.</p>
+  <p><strong>Selection:</strong> Each owner's top 2 positive regular-season swaps (by net PF) are chosen with distinct drafted picks and distinct missed players, then sorted by playoff impact, wins added, and net PF. Each scenario is independent: we don't redraft the rest of the league, remove the player from another team's roster, assign the original pick to a new team, or unwind later moves (for example, an actual waiver replacement stays on the roster).</p>
 </details>
 <!-- DRAFT_WHATIF_END -->
   </main>

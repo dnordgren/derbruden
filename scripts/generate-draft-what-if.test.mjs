@@ -8,6 +8,8 @@ import {
   evaluateSwap,
   extractPlayerStats,
   FINISH_RANK,
+  fmtRecordDelta,
+  fmtRecordDeltaLong,
   renderPageContent,
   selectTopWhatIfs,
   simulateBracket,
@@ -431,7 +433,7 @@ test('computeStandings breaks record ties by PF descending', () => {
   assert.equal(standings[2].madePlayoffs, false)
 })
 
-test('evaluateSwap records exact tie flips with +0.5 win equivalent', () => {
+test('evaluateSwap records exact tie flips with explicit tie delta instead of fractional wins', () => {
   const teamIds = [1, 2]
   const teamMeta = {
     1: { teamId: 1, owner: 'GM', name: 'Team 1' },
@@ -480,6 +482,12 @@ test('evaluateSwap records exact tie flips with +0.5 win equivalent', () => {
   assert.equal(res.flippedGames.length, 1)
   assert.equal(res.flippedGames[0].from, 'L')
   assert.equal(res.flippedGames[0].to, 'T')
-  assert.equal(res.playoffImpact.winEquivAdded, 0.5)
+  assert.equal(res.playoffImpact.winsAdded, 0)
+  assert.equal(res.playoffImpact.tiesAdded, 1)
   assert.equal(res.playoffImpact.hypRecord, '0-0-1')
+  assert.equal(fmtRecordDelta(0, 1), '+1 T')
+  assert.equal(fmtRecordDelta(0, 1, { includeUnit: false }), '+1 T')
+  assert.equal(fmtRecordDelta(1, 1), '+1 W, +1 T')
+  assert.equal(fmtRecordDeltaLong(0, 1), '+1 tie')
+  assert.equal(fmtRecordDeltaLong(1, 1), '+1 win, +1 tie')
 })

@@ -95,11 +95,22 @@ function fmtSigned1(n) {
   return '0.0'
 }
 
-function fmtSignedWinDelta(n) {
-  const r = round1(n)
-  const str = Number.isInteger(r) ? String(r) : r.toFixed(1)
-  if (r > 0) return `+${str}`
-  return str
+function fmtSignedInt(n) {
+  if (n > 0) return `+${n}`
+  return String(n)
+}
+
+export function fmtRecordDelta(winsAdded, tiesAdded = 0, { includeUnit = true } = {}) {
+  if (tiesAdded === 0) return includeUnit ? `${fmtSignedInt(winsAdded)} W` : fmtSignedInt(winsAdded)
+  if (winsAdded === 0) return `${fmtSignedInt(tiesAdded)} T`
+  return `${fmtSignedInt(winsAdded)} W, ${fmtSignedInt(tiesAdded)} T`
+}
+
+export function fmtRecordDeltaLong(winsAdded, tiesAdded = 0) {
+  const parts = []
+  if (winsAdded !== 0) parts.push(`${fmtSignedInt(winsAdded)} ${Math.abs(winsAdded) === 1 ? 'win' : 'wins'}`)
+  if (tiesAdded !== 0) parts.push(`${fmtSignedInt(tiesAdded)} ${Math.abs(tiesAdded) === 1 ? 'tie' : 'ties'}`)
+  return parts.length ? parts.join(', ') : '0 wins'
 }
 
 function fmtRecord(rec) {
@@ -580,8 +591,7 @@ export function buildPlayoffHeadline(actual, hyp, playoffImpact) {
     return `Improves seed (#${actual.seed} -> #${hyp.seed}), ${FINISH_LABEL[hyp.finish].toLowerCase()}`
   }
   if (playoffImpact.winEquivAdded > 0) {
-    const unit = playoffImpact.winEquivAdded === 1 ? 'win' : 'wins'
-    return `${fmtSignedWinDelta(playoffImpact.winEquivAdded)} reg-season ${unit}, same ${FINISH_LABEL[hyp.finish].toLowerCase()}`
+    return `${fmtRecordDeltaLong(playoffImpact.winsAdded, playoffImpact.tiesAdded)} in reg season, same ${FINISH_LABEL[hyp.finish].toLowerCase()}`
   }
   return `No standings change (${FINISH_LABEL[hyp.finish].toLowerCase()})`
 }
@@ -751,6 +761,7 @@ export function evaluateSwap({
   const hypBr = hypBracket.get(teamId)
 
   const winsAdded = hypRow.wins - actualRow.wins
+  const tiesAdded = hypRow.ties - actualRow.ties
   const winEquivAdded = round1(hypRow.wins + 0.5 * hypRow.ties - (actualRow.wins + 0.5 * actualRow.ties))
   const formatMatches = matches =>
     matches.map(m => ({
@@ -775,6 +786,7 @@ export function evaluateSwap({
     actualWins: actualRow.wins,
     hypWins: hypRow.wins,
     winsAdded,
+    tiesAdded,
     winEquivAdded,
     actualPf: round1(actualRow.pf),
     hypPf: round1(hypRow.pf),
@@ -994,12 +1006,10 @@ function playoffBadge(pi) {
     return `<span class="badge impact-seed">1st-round bye (#${pi.actualSeed} &rarr; #${pi.hypSeed})</span>`
   }
   if (pi.winEquivAdded > 0) {
-    const unit = pi.winEquivAdded === 1 ? 'win' : 'wins'
-    return `<span class="badge impact-wins">${fmtSignedWinDelta(pi.winEquivAdded)} ${unit}</span>`
+    return `<span class="badge impact-wins">${escapeHtml(fmtRecordDeltaLong(pi.winsAdded, pi.tiesAdded))}</span>`
   }
   if (pi.winEquivAdded < 0) {
-    const unit = pi.winEquivAdded === -1 ? 'win' : 'wins'
-    return `<span class="badge impact-down">${fmtSignedWinDelta(pi.winEquivAdded)} ${unit}</span>`
+    return `<span class="badge impact-down">${escapeHtml(fmtRecordDeltaLong(pi.winsAdded, pi.tiesAdded))}</span>`
   }
   return `<span class="badge impact-flat">No finish change</span>`
 }
@@ -1131,7 +1141,7 @@ function renderWhatIfItem(ownerCode, w, idx) {
       </div>
       <div class="metric">
         <span class="metric-label">Reg-season record</span>
-        <span class="metric-value">${escapeHtml(pi.actualRecord)} &rarr; ${escapeHtml(pi.hypRecord)} (${fmtSignedWinDelta(pi.winEquivAdded)} W)</span>
+        <span class="metric-value">${escapeHtml(pi.actualRecord)} &rarr; ${escapeHtml(pi.hypRecord)} (${escapeHtml(fmtRecordDelta(pi.winsAdded, pi.tiesAdded))})</span>
       </div>
       <div class="metric">
         <span class="metric-label">Seed</span>
@@ -1216,7 +1226,7 @@ function renderSummaryTable(data) {
         <td class="number">${escapeHtml(o.actual.record)} (#${o.actual.seed})</td>
         <td>${swapDesc}</td>
         <td class="number delta-pos">${fmtSigned1(top.regNetPts)}</td>
-        <td class="number">${fmtSignedWinDelta(pi.winEquivAdded)}</td>
+        <td class="number">${escapeHtml(fmtRecordDelta(pi.winsAdded, pi.tiesAdded, { includeUnit: false }))}</td>
         <td>${playoffBadge(pi)}${secondNote}</td>
       </tr>`
     })

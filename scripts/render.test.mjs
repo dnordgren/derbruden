@@ -358,6 +358,32 @@ test('analytics page renders KPIs, D3 charts, bot report, and global locations',
   }
 })
 
+test('draft-what-if.html renders all owners, playoff highlights, and links back to 2026 draft', async () => {
+  const { dom, errors } = await render(buildDir, 'draft-what-if.html')
+  try {
+    const doc = dom.window.document
+    assert.equal(doc.querySelectorAll('.owner-card').length, 10)
+    assert.ok(doc.querySelectorAll('.highlight-card').length >= 1, 'expected playoff swing highlight cards')
+    assert.ok(doc.querySelectorAll('.whatif-item').length >= 10, 'expected what-if items across owners')
+    assert.ok(doc.querySelector('a[href="./drafts.html#draft-2026"]'), 'missing back link to 2026 draft')
+    assert.deepEqual(errors, [])
+  } finally {
+    dom.window.close()
+  }
+})
+
+test('drafts.html links to draft-what-if.html from the 2026 draft section', async () => {
+  const { dom, errors } = await render(buildDir, 'drafts.html')
+  try {
+    const doc = dom.window.document
+    const link = doc.querySelector('#draft-2026 a[href="./draft-what-if.html"]')
+    assert.ok(link, 'missing link to draft-what-if.html in #draft-2026')
+    assert.deepEqual(errors, [])
+  } finally {
+    dom.window.close()
+  }
+})
+
 test('every page builds and runs without console errors', async () => {
   for (const page of listPages()) {
     const { dom, errors } = await render(buildDir, page)

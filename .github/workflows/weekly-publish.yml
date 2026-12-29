@@ -65,6 +65,7 @@ jobs:
         run: make deploy
 
       - name: Notify Discord
+        if: vars.POWER_RANKINGS_DISCORD_ENABLED == 'true'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_POWERRANKINGS }}
         run: node scripts/post-discord.js

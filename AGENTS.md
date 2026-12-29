@@ -234,9 +234,11 @@ roast-trade.mjs posted-trades.json --dry-run` prints the research packet;
 - Draft What-Ifs (`make whatif`, `scripts/generate-draft-what-if.mjs`):
   replays each owner's non-keeper picks against every non-keeper player
   taken by another team within the next 6 overall picks (sliding window)
-  using weekly optimal-lineup deltas against actual rosters, then
-  simulates regular-season standings and the 6-team playoff bracket
-  match-by-match. Keeps up to 2 independent swaps per owner (distinct
+  using weekly optimal-lineup deltas against actual rosters (including
+  removing the candidate from his actual weekly holder), then simulates
+  regular-season standings and the 6-team playoff bracket match-by-match.
+  Ranks by playoff impact, record improvement, and net PF before keeping
+  up to 2 independent swaps per owner (distinct
   drafted picks and candidates), writes `static/data/draft-what-if.json`
   (excluded from immutable caching in `deploy-static`) and
   `src/draft-what-if.html` (linked from the 2026 draft section of

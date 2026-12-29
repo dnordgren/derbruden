@@ -216,6 +216,18 @@ test('selectTopWhatIfs limits to 2 with distinct drafted picks and distinct cand
   )
 })
 
+test('selectTopWhatIfs prioritizes deeper playoff runs even with negative regular-season PF', () => {
+  const mk = (pick, regNetPtsExact, hypFinishRank) => ({
+    drafted: { overallPickNumber: pick },
+    passedOn: { playerId: 500 + pick },
+    regNetPtsExact,
+    playoffImpact: { winsAdded: 0, actualFinishRank: 1, hypFinishRank },
+  })
+  const finalists = mk(3, -10, 3)
+  const semifinalists = mk(2, 50, 2)
+  assert.deepEqual(selectTopWhatIfs([mk(1, 120, 1), semifinalists, finalists], 2), [finalists, semifinalists])
+})
+
 test('end-to-end computeSeasonWhatIfs flips playoff berth, simulates bracket, and renders HTML', () => {
   // Minimal 8-team, 2-week regular season + 2-week playoff (W3 QF, W4 SF) fixture
   // Team 7 misses playoffs at 0-2 (#7) unless they swap their bust RB (701) for stud RB (801) taken 2 picks later.
@@ -412,6 +424,31 @@ test('end-to-end computeSeasonWhatIfs flips playoff berth, simulates bracket, an
   assert.equal(t7.whatIfs[0].playoffImpact.hypMadePlayoffs, true)
   assert.ok(t7.whatIfs[0].playoffImpact.hypMatches.length >= 2)
 
+  // Team 8 loses its actual W2 win against team 5 once Stud RB moves to team 7.
+  // That changes the playoff bracket even though team 7 played neither team that week.
+  const w2 = rostersByWeek.get(2)
+  const originalW2 = w2[8]
+  w2[8] = []
+  const withoutHolder = computeSeasonWhatIfs({ season: 2026, league, kona, rostersByWeek, windowSize: 10, limit: 2 })
+  assert.notEqual(
+    t7.whatIfs[0].playoffImpact.hypMatches.find(m => m.round === 'Semifinal').oppTeamId,
+    withoutHolder.owners
+      .find(o => o.teamId === 7)
+      .whatIfs[0].playoffImpact.hypMatches.find(m => m.round === 'Semifinal').oppTeamId
+  )
+  w2[8] = originalW2
+
+  const semifinal = t7.whatIfs[0].playoffImpact.hypMatches.find(m => m.round === 'Semifinal')
+  // Put Stud RB on the actual semifinal opponent, not on the team that drafted him.
+  const w4 = rostersByWeek.get(4)
+  const opponentRoster = w4[semifinal.oppTeamId]
+  const backup = opponentRoster[0].points
+  w4[semifinal.oppTeamId] = [...opponentRoster, ...w4[8]]
+  w4[8] = []
+  const relocated = computeSeasonWhatIfs({ season: 2026, league, kona, rostersByWeek, windowSize: 10, limit: 2 })
+  const replayed = relocated.owners.find(o => o.teamId === 7).whatIfs[0].playoffImpact.hypMatches
+  assert.equal(replayed.find(m => m.round === 'Semifinal').oppScore, semifinal.oppScore - (35 - backup))
+
   const html = renderPageContent(data)
   assert.match(html, /Playoff swing highlights/)
   assert.match(html, /Stud RB/)
@@ -462,7 +499,7 @@ test('evaluateSwap records exact tie flips with explicit tie delta instead of fr
     [10, { playerId: 10, name: 'Old', pos: 'RB', pro: 'DET', elig: [2], weeks: { 1: 5 } }],
     [11, { playerId: 11, name: 'New', pos: 'RB', pro: 'BUF', elig: [2], weeks: { 1: 15 } }],
   ])
-  const res = evaluateSwap({
+  const args = {
     teamId: 1,
     draftedPick: { overallPickNumber: 1, roundId: 1, roundPickNumber: 1, teamId: 1, playerId: 10, keeper: false },
     candPick: { overallPickNumber: 2, roundId: 1, roundPickNumber: 2, teamId: 2, playerId: 11, keeper: false },
@@ -479,7 +516,8 @@ test('evaluateSwap records exact tie flips with explicit tie delta instead of fr
     teamIds,
     playoffTeamCount: 6,
     teamMeta,
-  })
+  }
+  const res = evaluateSwap(args)
   assert.equal(res.flippedGames.length, 1)
   assert.equal(res.flippedGames[0].from, 'L')
   assert.equal(res.flippedGames[0].to, 'T')
@@ -491,6 +529,16 @@ test('evaluateSwap records exact tie flips with explicit tie delta instead of fr
   assert.equal(fmtRecordDelta(1, 1), '+1 W, +1 T')
   assert.equal(fmtRecordDeltaLong(0, 1), '+1 tie')
   assert.equal(fmtRecordDeltaLong(1, 1), '+1 win, +1 tie')
+
+  rostersByWeek.get(1)[2] = [
+    { playerId: 11, points: 15, elig: [2] },
+    { playerId: 12, points: 8, elig: [2] },
+  ]
+  const againstHolder = evaluateSwap(args)
+  assert.equal(againstHolder.playoffImpact.hypRecord, '1-0')
+  assert.equal(againstHolder.flippedGames[0].oppScore, 110)
+  assert.equal(againstHolder.flippedGames[0].hypOppScore, 103)
+  assert.equal(againstHolder.weekly[0].hypOppScore, 103)
 })
 
 test('compareSwapImpact sorts by playoff impact, then wins added, then net PF', () => {

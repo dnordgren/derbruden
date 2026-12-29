@@ -635,7 +635,8 @@ export function evaluateSwap({
   for (let w = 1; w <= regWeeks; w++) allWeeks.push(w)
   for (const w of decidedPlayoffWeeks) allWeeks.push(w)
 
-  const deltaByWeek = new Map()
+  const deltasByWeek = new Map()
+  const scoreDelta = (week, id) => deltasByWeek.get(week)?.get(id) ?? 0
   const weekly = []
   let regNetPts = 0
   let playoffNetPts = 0
@@ -647,9 +648,18 @@ export function evaluateSwap({
   let candPlayoffPts = 0
 
   for (const w of allWeeks) {
-    const entries = rostersByWeek.get(w)?.[teamId] || []
-    const { delta } = weekSwapDelta(entries, draftedPick.playerId, candInfo, w, slots)
-    deltaByWeek.set(w, delta)
+    const rosters = rostersByWeek.get(w) || {}
+    const { delta } = weekSwapDelta(rosters[teamId] || [], draftedPick.playerId, candInfo, w, slots)
+    const deltas = new Map([[teamId, delta]])
+    for (const id of teamIds) {
+      if (id === teamId) continue
+      const entries = rosters[id] || []
+      const remaining = entries.filter(e => e.playerId !== candInfo.playerId)
+      if (remaining.length !== entries.length) {
+        deltas.set(id, round2(optimalLineup(remaining, slots) - optimalLineup(entries, slots)))
+      }
+    }
+    deltasByWeek.set(w, deltas)
 
     const dPts = draftedInfo.weeks[w] ?? 0
     const cPts = candInfo.weeks[w] ?? 0
@@ -680,14 +690,17 @@ export function evaluateSwap({
     })
   }
 
-  // Recompute regular-season games with this team's weekly delta applied.
+  // Recompute every affected matchup, including the holder's other opponents.
   const flippedGames = []
   const hypGames = regGames.map(g => {
-    if (g.homeId !== teamId && g.awayId !== teamId) return g
-    const d = deltaByWeek.get(g.week) || 0
+    const homeDelta = scoreDelta(g.week, g.homeId)
+    const awayDelta = scoreDelta(g.week, g.awayId)
+    const newHome = round2(g.homeScore + homeDelta)
+    const newAway = round2(g.awayScore + awayDelta)
+    const winner = newHome > newAway ? 'HOME' : newAway > newHome ? 'AWAY' : 'TIE'
+    const replayed = { ...g, homeScore: newHome, awayScore: newAway, winner }
+    if (g.homeId !== teamId && g.awayId !== teamId) return replayed
     const isHome = g.homeId === teamId
-    const newHome = isHome ? round2(g.homeScore + d) : g.homeScore
-    const newAway = isHome ? g.awayScore : round2(g.awayScore + d)
     const oldOutcome =
       (isHome && g.homeScore > g.awayScore) || (!isHome && g.awayScore > g.homeScore)
         ? 'W'
@@ -701,12 +714,14 @@ export function evaluateSwap({
     const teamActual = isHome ? g.homeScore : g.awayScore
     const teamHyp = isHome ? newHome : newAway
     const oppScore = isHome ? g.awayScore : g.homeScore
+    const hypOppScore = isHome ? newAway : newHome
 
     // Annotate weekly row with opponent & flip
     const wRow = weekly.find(r => r.week === g.week)
     if (wRow) {
       wRow.oppOwner = teamMeta[oppTeamId]?.owner || `T${oppTeamId}`
       wRow.oppScore = oppScore
+      wRow.hypOppScore = hypOppScore
       wRow.actualOutcome = oldOutcome
       wRow.hypOutcome = newOutcome
       wRow.flipped = oldOutcome !== newOutcome
@@ -720,28 +735,26 @@ export function evaluateSwap({
         actualScore: teamActual,
         hypScore: teamHyp,
         oppScore,
-        delta: d,
+        hypOppScore,
+        delta: isHome ? homeDelta : awayDelta,
         from: oldOutcome,
         to: newOutcome,
       })
     }
 
-    return {
-      ...g,
-      homeScore: newHome,
-      awayScore: newAway,
-      winner: newHome > newAway ? 'HOME' : newAway > newHome ? 'AWAY' : 'TIE',
-    }
+    return replayed
   })
 
   const hypStandings = computeStandings(teamIds, hypGames, playoffTeamCount)
 
-  // Clone playoff week scores with this team's playoff deltas applied.
+  // Apply every affected team's delta to its playoff-week score.
   const hypTeamWeekScores = new Map()
   for (const [w, map] of teamWeekScores.entries()) {
     const next = new Map(map)
-    if (w > regWeeks && next.has(teamId)) {
-      next.set(teamId, round2(next.get(teamId) + (deltaByWeek.get(w) || 0)))
+    if (w > regWeeks) {
+      for (const [id, delta] of deltasByWeek.get(w) || []) {
+        if (next.has(id)) next.set(id, round2(next.get(id) + delta))
+      }
     }
     hypTeamWeekScores.set(w, next)
   }
@@ -767,7 +780,7 @@ export function evaluateSwap({
     matches.map(m => ({
       ...m,
       oppOwner: m.oppTeamId != null ? teamMeta[m.oppTeamId]?.owner || `T${m.oppTeamId}` : null,
-      delta: m.week != null ? deltaByWeek.get(m.week) || 0 : 0,
+      delta: scoreDelta(m.week, teamId),
     }))
 
   const cutoffRow = hypStandings[playoffTeamCount - 1]
@@ -889,20 +902,15 @@ export function compareSwapImpact(a, b) {
   )
 }
 
-// Keep up to `limit` positive-impact swaps (selected by regular-season net PF)
-// with distinct drafted picks and distinct passed-on players, then order the
-// selected swaps by playoff impact > wins > net PF.
+// Rank all beneficial scenarios before enforcing the non-overlap and display caps.
 export function selectTopWhatIfs(swaps, limit = MAX_WHATIFS_PER_OWNER) {
-  const positive = swaps.filter(s => s.regNetPtsExact > 0.05)
-  positive.sort(
-    (a, b) =>
-      b.regNetPtsExact - a.regNetPtsExact ||
-      b.playoffImpact.winsAdded - a.playoffImpact.winsAdded ||
-      b.playoffImpact.hypFinishRank -
-        b.playoffImpact.actualFinishRank -
-        (a.playoffImpact.hypFinishRank - a.playoffImpact.actualFinishRank) ||
-      a.drafted.overallPickNumber - b.drafted.overallPickNumber
-  )
+  if (limit <= 0) return []
+  const positive = swaps
+    .filter(s => {
+      const { tier, winEquiv, regNetPts } = playoffImpactScore(s)
+      return tier > 0 || (tier === 0 && (winEquiv > 0 || (winEquiv === 0 && regNetPts > 0.05)))
+    })
+    .sort(compareSwapImpact)
 
   const chosen = []
   const usedDrafted = new Set()
@@ -915,7 +923,6 @@ export function selectTopWhatIfs(swaps, limit = MAX_WHATIFS_PER_OWNER) {
     chosen.push(s)
     if (chosen.length >= limit) break
   }
-  chosen.sort(compareSwapImpact)
   return chosen
 }
 
@@ -1104,10 +1111,16 @@ function renderPlayoffComparison(pi) {
   </div>`
 }
 
+function renderScoreChange(actual, hypothetical) {
+  const before = fmt1(actual)
+  const after = fmt1(hypothetical)
+  return before === after ? before : `${before} &rarr; ${after}`
+}
+
 function renderWeeklyDetails(w) {
   const rows = w.weekly
     .map(r => {
-      const opp = r.oppOwner ? `${escapeHtml(r.oppOwner)} (${fmt1(r.oppScore)})` : '&mdash;'
+      const opp = r.oppOwner ? `${escapeHtml(r.oppOwner)} (${renderScoreChange(r.oppScore, r.hypOppScore)})` : '&mdash;'
       const score = r.actualTeamScore != null ? `${fmt1(r.actualTeamScore)} &rarr; ${fmt1(r.hypTeamScore)}` : '&mdash;'
       const actual = r.actualOutcome || (r.phase === 'playoff' ? 'Playoff' : '&mdash;')
       const diffCls = r.hypOutcome === 'W' ? 'res-win' : r.hypOutcome === 'L' ? 'res-loss' : ''
@@ -1157,7 +1170,7 @@ function renderWhatIfItem(ownerCode, w, idx) {
       ? w.flippedGames
           .map(
             f =>
-              `W${f.week} vs ${ownerLink(f.oppOwner)} (${fmt1(f.actualScore)} &rarr; ${fmt1(f.hypScore)} vs ${fmt1(f.oppScore)}, ${f.from}&rarr;${f.to})`
+              `W${f.week} vs ${ownerLink(f.oppOwner)} (${fmt1(f.actualScore)} &rarr; ${fmt1(f.hypScore)} vs ${renderScoreChange(f.oppScore, f.hypOppScore)}, ${f.from}&rarr;${f.to})`
           )
           .join('; ')
       : 'None'
@@ -1184,7 +1197,7 @@ function renderWhatIfItem(ownerCode, w, idx) {
     <div class="metrics-strip">
       <div class="metric">
         <span class="metric-label">Reg-season net PF</span>
-        <span class="metric-value delta-pos">${fmtSigned1(w.regNetPts)}</span>
+        <span class="metric-value ${w.regNetPts < 0 ? 'delta-neg' : 'delta-pos'}">${fmtSigned1(w.regNetPts)}</span>
       </div>
       <div class="metric">
         <span class="metric-label">Reg-season record</span>
@@ -1272,7 +1285,7 @@ function renderSummaryTable(data) {
         <td>${escapeHtml(o.team)}</td>
         <td class="number">${escapeHtml(o.actual.record)} (#${o.actual.seed})</td>
         <td>${swapDesc}</td>
-        <td class="number delta-pos">${fmtSigned1(top.regNetPts)}</td>
+        <td class="number ${top.regNetPts < 0 ? 'delta-neg' : 'delta-pos'}">${fmtSigned1(top.regNetPts)}</td>
         <td class="number">${escapeHtml(fmtRecordDelta(pi.winsAdded, pi.tiesAdded, { includeUnit: false }))}</td>
         <td>${playoffBadge(pi)}${secondNote}</td>
       </tr>`
@@ -1327,10 +1340,12 @@ ${ownerSections}
   <summary>How this works</summary>
   <p><strong>Candidate window:</strong> For each non-keeper pick an owner made in the ${data.season} draft, we test every non-keeper player drafted by another team within the next ${data.windowSize} overall picks (crossing round boundaries so picks near the snake turn get the same pool size). All ${data.keeperCount} keepers are excluded on both sides—you cannot swap out your own keeper or claim someone else's.</p>
   <p><strong>Lineup-aware replay:</strong> For every regular-season week (Weeks 1&ndash;${data.regWeeks}) and decided playoff week, we take the owner's actual rostered pool from ESPN, remove the drafted player if rostered, insert the passed-over player with their actual NFL score and slot eligibility, and compute the change in optimal legal starting lineup score (using the league's 2026 slot counts and benching negative scores for 0, matching <a href="./sit-start.html">Sit/Start</a>). This keeps roster context intact: passing on a backup QB when you already have a top starter only credits weeks the missed player actually improves your starting lineup.</p>
-  <p><strong>Standings &amp; match-by-match playoffs:</strong> Adding each week's lineup delta to the owner's actual weekly score (holding all other teams' scores fixed) reveals flipped regular-season games, new W-L records (updating opponents' records in flipped matchups), and re-seeded 10-team standings (wins, then PF). Using those hypothetical seeds, we simulate the 6-team playoff bracket match-by-match (top 2 seeds get a W14 bye; W14 #4 vs #5 and #3 vs #6; W15 #1 vs W(4/5) and #2 vs W(3/6); W16 Championship once finalized), applying the swap's playoff-week lineup deltas to the target owner.</p>
-  <p><strong>Selection:</strong> Each owner's top ${data.limitPerOwner} positive regular-season swaps are shown independently, restricted to distinct drafted picks and distinct missed players. Caveat: if an owner dropped a drafted bust early and added a waiver replacement, removing the bust in later weeks leaves the waiver player intact—a slight upper bound noted for transparency.</p>
+  <p><strong>Standings &amp; match-by-match playoffs:</strong> We also remove the passed-over player from any other team that actually rostered him that week and recompute that team's optimal lineup without him. Each affected team's actual score moves by its own change in optimal points. This holds the gap between actual and optimal scoring fixed; it doesn't predict which starters a manager would have picked. We use the adjusted scores for every affected matchup, reseed by record then PF, and replay the six-team playoff bracket using the same adjustments.</p>
+  <p><strong>Selection:</strong> We rank all candidates by playoff impact, then regular-season record improvement, then net PF before showing up to ${data.limitPerOwner} beneficial scenarios with distinct picks and players. Each is independent. We don't redraft the rest of the league, assign the original pick to a new team, or unwind later moves (for example, an actual waiver replacement stays on the roster).</p>
 </details>`
 }
+
+const SOCIAL_DESCRIPTION = "How many more games would you have won if you didn't suck at drafting?"
 
 function pageTemplate(content, season = DEFAULT_SEASON) {
   return `<!DOCTYPE html>
@@ -1341,13 +1356,13 @@ function pageTemplate(content, season = DEFAULT_SEASON) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DerBruden.com | ${season} Draft What-Ifs</title>
   <meta property="og:title" content="DerBruden.com | ${season} Draft What-Ifs">
-  <meta property="og:description" content="Top 2 draft regrets per owner from the ${season} Der Bruden draft, replayed week-by-week through standings and the playoff bracket.">
+  <meta property="og:description" content="${SOCIAL_DESCRIPTION}">
   <meta property="og:url" content="https://derbruden.com/draft-what-if.html">
   <meta property="og:image" content="https://derbruden.com/static/img/league-logo.webp?v=1">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="DerBruden.com | ${season} Draft What-Ifs">
-  <meta name="twitter:description" content="Lineup-aware ${season} draft what-ifs with match-by-match playoff replay.">
+  <meta name="twitter:description" content="${SOCIAL_DESCRIPTION}">
   <meta name="twitter:image" content="https://derbruden.com/static/img/league-logo.webp?v=1">
   <!--#include file="partials/head-common.html" -->
   <style>

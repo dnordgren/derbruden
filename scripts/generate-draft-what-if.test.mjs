@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import {
   candidateSwapsForTeam,
+  compareSwapImpact,
   computeSeasonWhatIfs,
   computeStandings,
   DEFAULT_WINDOW,
@@ -490,4 +491,36 @@ test('evaluateSwap records exact tie flips with explicit tie delta instead of fr
   assert.equal(fmtRecordDelta(1, 1), '+1 W, +1 T')
   assert.equal(fmtRecordDeltaLong(0, 1), '+1 tie')
   assert.equal(fmtRecordDeltaLong(1, 1), '+1 win, +1 tie')
+})
+
+test('compareSwapImpact sorts by playoff impact, then wins added, then net PF', () => {
+  const mk = (actualRank, hypRank, madeFlip, winEquiv, regNet) => ({
+    regNetPtsExact: regNet,
+    regNetPts: regNet,
+    playoffImpact: {
+      actualFinishRank: actualRank,
+      hypFinishRank: hypRank,
+      madePlayoffsFlip: madeFlip,
+      actualHadBye: false,
+      hypHadBye: false,
+      hypMadePlayoffs: hypRank > 0,
+      winEquivAdded: winEquiv,
+      winsAdded: Math.floor(winEquiv),
+    },
+  })
+  const items = [
+    { id: 'pfLow', s: mk(3, 3, false, 0, 100) },
+    { id: 'pfHigh', s: mk(0, 0, false, 0, 130) },
+    { id: 'tie', s: mk(2, 2, false, 0.5, 150) },
+    { id: 'oneWin', s: mk(0, 0, false, 1, 80) },
+    { id: 'twoWins', s: mk(2, 2, false, 2, 140) },
+    { id: 'madeQF', s: mk(0, 1, true, 3, 120) },
+    { id: 'madeSF', s: mk(0, 2, true, 2, 105) },
+    { id: 'champRun', s: mk(1, 3, false, 0, 140) },
+  ]
+  items.sort((a, b) => compareSwapImpact(a.s, b.s))
+  assert.deepEqual(
+    items.map(x => x.id),
+    ['champRun', 'madeSF', 'madeQF', 'twoWins', 'oneWin', 'tie', 'pfHigh', 'pfLow']
+  )
 })

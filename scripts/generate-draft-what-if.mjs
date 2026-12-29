@@ -854,8 +854,44 @@ export function evaluateSwap({
   }
 }
 
-// Keep up to `limit` positive-impact swaps with distinct drafted picks and
-// distinct passed-on players.
+// Playoff impact score for sorting swaps and owners by:
+// playoff impact > regular-season wins added > regular-season net PF.
+export function playoffImpactScore(swap) {
+  if (!swap) {
+    return { tier: -2, finishGain: -99, upgradedFinishRank: -1, winEquiv: -99, regNetPts: -Infinity }
+  }
+  const pi = swap.playoffImpact
+  const finishGain = pi.hypFinishRank - pi.actualFinishRank
+  const byeGain = pi.hypMadePlayoffs && !pi.actualHadBye && pi.hypHadBye ? 1 : 0
+  let tier = 0
+  if (pi.madePlayoffsFlip || finishGain > 0) tier = 2
+  else if (byeGain > 0) tier = 1
+  else if (finishGain < 0) tier = -1
+  return {
+    tier,
+    finishGain,
+    // Only differentiate by destination round when the swap upgraded playoff finish.
+    upgradedFinishRank: tier === 2 ? pi.hypFinishRank : 0,
+    winEquiv: pi.winEquivAdded ?? pi.winsAdded ?? 0,
+    regNetPts: swap.regNetPtsExact ?? swap.regNetPts ?? 0,
+  }
+}
+
+export function compareSwapImpact(a, b) {
+  const sa = playoffImpactScore(a)
+  const sb = playoffImpactScore(b)
+  return (
+    sb.tier - sa.tier ||
+    sb.finishGain - sa.finishGain ||
+    sb.upgradedFinishRank - sa.upgradedFinishRank ||
+    sb.winEquiv - sa.winEquiv ||
+    sb.regNetPts - sa.regNetPts
+  )
+}
+
+// Keep up to `limit` positive-impact swaps (selected by regular-season net PF)
+// with distinct drafted picks and distinct passed-on players, then order the
+// selected swaps by playoff impact > wins > net PF.
 export function selectTopWhatIfs(swaps, limit = MAX_WHATIFS_PER_OWNER) {
   const positive = swaps.filter(s => s.regNetPtsExact > 0.05)
   positive.sort(
@@ -879,6 +915,7 @@ export function selectTopWhatIfs(swaps, limit = MAX_WHATIFS_PER_OWNER) {
     chosen.push(s)
     if (chosen.length >= limit) break
   }
+  chosen.sort(compareSwapImpact)
   return chosen
 }
 
@@ -965,8 +1002,11 @@ export function computeSeasonWhatIfs({
     })
   }
 
-  // Order owners by biggest single-pick regular-season net gain descending.
-  owners.sort((a, b) => b.topNetPts - a.topNetPts || a.actual.seed - b.actual.seed || a.owner.localeCompare(b.owner))
+  // Order owners by playoff impact > wins added > regular-season net PF.
+  owners.sort(
+    (a, b) =>
+      compareSwapImpact(a.whatIfs[0], b.whatIfs[0]) || a.actual.seed - b.actual.seed || a.owner.localeCompare(b.owner)
+  )
 
   return {
     season,
@@ -994,7 +1034,8 @@ function posTag(pos, pro) {
 
 function playoffBadge(pi) {
   if (pi.madePlayoffsFlip) {
-    return `<span class="badge impact-major">Made playoffs (#${pi.actualSeed} &rarr; #${pi.hypSeed})</span>`
+    const extra = pi.hypFinishRank >= FINISH_RANK.sf ? ` &middot; ${escapeHtml(pi.hypFinishLabel)}` : ''
+    return `<span class="badge impact-major">Made playoffs (#${pi.actualSeed} &rarr; #${pi.hypSeed})${extra}</span>`
   }
   if (pi.hypFinishRank > pi.actualFinishRank) {
     return `<span class="badge impact-major">${escapeHtml(pi.hypFinishLabel)}</span>`
@@ -1277,7 +1318,7 @@ export function renderPageContent(data) {
 <p class="intro">What if each owner had taken one different player they passed over within the next <strong>${data.windowSize} picks</strong> (sliding window, keepers excluded)? Every swap is replayed week-by-week through each owner's actual rosters using optimal-lineup math, then fed into the ${data.season} standings and 6-team playoff bracket. Up to ${data.limitPerOwner} independent what-ifs per owner. ${escapeHtml(playoffStatus)}</p>
 ${renderPlayoffHighlights(data)}
 <h2>League summary</h2>
-<p class="section-note">Ranked by each owner's biggest single-pick regular-season net PF gain. Click an owner code to jump to both of their what-ifs and match-by-match playoff replays.</p>
+<p class="section-note">Sorted by playoff impact, then regular-season wins added, then net PF. Click an owner code to jump to both of their what-ifs and match-by-match playoff replays.</p>
 ${renderSummaryTable(data)}
 <h2>Owner breakdown</h2>
 ${ownerSections}

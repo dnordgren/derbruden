@@ -25,6 +25,15 @@ Everyone is eligible, including non-playoff teams. Consolation wins and byes do 
 - Within a team-week, reverse eligible moves newest-first against the same roster. Reversing each move's marginal contribution avoids crediting multiple pickups for the same lineup upgrade. This is an attribution convention; reordering moves can shift credit between them.
 - Unmatched legs, absent outgoing-player stats and unverified ledger coverage are not treated as zero-value moves. A dash is unavailable, not zero. A provisional replay can show measured subtotals without an award ranking.
 
+## Draft regret (not scored)
+
+When the published Draft What-If data matches the selected season, Receipts
+shows each manager's largest regular-season points gain among their published
+non-keeper swaps (within the next six picks for 2026), plus estimated wins and
+any changes in playoff qualification or seed. These swaps are evaluated
+individually against the rosters managers actually had, not combined into an
+optimal redraft. No change to award scoring or eligibility.
+
 ## Generate and review
 
 1. Install dependencies with `npm ci`. Use a signed-in session's `ESPN_S2` and `SWID` in git-ignored `scripts/.env`, or set them in the environment. Do not commit cookies.

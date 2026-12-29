@@ -22,10 +22,11 @@
     return e
   }
 
-  const [awards, sit, race] = await Promise.all([
+  const [awards, sit, race, draft] = await Promise.all([
     get('manager-impact').catch(() => ({ seasons: {} })),
     get('sit-start').catch(() => null),
     get('playoff-race').catch(() => null),
+    get('draft-what-if').catch(() => null),
   ])
   const seasons = [...new Set([...Object.keys(awards.seasons ?? {}).map(Number), ...(sit?.seasons ?? [])])].sort(
     (a, b) => b - a
@@ -61,10 +62,43 @@
     return `Week ${r.week} · ${label}${opponent ? ` vs. ${opponent}` : ''} · ${format(r.actual)}–${format(r.oppScore)}${expected}`
   }
 
+  function draftReceipt(owner) {
+    const section = node('div')
+    section.append(node('h3', 'Draft regret (not scored)'))
+    const alternatives = draft.owners.find(row => row.owner === owner)?.whatIfs ?? []
+    // #91's order prioritizes playoff impact. Here “biggest” means the
+    // largest regular-season points gain among the published alternatives.
+    const best = alternatives.reduce((top, swap) => (swap.regNetPts > (top?.regNetPts ?? 0) ? swap : top), null)
+    if (best) {
+      const impact = best.playoffImpact
+      const wins = impact?.winsAdded
+      const notes = [
+        `${best.drafted.name} → ${best.passedOn.name} (went ${best.passedOn.picksLater} picks later)`,
+        `${signed(best.regNetPts)} estimated regular-season points`,
+      ]
+      if (Number.isFinite(wins)) notes.push(`${signed(wins)} ${Math.abs(wins) === 1 ? 'win' : 'wins'}`)
+      if (impact?.madePlayoffsFlip) {
+        notes.push(impact.hypMadePlayoffs ? 'would have made the playoffs' : 'would have missed the playoffs')
+      }
+      if (impact?.actualSeed != null && impact?.hypSeed != null && impact.actualSeed !== impact.hypSeed) {
+        notes.push(`seed #${impact.actualSeed} → #${impact.hypSeed}`)
+      }
+      section.append(node('p', notes.join(' · ')))
+    } else {
+      section.append(node('p', 'No published swap added regular-season points.'))
+    }
+    const link = node('a', 'See the full draft replay')
+    link.href = `./draft-what-if.html#owner-${encodeURIComponent(owner.toLowerCase())}`
+    section.append(link)
+    return section
+  }
+
   function render() {
     const season = Number(select.value)
     const award = awards.seasons?.[season]
     const rows = award?.rows ?? preview(season)
+    const hasDraft = draft?.season === season && Array.isArray(draft.owners)
+    const draftOwners = new Set(hasDraft ? draft.owners.map(row => row.owner) : [])
     const winners = award?.winners ?? []
     const byline = !award
       ? season < 2026
@@ -92,7 +126,7 @@
       ? `Scoring: +${weights.perfect} per perfect lineup, +${weights.flip} per perfect flip, ${weights.avoidable} per avoidable loss, +1 per ${weights.rosterPoints} net roster points, +${weights.berth} for a playoff berth, and +${weights.playoffWin} per playoff win. Everyone is eligible.`
       : defaultFormula
     leaderboard.hidden = rows.length === 0
-    receipts.hidden = !rows.some(r => r.lineup?.length || r.moves?.length)
+    receipts.hidden = !rows.some(r => r.lineup?.length || r.moves?.length || draftOwners.has(r.owner))
 
     const body = el('impact-rows')
     const details = el('impact-details')
@@ -128,7 +162,7 @@
       body.append(tr)
       const lines = r.lineup ?? []
       const moves = r.moves ?? []
-      if (!lines.length && !moves.length) continue
+      if (!lines.length && !moves.length && !draftOwners.has(r.owner)) continue
       const detail = node('details')
       detail.append(node('summary', `${r.owner} · ${r.team || r.owner}`))
       if (lines.length) {
@@ -149,6 +183,7 @@
         }
         detail.append(node('h3', 'Weekly roster replays'), list)
       }
+      if (draftOwners.has(r.owner)) detail.append(draftReceipt(r.owner))
       details.append(detail)
     }
   }

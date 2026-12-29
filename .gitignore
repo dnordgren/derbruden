@@ -16,6 +16,9 @@ scripts/.relegation-cache/
 # ESPN league JSON cache for sit/start efficiency generator
 scripts/.sitstart-cache/
 
+# ESPN league JSON cache for draft what-if generator
+scripts/.whatif-cache/
+
 # trade watcher runtime state
 /data/
 

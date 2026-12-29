@@ -231,6 +231,17 @@ roast-trade.mjs posted-trades.json --dry-run` prints the research packet;
   ids other than `-1` resolve via `/seasons/<year>/teams/<n>`.
 - Tests: `node --test scripts/generate-drafts.test.mjs`.
 - Rerun each year after the live draft finishes.
+- Draft What-Ifs (`make whatif`, `scripts/generate-draft-what-if.mjs`):
+  replays each owner's non-keeper picks against every non-keeper player
+  taken by another team within the next 10 overall picks (1-round sliding
+  window) using weekly optimal-lineup deltas against actual rosters, then
+  simulates regular-season standings and the 6-team playoff bracket
+  match-by-match. Keeps up to 2 independent swaps per owner (distinct
+  drafted picks and candidates), writes `static/data/draft-what-if.json`
+  (excluded from immutable caching in `deploy-static`) and
+  `src/draft-what-if.html` (linked from the 2026 draft section of
+  `src/drafts.html`). Supports `--offline` with git-ignored
+  `scripts/.whatif-cache/`. Tests: `node --test scripts/generate-draft-what-if.test.mjs`.
 
 ## Transactions
 

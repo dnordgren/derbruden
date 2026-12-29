@@ -253,8 +253,13 @@ function renderSeasonBoard(season, picks, teams, cache) {
     })
     .join('\n')
 
+  const whatIfCallout =
+    Number(season) === 2026
+      ? `\n    <p class="section-note"><a href="./draft-what-if.html">2026 Draft What-Ifs &rarr;</a> See each owner's top two missed picks, wins added, and match-by-match playoff replay.</p>`
+      : ''
+
   return `<section class="draft-season" id="draft-${season}">
-    <h2>${season} draft</h2>
+    <h2>${season} draft</h2>${whatIfCallout}
     <div class="table-container" tabindex="0">
       <table class="draft-board">
         <caption class="visually-hidden">${season} draft board</caption>

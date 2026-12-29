@@ -214,6 +214,7 @@ test('selectTopWhatIfs limits to 2 with distinct drafted picks and distinct cand
       [15, 502],
     ]
   )
+  assert.deepEqual(selectTopWhatIfs(swaps, 0), [])
 })
 
 test('end-to-end computeSeasonWhatIfs flips playoff berth, simulates bracket, and renders HTML', () => {

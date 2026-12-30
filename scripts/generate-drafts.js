@@ -225,6 +225,15 @@ function boardPickHtml(pick, cache, season) {
   )
 }
 
+// Cells with picks wrap them in a flex column (.cell-picks) so a
+// traded multi-pick cell splits the stretched row height evenly; empty
+// cells stay empty so the placeholder background applies.
+export function boardCellHtml(cellPicks, cache, season) {
+  if (!cellPicks.length) return '<td class="board-cell"></td>'
+  const picks = cellPicks.map(pick => boardPickHtml(pick, cache, season)).join('')
+  return `<td class="board-cell"><div class="cell-picks">${picks}</div></td>`
+}
+
 function renderSeasonBoard(season, picks, teams, cache) {
   const board = buildBoard(picks)
   const headCells = board.order
@@ -242,13 +251,7 @@ function renderSeasonBoard(season, picks, teams, cache) {
       const round = index + 1
       // Serpentine draft: odd rounds snake left to right, even rounds back.
       const dir = round % 2 === 1 ? '&rarr;' : '&larr;'
-      const cells = board.order
-        .map(teamId => {
-          const cellPicks = (row && row[teamId]) || []
-          const body = cellPicks.map(pick => boardPickHtml(pick, cache, season)).join('')
-          return `<td class="board-cell">${body}</td>`
-        })
-        .join('')
+      const cells = board.order.map(teamId => boardCellHtml((row && row[teamId]) || [], cache, season)).join('')
       return `<tr><th scope="row" class="round-head">ROUND #${round}<span class="dir">${dir}</span></th>${cells}</tr>`
     })
     .join('\n')
@@ -349,6 +352,11 @@ function pageTemplate(content) {
       border-spacing: 2px;
       margin: 20px 0 40px;
       font-size: 0.9em;
+      table-layout: fixed;
+      width: 100%;
+      /* Below the league's 10-team column count the board scrolls
+         inside .table-container rather than crushing names. */
+      min-width: 1120px;
     }
 
     .draft-board .round-head {
@@ -366,6 +374,17 @@ function pageTemplate(content) {
       vertical-align: middle;
     }
 
+    /* Round column has a fixed width; the ten team columns share the
+       rest evenly. */
+    .draft-board tbody .round-head {
+      width: 84px;
+    }
+
+    .draft-board thead .round-head {
+      width: 84px;
+      padding-left: 6px;
+    }
+
     .draft-board .round-head .dir {
       display: block;
       font-size: 1.1em;
@@ -375,12 +394,12 @@ function pageTemplate(content) {
       font-size: 0.8em;
       font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.03em;
       text-align: center;
       vertical-align: bottom;
-      max-width: 118px;
-      min-width: 104px;
-      padding: 6px 8px;
+      padding: 6px 4px;
+      overflow-wrap: break-word;
+      hyphens: auto;
     }
 
     .draft-board .head-owner {
@@ -395,14 +414,20 @@ function pageTemplate(content) {
       height: 1px;
     }
 
-    .draft-board .board-cell .pick + .pick {
-      margin-top: 2px;
+    /* The cell keeps table-cell layout (browsers disagree when a td
+       becomes flex), and an inner flex column divides the stretched
+       row height between the picks. A traded cell with two picks gets
+       one share each; a sole pick fills the cell. */
+    .draft-board .cell-picks {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      height: 100%;
+      min-height: 0;
     }
 
-    /* Sole picks fill stretched cells; stacked picks size to content
-       so multi-pick cells never overflow their row. */
-    .draft-board .board-cell .pick:only-child {
-      height: 100%;
+    .draft-board .cell-picks .pick {
+      flex: 1 1 0;
     }
 
     .draft-board .board-cell:empty {
@@ -418,24 +443,23 @@ function pageTemplate(content) {
       border-radius: 3px;
       padding: 8px 10px;
       min-height: 52px;
-      height: auto;
       box-sizing: border-box;
-      overflow-wrap: anywhere;
-      word-break: break-word;
+      overflow-wrap: break-word;
       color: #1f2937;
     }
 
     .pick-name {
       font-weight: 700;
       line-height: 1.25;
-      overflow-wrap: anywhere;
-      word-break: break-word;
+      overflow-wrap: break-word;
     }
 
     .pick-sub {
       font-size: 0.78em;
       opacity: 0.75;
       white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .pick.unknown { background: #ececec; }

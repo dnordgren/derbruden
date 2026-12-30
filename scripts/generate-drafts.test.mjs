@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import {
+  boardCellHtml,
   buildBoard,
   dslNflTeamId,
   formatPickSummary,
@@ -109,4 +110,29 @@ test('positionClass maps positions to board colors', () => {
   assert.equal(positionClass('RB'), 'skill')
   assert.equal(positionClass('WR'), 'skill')
   assert.equal(positionClass(''), 'unknown')
+})
+
+test('boardCellHtml wraps picks in one cell-picks column', () => {
+  const cache = {
+    players: {
+      '2025:1': { name: 'Puka Nacua', pos: 'WR', pro: 'LAR' },
+      '2025:2': { name: 'Stefon Diggs', pos: 'WR', pro: 'NE' },
+    },
+  }
+  const cell = boardCellHtml(
+    [
+      { playerId: 1, keeper: true },
+      { playerId: 2, keeper: false },
+    ],
+    cache,
+    2025
+  )
+  assert.match(cell, /^<td class="board-cell"><div class="cell-picks">/)
+  assert.equal((cell.match(/class="pick /g) || []).length, 2)
+  assert.match(cell, /Puka Nacua/)
+  assert.match(cell, /Stefon Diggs/)
+})
+
+test('boardCellHtml leaves empty cells empty', () => {
+  assert.equal(boardCellHtml([], { players: {} }, 2025), '<td class="board-cell"></td>')
 })

@@ -10,8 +10,10 @@
 // and deeper playoff runs. Up to 2 distinct swaps are kept per owner.
 //
 // Usage:
-//   node scripts/generate-draft-what-if.mjs [--offline] [season]
+//   node scripts/generate-draft-what-if.mjs [--offline] [--include-live] [season]
 // --offline reuses scripts/.whatif-cache and never hits the network.
+// --include-live treats completed-but-not-yet-finalized playoff weeks using
+//   ESPN totalPointsLive / pointsByScoringPeriod scores.
 
 import fs from 'node:fs'
 import path from 'node:path'
@@ -262,8 +264,19 @@ function isDecidedWinner(winner) {
   return winner === 'HOME' || winner === 'AWAY' || winner === 'tie' || winner === 'TIE'
 }
 
+function liveSideScore(side, week) {
+  if (!side) return null
+  if (side.totalPointsLive != null) return round2(Number(side.totalPointsLive) || 0)
+  const byPeriod = side.pointsByScoringPeriod
+  if (byPeriod && byPeriod[week] != null) return round2(Number(byPeriod[week]) || 0)
+  return null
+}
+
 // Extract regular-season matchups, playoff week status, and per-week team scores.
-export function extractScheduleData(league) {
+// When includeLive is true, playoff weeks whose games have finished on the field
+// but are still marked winner === 'UNDECIDED' by ESPN overnight processing are
+// treated as decided using totalPointsLive / pointsByScoringPeriod scores.
+export function extractScheduleData(league, { includeLive = false } = {}) {
   const regWeeks = Number(league.settings?.scheduleSettings?.matchupPeriodCount) || 13
   const playoffTeamCount = Number(league.settings?.scheduleSettings?.playoffTeamCount) || 6
   const schedule = league.schedule || []
@@ -302,16 +315,32 @@ export function extractScheduleData(league) {
       recordScore(week, homeId, homeScore)
       recordScore(week, awayId, awayScore)
     } else if (week > regWeeks) {
+      const homeLive = includeLive && !decided ? liveSideScore(m.home, week) : null
+      const awayLive = includeLive && !decided ? liveSideScore(m.away, week) : null
+      const liveDecided =
+        includeLive && !decided && hasBoth && homeLive != null && awayLive != null && (homeLive !== 0 || awayLive !== 0)
+      const effDecided = decided || liveDecided
+
       if (tier === 'WINNERS_BRACKET' && hasBoth) {
-        if (decided) decidedPlayoffSet.add(week)
+        if (effDecided) decidedPlayoffSet.add(week)
         else pendingPlayoffSet.add(week)
       }
       // Record scores for every team in this playoff week (including byes and consolation games).
-      if (m.home && m.home.teamId != null && (decided || !hasBoth)) {
-        recordScore(week, m.home.teamId, m.home.totalPoints)
+      if (m.home && m.home.teamId != null) {
+        if (decided) {
+          recordScore(week, m.home.teamId, m.home.totalPoints)
+        } else if (liveDecided || (!hasBoth && homeLive != null)) {
+          recordScore(week, m.home.teamId, homeLive)
+        } else if (!hasBoth) {
+          recordScore(week, m.home.teamId, m.home.totalPoints)
+        }
       }
-      if (m.away && m.away.teamId != null && decided) {
-        recordScore(week, m.away.teamId, m.away.totalPoints)
+      if (m.away && m.away.teamId != null) {
+        if (decided) {
+          recordScore(week, m.away.teamId, m.away.totalPoints)
+        } else if (liveDecided) {
+          recordScore(week, m.away.teamId, awayLive)
+        }
       }
     }
   }
@@ -928,12 +957,13 @@ export function computeSeasonWhatIfs({
   draftPlayerCache = {},
   windowSize = DEFAULT_WINDOW,
   limit = MAX_WHATIFS_PER_OWNER,
+  includeLive = false,
 }) {
   const picks = extractDraftPicks(league)
   const teamMeta = extractTeamMeta(league)
   const playerStats = extractPlayerStats(kona, season, draftPlayerCache)
   const { regWeeks, playoffTeamCount, regGames, decidedPlayoffWeeks, pendingPlayoffWeeks, teamWeekScores } =
-    extractScheduleData(league)
+    extractScheduleData(league, { includeLive })
 
   const slotCounts = league.settings?.rosterSettings?.lineupSlotCounts || SLOT_COUNT_FALLBACK
   const slots = starterSlotList(slotCounts)
@@ -1316,6 +1346,9 @@ export function renderPageContent(data) {
     })
     .join('\n')
 
+  const champWeek = data.regWeeks + 3
+  const champDecided = (data.decidedPlayoffWeeks || []).includes(champWeek)
+
   return `<p class="section-note"><a href="./drafts.html#draft-${data.season}">&larr; Back to ${data.season} draft board</a> &middot; Updated ${escapeHtml(data.generated)}</p>
 <p class="intro">What if each owner had taken one different player they passed over within the next <strong>${data.windowSize} picks</strong>? Analyzed via a sliding window with keepers excluded. Every swap is replayed week-by-week through each owner's actual rosters using optimal-lineup math, then fed into the ${data.season} standings and 6-team playoff bracket.</p>
 ${renderPlayoffHighlights(data)}
@@ -1328,7 +1361,7 @@ ${ownerSections}
   <summary>How this works</summary>
   <p><strong>Candidate window:</strong> For each non-keeper pick an owner made in the ${data.season} draft, we test every non-keeper player drafted by another team within the next ${data.windowSize} overall picks (crossing round boundaries so picks near the snake turn get the same pool size). All ${data.keeperCount} keepers are excluded on both sides—you cannot swap out your own keeper or claim someone else's.</p>
   <p><strong>Lineup-aware replay:</strong> For every regular-season week (Weeks 1&ndash;${data.regWeeks}) and decided playoff week, we take the owner's actual rostered pool from ESPN, remove the drafted player if rostered, insert the passed-over player with their actual NFL score and slot eligibility, and compute the change in optimal legal starting lineup score (using the league's 2026 slot counts and benching negative scores for 0, matching <a href="./sit-start.html">Sit/Start</a>). This keeps roster context intact: passing on a backup QB when you already have a top starter only credits weeks the missed player actually improves your starting lineup.</p>
-  <p><strong>Standings &amp; match-by-match playoffs:</strong> Adding each week's lineup delta to the owner's actual weekly score (holding all other teams' scores fixed) reveals flipped regular-season games, new W-L records (updating opponents' records in flipped matchups), and re-seeded 10-team standings (wins, then PF). This holds the gap between actual and optimal scoring fixed; it doesn't predict which starters a manager would have picked. Using those hypothetical seeds, we simulate the 6-team playoff bracket match-by-match (top 2 seeds get a W14 bye; W14 #4 vs #5 and #3 vs #6; W15 #1 vs W(4/5) and #2 vs W(3/6); W16 Championship once finalized), applying the swap's playoff-week lineup deltas to the target owner.</p>
+  <p><strong>Standings &amp; match-by-match playoffs:</strong> Adding each week's lineup delta to the owner's actual weekly score (holding all other teams' scores fixed) reveals flipped regular-season games, new W-L records (updating opponents' records in flipped matchups), and re-seeded 10-team standings (wins, then PF). This holds the gap between actual and optimal scoring fixed; it doesn't predict which starters a manager would have picked. Using those hypothetical seeds, we simulate the 6-team playoff bracket match-by-match (top 2 seeds get a W14 bye; W14 #4 vs #5 and #3 vs #6; W15 #1 vs W(4/5) and #2 vs W(3/6); W${champWeek} Championship${champDecided ? '' : ' once finalized'}), applying the swap's playoff-week lineup deltas to the target owner.</p>
   <p><strong>Selection:</strong> Each owner's top ${data.limitPerOwner} positive regular-season swaps (by net PF) are chosen with distinct drafted picks and distinct missed players, then sorted by playoff impact, wins added, and net PF. Each scenario is independent: we don't redraft the rest of the league, remove the player from another team's roster, assign the original pick to a new team, or unwind later moves (for example, an actual waiver replacement stays on the roster).</p>
 </details>`
 }
@@ -1561,6 +1594,7 @@ async function main() {
 
   const args = process.argv.slice(2)
   const offline = args.includes('--offline')
+  const includeLive = args.includes('--include-live')
   const posArg = args.find(a => !a.startsWith('-'))
   const season = posArg ? Number(posArg) : DEFAULT_SEASON
   if (!Number.isFinite(season) || season < 2018) {
@@ -1578,7 +1612,7 @@ async function main() {
   console.log(`Loading weekly stats for ${playerIds.length} drafted players...`)
   const kona = await loadDraftedPlayers(season, playerIds, offline)
 
-  const { regWeeks, decidedPlayoffWeeks } = extractScheduleData(league)
+  const { regWeeks, decidedPlayoffWeeks } = extractScheduleData(league, { includeLive })
   const weeksToFetch = []
   for (let w = 1; w <= regWeeks; w++) weeksToFetch.push(w)
   for (const w of decidedPlayoffWeeks) weeksToFetch.push(w)
@@ -1601,6 +1635,7 @@ async function main() {
     draftPlayerCache,
     windowSize: DEFAULT_WINDOW,
     limit: MAX_WHATIFS_PER_OWNER,
+    includeLive,
   })
 
   writeJsonAtomic(DATA_PATH, data)

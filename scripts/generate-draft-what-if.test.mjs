@@ -8,6 +8,7 @@ import {
   DEFAULT_WINDOW,
   evaluateSwap,
   extractPlayerStats,
+  extractScheduleData,
   FINISH_RANK,
   fmtRecordDelta,
   fmtRecordDeltaLong,
@@ -524,4 +525,53 @@ test('compareSwapImpact sorts by playoff impact, then wins added, then net PF', 
     items.map(x => x.id),
     ['champRun', 'madeSF', 'madeQF', 'twoWins', 'oneWin', 'tie', 'pfHigh', 'pfLow']
   )
+})
+
+test('extractScheduleData keeps undecided playoff week pending by default and resolves it with includeLive', () => {
+  const league = {
+    settings: { scheduleSettings: { matchupPeriodCount: 13, playoffTeamCount: 6 } },
+    schedule: [
+      {
+        matchupPeriodId: 15,
+        playoffTierType: 'WINNERS_BRACKET',
+        winner: 'HOME',
+        home: { teamId: 2, totalPoints: 140.28 },
+        away: { teamId: 8, totalPoints: 111.08 },
+      },
+      {
+        matchupPeriodId: 16,
+        playoffTierType: 'WINNERS_BRACKET',
+        winner: 'UNDECIDED',
+        home: { teamId: 2, totalPoints: 0, totalPointsLive: 125.14, pointsByScoringPeriod: { 16: 125.14 } },
+        away: { teamId: 7, totalPoints: 0, totalPointsLive: 133.94, pointsByScoringPeriod: { 16: 133.94 } },
+      },
+      {
+        matchupPeriodId: 16,
+        playoffTierType: 'WINNERS_CONSOLATION_LADDER',
+        winner: 'UNDECIDED',
+        home: { teamId: 9, totalPoints: 0, pointsByScoringPeriod: { 16: 102.58 } },
+        away: { teamId: 11, totalPoints: 0, pointsByScoringPeriod: { 16: 130.94 } },
+      },
+      {
+        matchupPeriodId: 17,
+        playoffTierType: 'WINNERS_BRACKET',
+        winner: 'UNDECIDED',
+        home: { teamId: 2, totalPoints: 0 },
+        away: { teamId: 7, totalPoints: 0 },
+      },
+    ],
+  }
+
+  const def = extractScheduleData(league)
+  assert.deepEqual(def.decidedPlayoffWeeks, [15])
+  assert.deepEqual(def.pendingPlayoffWeeks, [16, 17])
+  assert.equal(def.teamWeekScores.has(16), false)
+
+  const live = extractScheduleData(league, { includeLive: true })
+  assert.deepEqual(live.decidedPlayoffWeeks, [15, 16])
+  assert.deepEqual(live.pendingPlayoffWeeks, [17])
+  assert.equal(live.teamWeekScores.get(16).get(2), 125.14)
+  assert.equal(live.teamWeekScores.get(16).get(7), 133.94)
+  assert.equal(live.teamWeekScores.get(16).get(9), 102.58)
+  assert.equal(live.teamWeekScores.get(16).get(11), 130.94)
 })

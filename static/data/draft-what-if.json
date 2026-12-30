@@ -8,11 +8,10 @@
   "playoffTeamCount": 6,
   "decidedPlayoffWeeks": [
     14,
-    15
-  ],
-  "pendingPlayoffWeeks": [
+    15,
     16
   ],
+  "pendingPlayoffWeeks": [],
   "keeperCount": 10,
   "owners": [
     {
@@ -71,12 +70,12 @@
             "draftedByTeamId": 2,
             "draftedByOwner": "DM",
             "regPts": 284.5,
-            "playoffPts": 72
+            "playoffPts": 91.2
           },
           "regNetPts": 139.9,
           "regNetPtsExact": 139.9,
-          "playoffNetPts": 53.7,
-          "totalNetPts": 193.6,
+          "playoffNetPts": 56.4,
+          "totalNetPts": 196.3,
           "weeksHelped": 10,
           "weeksHurt": 1,
           "flippedGames": [],
@@ -101,9 +100,9 @@
             "actualFinish": "qf",
             "actualFinishLabel": "Quarterfinal exit",
             "actualFinishRank": 1,
-            "hypFinish": "final_pending",
-            "hypFinishLabel": "Reached championship (pending)",
-            "hypFinishRank": 3,
+            "hypFinish": "runner_up",
+            "hypFinishLabel": "Runner-up",
+            "hypFinishRank": 4,
             "playoffImproved": true,
             "actualMatches": [
               {
@@ -146,15 +145,15 @@
                 "round": "Championship",
                 "oppTeamId": 7,
                 "oppSeed": 2,
-                "teamScore": null,
-                "oppScore": null,
-                "result": "PENDING",
+                "teamScore": 133.64,
+                "oppScore": 133.94,
+                "result": "L",
                 "oppOwner": "CR",
-                "delta": 0
+                "delta": 2.7
               }
             ],
             "ptsShortOfPlayoffs": null,
-            "headline": "Quarterfinal exit -> Reached championship (pending)"
+            "headline": "Quarterfinal exit -> Runner-up"
           },
           "weekly": [
             {
@@ -356,6 +355,15 @@
               "delta": 18.5,
               "actualTeamScore": 143.1,
               "hypTeamScore": 161.6
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 19.2,
+              "delta": 2.7,
+              "actualTeamScore": 130.94,
+              "hypTeamScore": 133.64
             }
           ]
         },
@@ -370,7 +378,7 @@
             "overallPickNumber": 66,
             "pickLabel": "R7P6",
             "regPts": 181.6,
-            "playoffPts": 13.8
+            "playoffPts": 18.4
           },
           "passedOn": {
             "playerId": 3916148,
@@ -385,12 +393,12 @@
             "draftedByTeamId": 12,
             "draftedByOwner": "JH",
             "regPts": 190.3,
-            "playoffPts": 46.1
+            "playoffPts": 66.6
           },
           "regNetPts": 84.3,
           "regNetPtsExact": 84.3,
-          "playoffNetPts": 27.8,
-          "totalNetPts": 112.1,
+          "playoffNetPts": 31.8,
+          "totalNetPts": 116.1,
           "weeksHelped": 7,
           "weeksHurt": 0,
           "flippedGames": [
@@ -660,6 +668,15 @@
               "delta": 11.8,
               "actualTeamScore": 143.1,
               "hypTeamScore": 154.9
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 4.6,
+              "candPts": 20.5,
+              "delta": 4,
+              "actualTeamScore": 130.94,
+              "hypTeamScore": 134.94
             }
           ]
         }
@@ -710,7 +727,7 @@
             "draftedByTeamId": 7,
             "draftedByOwner": "CR",
             "regPts": 209.9,
-            "playoffPts": 32.9
+            "playoffPts": 42.5
           },
           "regNetPts": 106.2,
           "regNetPtsExact": 106.2,
@@ -995,6 +1012,15 @@
               "delta": 13.5,
               "actualTeamScore": 115.08,
               "hypTeamScore": 128.58
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 9.56,
+              "delta": 0,
+              "actualTeamScore": 124.2,
+              "hypTeamScore": 124.2
             }
           ]
         },
@@ -1009,7 +1035,7 @@
             "overallPickNumber": 87,
             "pickLabel": "R9P7",
             "regPts": 78.8,
-            "playoffPts": 21
+            "playoffPts": 27.1
           },
           "passedOn": {
             "playerId": 3040151,
@@ -1024,7 +1050,7 @@
             "draftedByTeamId": 7,
             "draftedByOwner": "CR",
             "regPts": 163.9,
-            "playoffPts": 24.3
+            "playoffPts": 28.5
           },
           "regNetPts": 119.9,
           "regNetPtsExact": 119.9,
@@ -1267,6 +1293,15 @@
               "delta": 3.8,
               "actualTeamScore": 115.08,
               "hypTeamScore": 118.88
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 6.1,
+              "candPts": 4.2,
+              "delta": 0,
+              "actualTeamScore": 124.2,
+              "hypTeamScore": 124.2
             }
           ]
         }
@@ -1602,6 +1637,15 @@
               "delta": 0,
               "actualTeamScore": 109.4,
               "hypTeamScore": 109.4
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 0,
+              "delta": 0,
+              "actualTeamScore": 68.4,
+              "hypTeamScore": 68.4
             }
           ]
         },
@@ -1631,12 +1675,12 @@
             "draftedByTeamId": 2,
             "draftedByOwner": "DM",
             "regPts": 284.5,
-            "playoffPts": 72
+            "playoffPts": 91.2
           },
           "regNetPts": 138.4,
           "regNetPtsExact": 138.4,
-          "playoffNetPts": 59.5,
-          "totalNetPts": 197.9,
+          "playoffNetPts": 74.1,
+          "totalNetPts": 212.5,
           "weeksHelped": 10,
           "weeksHurt": 1,
           "flippedGames": [
@@ -1886,6 +1930,15 @@
               "delta": 21.6,
               "actualTeamScore": 109.4,
               "hypTeamScore": 131
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 19.2,
+              "delta": 14.6,
+              "actualTeamScore": 68.4,
+              "hypTeamScore": 83
             }
           ]
         }
@@ -1957,12 +2010,12 @@
             "draftedByTeamId": 2,
             "draftedByOwner": "DM",
             "regPts": 284.5,
-            "playoffPts": 72
+            "playoffPts": 91.2
           },
           "regNetPts": 144.9,
           "regNetPtsExact": 144.9,
-          "playoffNetPts": 48.5,
-          "totalNetPts": 193.4,
+          "playoffNetPts": 58.1,
+          "totalNetPts": 203,
           "weeksHelped": 10,
           "weeksHurt": 1,
           "flippedGames": [
@@ -2265,6 +2318,15 @@
               "delta": 18.9,
               "actualTeamScore": 100.3,
               "hypTeamScore": 119.2
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 19.2,
+              "delta": 9.6,
+              "actualTeamScore": 125.58,
+              "hypTeamScore": 135.18
             }
           ]
         },
@@ -2279,7 +2341,7 @@
             "overallPickNumber": 96,
             "pickLabel": "R10P6",
             "regPts": 11.1,
-            "playoffPts": 21.4
+            "playoffPts": 24.4
           },
           "passedOn": {
             "playerId": 4429096,
@@ -2294,12 +2356,12 @@
             "draftedByTeamId": 10,
             "draftedByOwner": "ZS",
             "regPts": 174,
-            "playoffPts": 41
+            "playoffPts": 56.5
           },
           "regNetPts": 77.4,
           "regNetPtsExact": 77.4,
-          "playoffNetPts": 17.5,
-          "totalNetPts": 94.9,
+          "playoffNetPts": 23.4,
+          "totalNetPts": 100.8,
           "weeksHelped": 9,
           "weeksHurt": 0,
           "flippedGames": [
@@ -2602,6 +2664,15 @@
               "delta": 20.3,
               "actualTeamScore": 100.3,
               "hypTeamScore": 120.6
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 3,
+              "candPts": 15.5,
+              "delta": 5.9,
+              "actualTeamScore": 125.58,
+              "hypTeamScore": 131.48
             }
           ]
         }
@@ -2619,9 +2690,9 @@
         "pf": 1661,
         "seed": 2,
         "madePlayoffs": true,
-        "finish": "final_pending",
-        "finishLabel": "Reached championship (pending)",
-        "finishRank": 3,
+        "finish": "champion",
+        "finishLabel": "Champion",
+        "finishRank": 5,
         "matches": [
           {
             "week": 14,
@@ -2648,9 +2719,9 @@
             "round": "Championship",
             "oppTeamId": 2,
             "oppSeed": 1,
-            "teamScore": null,
-            "oppScore": null,
-            "result": "PENDING",
+            "teamScore": 133.94,
+            "oppScore": 125.14,
+            "result": "W",
             "oppOwner": "DM"
           }
         ]
@@ -2683,12 +2754,12 @@
             "draftedByTeamId": 11,
             "draftedByOwner": "IK",
             "regPts": 230.4,
-            "playoffPts": 41.3
+            "playoffPts": 60.4
           },
           "regNetPts": 128.3,
           "regNetPtsExact": 128.3,
-          "playoffNetPts": 16.3,
-          "totalNetPts": 144.6,
+          "playoffNetPts": 22.7,
+          "totalNetPts": 151,
           "weeksHelped": 7,
           "weeksHurt": 0,
           "flippedGames": [
@@ -2722,12 +2793,12 @@
             "madePlayoffsFlip": false,
             "actualHadBye": true,
             "hypHadBye": true,
-            "actualFinish": "final_pending",
-            "actualFinishLabel": "Reached championship (pending)",
-            "actualFinishRank": 3,
-            "hypFinish": "final_pending",
-            "hypFinishLabel": "Reached championship (pending)",
-            "hypFinishRank": 3,
+            "actualFinish": "champion",
+            "actualFinishLabel": "Champion",
+            "actualFinishRank": 5,
+            "hypFinish": "champion",
+            "hypFinishLabel": "Champion",
+            "hypFinishRank": 5,
             "playoffImproved": false,
             "actualMatches": [
               {
@@ -2757,11 +2828,11 @@
                 "round": "Championship",
                 "oppTeamId": 2,
                 "oppSeed": 1,
-                "teamScore": null,
-                "oppScore": null,
-                "result": "PENDING",
+                "teamScore": 133.94,
+                "oppScore": 125.14,
+                "result": "W",
                 "oppOwner": "DM",
-                "delta": 0
+                "delta": 6.4
               }
             ],
             "hypMatches": [
@@ -2792,15 +2863,15 @@
                 "round": "Championship",
                 "oppTeamId": 2,
                 "oppSeed": 2,
-                "teamScore": null,
-                "oppScore": null,
-                "result": "PENDING",
+                "teamScore": 140.34,
+                "oppScore": 125.14,
+                "result": "W",
                 "oppOwner": "DM",
-                "delta": 0
+                "delta": 6.4
               }
             ],
             "ptsShortOfPlayoffs": null,
-            "headline": "Improves seed (#2 -> #1), reached championship (pending)"
+            "headline": "Improves seed (#2 -> #1), champion"
           },
           "weekly": [
             {
@@ -3002,6 +3073,15 @@
               "delta": 16.3,
               "actualTeamScore": 104.48,
               "hypTeamScore": 120.78
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 19.1,
+              "delta": 6.4,
+              "actualTeamScore": 133.94,
+              "hypTeamScore": 140.34
             }
           ]
         },
@@ -3031,7 +3111,7 @@
             "draftedByTeamId": 11,
             "draftedByOwner": "IK",
             "regPts": 123.5,
-            "playoffPts": 15.5
+            "playoffPts": 28
           },
           "regNetPts": 62,
           "regNetPtsExact": 62,
@@ -3070,9 +3150,9 @@
             "madePlayoffsFlip": false,
             "actualHadBye": true,
             "hypHadBye": true,
-            "actualFinish": "final_pending",
-            "actualFinishLabel": "Reached championship (pending)",
-            "actualFinishRank": 3,
+            "actualFinish": "champion",
+            "actualFinishLabel": "Champion",
+            "actualFinishRank": 5,
             "hypFinish": "sf",
             "hypFinishLabel": "Semifinal exit",
             "hypFinishRank": 2,
@@ -3105,9 +3185,9 @@
                 "round": "Championship",
                 "oppTeamId": 2,
                 "oppSeed": 1,
-                "teamScore": null,
-                "oppScore": null,
-                "result": "PENDING",
+                "teamScore": 133.94,
+                "oppScore": 125.14,
+                "result": "W",
                 "oppOwner": "DM",
                 "delta": 0
               }
@@ -3137,7 +3217,7 @@
               }
             ],
             "ptsShortOfPlayoffs": null,
-            "headline": "Reached championship (pending) -> Semifinal exit"
+            "headline": "Champion -> Semifinal exit"
           },
           "weekly": [
             {
@@ -3339,6 +3419,15 @@
               "delta": 1,
               "actualTeamScore": 104.48,
               "hypTeamScore": 105.48
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 12.5,
+              "delta": 0,
+              "actualTeamScore": 133.94,
+              "hypTeamScore": 133.94
             }
           ]
         }
@@ -3374,7 +3463,7 @@
             "overallPickNumber": 18,
             "pickLabel": "R2P8",
             "regPts": 70.7,
-            "playoffPts": 30.8
+            "playoffPts": 38.5
           },
           "passedOn": {
             "playerId": 4430737,
@@ -3389,7 +3478,7 @@
             "draftedByTeamId": 2,
             "draftedByOwner": "DM",
             "regPts": 187.8,
-            "playoffPts": 18.9
+            "playoffPts": 27.5
           },
           "regNetPts": 83.4,
           "regNetPtsExact": 83.4,
@@ -3666,6 +3755,15 @@
               "delta": -1,
               "actualTeamScore": 142.36,
               "hypTeamScore": 141.36
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 7.7,
+              "candPts": 8.6,
+              "delta": 0,
+              "actualTeamScore": 99.74,
+              "hypTeamScore": 99.74
             }
           ]
         },
@@ -3695,7 +3793,7 @@
             "draftedByTeamId": 2,
             "draftedByOwner": "DM",
             "regPts": 179.7,
-            "playoffPts": 28.2
+            "playoffPts": 35.5
           },
           "regNetPts": 100.4,
           "regNetPtsExact": 100.42,
@@ -3938,6 +4036,15 @@
               "delta": 5.8,
               "actualTeamScore": 142.36,
               "hypTeamScore": 148.16
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 7.3,
+              "delta": 0,
+              "actualTeamScore": 99.74,
+              "hypTeamScore": 99.74
             }
           ]
         }
@@ -3994,7 +4101,7 @@
             "overallPickNumber": 79,
             "pickLabel": "R8P9",
             "regPts": 54,
-            "playoffPts": 40.1
+            "playoffPts": 45.7
           },
           "passedOn": {
             "playerId": 4241416,
@@ -4009,12 +4116,12 @@
             "draftedByTeamId": 2,
             "draftedByOwner": "DM",
             "regPts": 284.5,
-            "playoffPts": 72
+            "playoffPts": 91.2
           },
           "regNetPts": 148.5,
           "regNetPtsExact": 148.5,
-          "playoffNetPts": 31.9,
-          "totalNetPts": 180.4,
+          "playoffNetPts": 45.5,
+          "totalNetPts": 194,
           "weeksHelped": 11,
           "weeksHurt": 1,
           "flippedGames": [
@@ -4306,6 +4413,15 @@
               "delta": 6.5,
               "actualTeamScore": 111.08,
               "hypTeamScore": 117.58
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 5.6,
+              "candPts": 19.2,
+              "delta": 13.6,
+              "actualTeamScore": 47.54,
+              "hypTeamScore": 61.14
             }
           ]
         },
@@ -4320,7 +4436,7 @@
             "overallPickNumber": 62,
             "pickLabel": "R7P2",
             "regPts": 66.1,
-            "playoffPts": 10.3
+            "playoffPts": 14.9
           },
           "passedOn": {
             "playerId": 3916148,
@@ -4335,12 +4451,12 @@
             "draftedByTeamId": 12,
             "draftedByOwner": "JH",
             "regPts": 190.3,
-            "playoffPts": 46.1
+            "playoffPts": 66.6
           },
           "regNetPts": 78.5,
           "regNetPtsExact": 78.5,
-          "playoffNetPts": 23.5,
-          "totalNetPts": 102,
+          "playoffNetPts": 38.4,
+          "totalNetPts": 116.9,
           "weeksHelped": 10,
           "weeksHurt": 0,
           "flippedGames": [
@@ -4632,6 +4748,15 @@
               "delta": 11.1,
               "actualTeamScore": 111.08,
               "hypTeamScore": 122.18
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 4.6,
+              "candPts": 20.5,
+              "delta": 14.9,
+              "actualTeamScore": 47.54,
+              "hypTeamScore": 62.44
             }
           ]
         }
@@ -4649,9 +4774,9 @@
         "pf": 1685.6,
         "seed": 1,
         "madePlayoffs": true,
-        "finish": "final_pending",
-        "finishLabel": "Reached championship (pending)",
-        "finishRank": 3,
+        "finish": "runner_up",
+        "finishLabel": "Runner-up",
+        "finishRank": 4,
         "matches": [
           {
             "week": 14,
@@ -4678,9 +4803,9 @@
             "round": "Championship",
             "oppTeamId": 7,
             "oppSeed": 2,
-            "teamScore": null,
-            "oppScore": null,
-            "result": "PENDING",
+            "teamScore": 125.14,
+            "oppScore": 133.94,
+            "result": "L",
             "oppOwner": "CR"
           }
         ]
@@ -4698,7 +4823,7 @@
             "overallPickNumber": 41,
             "pickLabel": "R5P1",
             "regPts": 179.7,
-            "playoffPts": 28.2
+            "playoffPts": 35.5
           },
           "passedOn": {
             "playerId": 4596448,
@@ -4740,12 +4865,12 @@
             "madePlayoffsFlip": false,
             "actualHadBye": true,
             "hypHadBye": true,
-            "actualFinish": "final_pending",
-            "actualFinishLabel": "Reached championship (pending)",
-            "actualFinishRank": 3,
-            "hypFinish": "final_pending",
-            "hypFinishLabel": "Reached championship (pending)",
-            "hypFinishRank": 3,
+            "actualFinish": "runner_up",
+            "actualFinishLabel": "Runner-up",
+            "actualFinishRank": 4,
+            "hypFinish": "runner_up",
+            "hypFinishLabel": "Runner-up",
+            "hypFinishRank": 4,
             "playoffImproved": false,
             "actualMatches": [
               {
@@ -4775,9 +4900,9 @@
                 "round": "Championship",
                 "oppTeamId": 7,
                 "oppSeed": 2,
-                "teamScore": null,
-                "oppScore": null,
-                "result": "PENDING",
+                "teamScore": 125.14,
+                "oppScore": 133.94,
+                "result": "L",
                 "oppOwner": "CR",
                 "delta": 0
               }
@@ -4810,15 +4935,15 @@
                 "round": "Championship",
                 "oppTeamId": 7,
                 "oppSeed": 2,
-                "teamScore": null,
-                "oppScore": null,
-                "result": "PENDING",
+                "teamScore": 125.14,
+                "oppScore": 133.94,
+                "result": "L",
                 "oppOwner": "CR",
                 "delta": 0
               }
             ],
             "ptsShortOfPlayoffs": null,
-            "headline": "No standings change (reached championship (pending))"
+            "headline": "No standings change (runner-up)"
           },
           "weekly": [
             {
@@ -5020,6 +5145,15 @@
               "delta": 0,
               "actualTeamScore": 140.28,
               "hypTeamScore": 140.28
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 7.3,
+              "candPts": 0,
+              "delta": 0,
+              "actualTeamScore": 125.14,
+              "hypTeamScore": 125.14
             }
           ]
         },
@@ -5049,7 +5183,7 @@
             "draftedByTeamId": 4,
             "draftedByOwner": "AN",
             "regPts": 133.8,
-            "playoffPts": 29.6
+            "playoffPts": 37.8
           },
           "regNetPts": 62.9,
           "regNetPtsExact": 62.9,
@@ -5076,12 +5210,12 @@
             "madePlayoffsFlip": false,
             "actualHadBye": true,
             "hypHadBye": true,
-            "actualFinish": "final_pending",
-            "actualFinishLabel": "Reached championship (pending)",
-            "actualFinishRank": 3,
-            "hypFinish": "final_pending",
-            "hypFinishLabel": "Reached championship (pending)",
-            "hypFinishRank": 3,
+            "actualFinish": "runner_up",
+            "actualFinishLabel": "Runner-up",
+            "actualFinishRank": 4,
+            "hypFinish": "runner_up",
+            "hypFinishLabel": "Runner-up",
+            "hypFinishRank": 4,
             "playoffImproved": false,
             "actualMatches": [
               {
@@ -5111,9 +5245,9 @@
                 "round": "Championship",
                 "oppTeamId": 7,
                 "oppSeed": 2,
-                "teamScore": null,
-                "oppScore": null,
-                "result": "PENDING",
+                "teamScore": 125.14,
+                "oppScore": 133.94,
+                "result": "L",
                 "oppOwner": "CR",
                 "delta": 0
               }
@@ -5146,15 +5280,15 @@
                 "round": "Championship",
                 "oppTeamId": 7,
                 "oppSeed": 2,
-                "teamScore": null,
-                "oppScore": null,
-                "result": "PENDING",
+                "teamScore": 125.14,
+                "oppScore": 133.94,
+                "result": "L",
                 "oppOwner": "CR",
                 "delta": 0
               }
             ],
             "ptsShortOfPlayoffs": null,
-            "headline": "No standings change (reached championship (pending))"
+            "headline": "No standings change (runner-up)"
           },
           "weekly": [
             {
@@ -5356,6 +5490,15 @@
               "delta": 0.3,
               "actualTeamScore": 140.28,
               "hypTeamScore": 140.58
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 8.2,
+              "delta": 0,
+              "actualTeamScore": 125.14,
+              "hypTeamScore": 125.14
             }
           ]
         }
@@ -5406,12 +5549,12 @@
             "draftedByTeamId": 11,
             "draftedByOwner": "IK",
             "regPts": 230.4,
-            "playoffPts": 41.3
+            "playoffPts": 60.4
           },
           "regNetPts": 116.7,
           "regNetPtsExact": 116.7,
-          "playoffNetPts": 20.5,
-          "totalNetPts": 137.2,
+          "playoffNetPts": 30.7,
+          "totalNetPts": 147.4,
           "weeksHelped": 6,
           "weeksHurt": 3,
           "flippedGames": [],
@@ -5649,6 +5792,15 @@
               "delta": 19.9,
               "actualTeamScore": 141.64,
               "hypTeamScore": 161.54
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 0,
+              "candPts": 19.1,
+              "delta": 10.2,
+              "actualTeamScore": 116.14,
+              "hypTeamScore": 126.34
             }
           ]
         },
@@ -5663,7 +5815,7 @@
             "overallPickNumber": 72,
             "pickLabel": "R8P2",
             "regPts": 172.7,
-            "playoffPts": 39.7
+            "playoffPts": 58.1
           },
           "passedOn": {
             "playerId": 4701936,
@@ -5678,12 +5830,12 @@
             "draftedByTeamId": 10,
             "draftedByOwner": "ZS",
             "regPts": 196.4,
-            "playoffPts": 32.3
+            "playoffPts": 48.8
           },
           "regNetPts": 96.6,
           "regNetPtsExact": 96.62,
-          "playoffNetPts": 15.4,
-          "totalNetPts": 112,
+          "playoffNetPts": 23,
+          "totalNetPts": 119.6,
           "weeksHelped": 10,
           "weeksHurt": 0,
           "flippedGames": [],
@@ -5921,6 +6073,15 @@
               "delta": 0,
               "actualTeamScore": 141.64,
               "hypTeamScore": 141.64
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 18.44,
+              "candPts": 16.5,
+              "delta": 7.6,
+              "actualTeamScore": 116.14,
+              "hypTeamScore": 123.74
             }
           ]
         }
@@ -5967,7 +6128,7 @@
             "overallPickNumber": 108,
             "pickLabel": "R11P8",
             "regPts": 83.7,
-            "playoffPts": 17.1
+            "playoffPts": 23.5
           },
           "passedOn": {
             "playerId": 4361050,
@@ -5982,12 +6143,12 @@
             "draftedByTeamId": 7,
             "draftedByOwner": "CR",
             "regPts": 170.7,
-            "playoffPts": 20.6
+            "playoffPts": 41.2
           },
           "regNetPts": 113.9,
           "regNetPtsExact": 113.9,
-          "playoffNetPts": 10.3,
-          "totalNetPts": 124.2,
+          "playoffNetPts": 28.2,
+          "totalNetPts": 142.1,
           "weeksHelped": 9,
           "weeksHurt": 0,
           "flippedGames": [],
@@ -6245,6 +6406,15 @@
               "delta": 0,
               "actualTeamScore": 113.84,
               "hypTeamScore": 113.84
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 6.4,
+              "candPts": 20.6,
+              "delta": 17.9,
+              "actualTeamScore": 102.58,
+              "hypTeamScore": 120.48
             }
           ]
         },
@@ -6259,7 +6429,7 @@
             "overallPickNumber": 13,
             "pickLabel": "R2P3",
             "regPts": 184.9,
-            "playoffPts": 36.5
+            "playoffPts": 63.2
           },
           "passedOn": {
             "playerId": 4567048,
@@ -6274,12 +6444,12 @@
             "draftedByTeamId": 11,
             "draftedByOwner": "IK",
             "regPts": 230.4,
-            "playoffPts": 41.3
+            "playoffPts": 60.4
           },
           "regNetPts": 80.1,
           "regNetPtsExact": 80.1,
-          "playoffNetPts": 5.8,
-          "totalNetPts": 85.9,
+          "playoffNetPts": -1.8,
+          "totalNetPts": 78.3,
           "weeksHelped": 7,
           "weeksHurt": 2,
           "flippedGames": [],
@@ -6537,6 +6707,15 @@
               "delta": 5.8,
               "actualTeamScore": 113.84,
               "hypTeamScore": 119.64
+            },
+            {
+              "week": 16,
+              "phase": "playoff",
+              "draftedPts": 26.7,
+              "candPts": 19.1,
+              "delta": -7.6,
+              "actualTeamScore": 102.58,
+              "hypTeamScore": 94.98
             }
           ]
         }

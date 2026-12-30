@@ -196,6 +196,7 @@ nav,
 main,
 .owner-logo-header,
 .sponsor-ribbon,
+.wrapped-banner,
 .news-banner,
 .table-container,
 .viz-chart,
@@ -276,6 +277,71 @@ main,
 .sponsor-ribbon a {
   text-decoration: underline;
   text-decoration-color: var(--line);
+}
+
+/* Season Wrapped banner (home page) */
+
+.wrapped-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background: linear-gradient(135deg, #0d2e1c 0%, #16492e 100%);
+  color: #f7f6f1;
+  border: 1px solid #235d3e;
+  border-left: 4px solid #f5c542;
+}
+
+.wrapped-banner-copy {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.wrapped-banner-kicker {
+  margin: 0 0 3px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #f5c542;
+}
+
+.wrapped-banner-text {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: rgba(247, 246, 241, 0.9);
+}
+
+.wrapped-banner-text strong {
+  color: #ffffff;
+}
+
+.wrapped-banner-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #f5c542;
+  color: #111612;
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.wrapped-banner-cta:hover {
+  background: #ffd45e;
+  color: #111612;
+  text-decoration: none;
 }
 
 /* News banner (home page) */

@@ -1,0 +1,1570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>DerBruden.com | 2026 Season Wrapped</title>
+
+  <meta property="og:title" content="DerBruden.com | 2026 Season Wrapped" />
+  <meta
+    property="og:description"
+    content="11 straight wins, a 407-point bench, a podium-to-potty speedrun, and the Chuba Hubbard ripple effect. Tap through the 2026 Der Bruden season."
+  />
+  <meta property="og:image" content="https://derbruden.com/static/img/league-logo.webp?v=1" />
+  <meta property="og:url" content="https://derbruden.com/wrapped.html" />
+  <meta property="og:type" content="website" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="DerBruden.com | 2026 Season Wrapped" />
+  <meta
+    name="twitter:description"
+    content="11 straight wins, a 407-point bench, a podium-to-potty speedrun, and the Chuba Hubbard ripple effect."
+  />
+  <meta name="twitter:image" content="https://derbruden.com/static/img/league-logo.webp?v=1" />
+
+  <meta name="apple-mobile-web-app-title" content="2026 Wrapped" />
+  <!--#include file="partials/head-common.html" -->
+  <style>
+    /* Full-bleed stories shell overriding default document padding */
+    html,
+    body.wrapped-page {
+      margin: 0;
+      padding: 0;
+      max-width: none;
+      width: 100%;
+      min-height: 100dvh;
+      background: #0a0d0b;
+      color: #f4f3ee;
+      overflow-x: hidden;
+      overflow-x: clip;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body.wrapped-page a {
+      color: inherit;
+    }
+
+    .wrapped-shell {
+      position: relative;
+      min-height: 100dvh;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(20, 104, 60, 0.3), transparent 45%),
+        radial-gradient(circle at 80% 85%, rgba(161, 98, 7, 0.22), transparent 45%),
+        #0a0d0b;
+    }
+
+    .story-stage {
+      position: relative;
+      width: 100%;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background: #101613;
+      color: #f7f6f1;
+    }
+
+    @media (min-width: 640px) {
+      .wrapped-shell {
+        padding: 16px 72px;
+      }
+
+      .story-stage {
+        width: min(460px, 100%);
+        height: min(840px, calc(100dvh - 32px));
+        border-radius: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65);
+      }
+    }
+
+    /* Desktop flanking arrows */
+    .side-nav {
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .side-nav {
+        position: fixed;
+        top: 50%;
+        transform: translateY(-50%);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(20, 24, 21, 0.82);
+        color: #f7f6f1;
+        font-size: 1.35rem;
+        font-weight: 800;
+        cursor: pointer;
+        z-index: 30;
+        transition: background 150ms ease, transform 150ms ease, opacity 150ms ease;
+      }
+
+      .side-nav:hover:not(:disabled) {
+        background: rgba(255, 255, 255, 0.16);
+        transform: translateY(-50%) scale(1.06);
+      }
+
+      .side-nav:disabled {
+        opacity: 0.25;
+        cursor: default;
+      }
+
+      .side-nav--prev {
+        left: max(12px, calc(50% - 296px));
+      }
+
+      .side-nav--next {
+        right: max(12px, calc(50% - 296px));
+      }
+    }
+
+    /* Top HUD: progress segments + controls */
+    .story-hud {
+      position: relative;
+      z-index: 15;
+      padding: calc(10px + env(safe-area-inset-top, 0px)) 14px 8px;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 100%);
+      flex-shrink: 0;
+    }
+
+    .progress-bar {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 4px;
+      margin-bottom: 10px;
+    }
+
+    .progress-seg {
+      appearance: none;
+      border: 0;
+      padding: 6px 0;
+      background: transparent;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+    }
+
+    .progress-seg::after {
+      content: '';
+      display: block;
+      width: 100%;
+      height: 3.5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.26);
+      transition: background 200ms ease, transform 200ms ease;
+    }
+
+    .progress-seg.is-done::after {
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .progress-seg.is-active::after {
+      background: #f5c542;
+      transform: scaleY(1.3);
+    }
+
+    .hud-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .hud-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .hud-brand img {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      flex-shrink: 0;
+    }
+
+    .hud-title {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.92);
+      white-space: nowrap;
+    }
+
+    .hud-count {
+      font-size: 0.72rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: rgba(255, 255, 255, 0.65);
+      margin-left: 2px;
+    }
+
+    .hud-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hud-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 34px;
+      padding: 0 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(0, 0, 0, 0.34);
+      color: #f7f6f1;
+      font-family: var(--font);
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .hud-btn:hover {
+      background: rgba(255, 255, 255, 0.16);
+      text-decoration: none;
+    }
+
+    .hud-btn--close {
+      width: 34px;
+      padding: 0;
+      font-size: 1.1rem;
+      line-height: 1;
+    }
+
+    /* Slides viewport */
+    .slides-viewport {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .story-slide {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 8px 20px 16px;
+      gap: 14px;
+    }
+
+    .js-enabled .story-slide {
+      display: none;
+    }
+
+    .js-enabled .story-slide.is-active {
+      display: flex;
+      animation: slideIn 220ms ease-out;
+    }
+
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js-enabled .story-slide.is-active {
+        animation: none;
+      }
+      .progress-seg::after,
+      .side-nav {
+        transition: none;
+      }
+    }
+
+    /* Per-slide color themes applied to .story-stage */
+    .story-stage[data-theme='cover'] {
+      background: radial-gradient(circle at 85% 12%, rgba(245, 197, 66, 0.24), transparent 46%),
+        linear-gradient(160deg, #0b2919 0%, #14482c 55%, #0c2217 100%);
+    }
+    .story-stage[data-theme='repeat'] {
+      background: radial-gradient(circle at 18% 18%, rgba(76, 184, 127, 0.28), transparent 48%),
+        linear-gradient(165deg, #0a2417 0%, #143f27 60%, #0d2116 100%);
+    }
+    .story-stage[data-theme='bench'] {
+      background: radial-gradient(circle at 85% 18%, rgba(245, 158, 11, 0.28), transparent 48%),
+        linear-gradient(165deg, #271507 0%, #44230a 58%, #1d1006 100%);
+    }
+    .story-stage[data-theme='diaper'] {
+      background: radial-gradient(circle at 80% 15%, rgba(239, 68, 68, 0.28), transparent 48%),
+        linear-gradient(165deg, #2c0b10 0%, #4c131c 58%, #1f090d 100%);
+    }
+    .story-stage[data-theme='near'] {
+      background: radial-gradient(circle at 20% 20%, rgba(96, 165, 250, 0.26), transparent 50%),
+        linear-gradient(165deg, #0c1829 0%, #162e4d 58%, #0a1423 100%);
+    }
+    .story-stage[data-theme='bump'] {
+      background: linear-gradient(165deg, #0f141b 0%, #19222f 60%, #0e1319 100%);
+    }
+    .story-stage[data-theme='whiplash'] {
+      background: radial-gradient(circle at 82% 16%, rgba(192, 132, 252, 0.25), transparent 48%),
+        linear-gradient(165deg, #1a1030 0%, #341845 58%, #170d27 100%);
+    }
+    .story-stage[data-theme='streaks'] {
+      background: radial-gradient(circle at 18% 15%, rgba(45, 212, 191, 0.22), transparent 48%),
+        linear-gradient(165deg, #0a2023 0%, #12393e 60%, #091a1d 100%);
+    }
+    .story-stage[data-theme='churn'] {
+      background: radial-gradient(circle at 84% 14%, rgba(251, 146, 60, 0.24), transparent 48%),
+        linear-gradient(165deg, #1d1611 0%, #332419 60%, #17120e 100%);
+    }
+    .story-stage[data-theme='bicycles'] {
+      background: radial-gradient(circle at 20% 18%, rgba(56, 189, 248, 0.24), transparent 48%),
+        linear-gradient(165deg, #0c1b31 0%, #17345a 60%, #0a1627 100%);
+    }
+    .story-stage[data-theme='whatif'] {
+      background: radial-gradient(circle at 82% 18%, rgba(232, 121, 249, 0.24), transparent 48%),
+        linear-gradient(165deg, #1e0f2b 0%, #381850 60%, #180c22 100%);
+    }
+    .story-stage[data-theme='finale'] {
+      background: radial-gradient(circle at 50% 8%, rgba(245, 197, 66, 0.24), transparent 45%),
+        linear-gradient(165deg, #111612 0%, #1d2c21 60%, #0d120e 100%);
+    }
+
+    /* Typography inside cards */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #f5c542;
+      margin: 0;
+    }
+
+    .card-title {
+      font-size: clamp(1.75rem, 6.8vw, 2.35rem);
+      font-weight: 900;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      margin: 0;
+      color: #ffffff;
+    }
+
+    .card-sub {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.48;
+      color: rgba(247, 246, 241, 0.88);
+    }
+
+    .card-sub strong {
+      color: #ffffff;
+    }
+
+    .hero-stat {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .hero-stat-num {
+      font-size: clamp(2.4rem, 10vw, 3.25rem);
+      font-weight: 900;
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: #f5c542;
+    }
+
+    .hero-stat-num--green {
+      color: #5ee39a;
+    }
+
+    .hero-stat-num--red {
+      color: #ff8078;
+    }
+
+    .hero-stat-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    /* Owner header strip */
+    .owner-chip {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .owner-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(245, 197, 66, 0.75);
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .owner-avatar--sm {
+      width: 36px;
+      height: 36px;
+    }
+
+    .owner-chip-name {
+      font-size: 1.05rem;
+      font-weight: 900;
+      line-height: 1.15;
+      color: #ffffff;
+    }
+
+    .owner-chip-meta {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* Podium & stat strips */
+    .podium-list {
+      display: grid;
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .podium-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .podium-medal {
+      font-size: 1.25rem;
+      width: 28px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .podium-text {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .podium-text strong {
+      display: block;
+      font-size: 0.92rem;
+      color: #ffffff;
+    }
+
+    .podium-text span {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* W/L form strip */
+    .form-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .form-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 23px;
+      height: 23px;
+      padding: 0 5px;
+      border-radius: 6px;
+      font-size: 0.68rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .form-pill--w {
+      background: rgba(76, 184, 127, 0.28);
+      border: 1px solid rgba(94, 227, 154, 0.55);
+      color: #8bf3b8;
+    }
+
+    .form-pill--l {
+      background: rgba(239, 68, 68, 0.24);
+      border: 1px solid rgba(255, 128, 120, 0.5);
+      color: #ffa59f;
+    }
+
+    .form-pill--champ {
+      background: rgba(245, 197, 66, 0.28);
+      border: 1px solid rgba(245, 197, 66, 0.78);
+      color: #ffe285;
+    }
+
+    /* Fact tiles */
+    .fact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .fact-tile {
+      padding: 11px 12px;
+      border-radius: 14px;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+    }
+
+    .fact-tile strong {
+      display: block;
+      font-size: 1.15rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+    }
+
+    .fact-tile span {
+      font-size: 0.75rem;
+      line-height: 1.3;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    /* Comparison bars */
+    .bar-block {
+      display: grid;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+    }
+
+    .bar-row {
+      display: grid;
+      gap: 4px;
+    }
+
+    .bar-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    .bar-row-head span:last-child {
+      font-variant-numeric: tabular-nums;
+      color: #f5c542;
+    }
+
+    .bar-track {
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #4cb87f, #8bf3b8);
+    }
+
+    .bar-fill--gold {
+      background: linear-gradient(90deg, #d99b1e, #f5c542);
+    }
+
+    .bar-fill--red {
+      background: linear-gradient(90deg, #c93b32, #ff8078);
+    }
+
+    .bar-fill--violet {
+      background: linear-gradient(90deg, #8b5cf6, #d8b4fe);
+    }
+
+    /* 3-year staircase */
+    .staircase {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .stair-step {
+      padding: 10px 8px;
+      border-radius: 14px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .stair-step--drop {
+      border-color: rgba(255, 128, 120, 0.55);
+      background: rgba(239, 68, 68, 0.22);
+    }
+
+    .stair-year {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .stair-icon {
+      font-size: 1.4rem;
+      margin: 2px 0;
+    }
+
+    .stair-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    /* Scoreboard box */
+    .scoreboard {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 10px;
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(0, 0, 0, 0.34);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      text-align: center;
+    }
+
+    .scoreboard-team strong {
+      display: block;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .scoreboard-score {
+      font-size: 1.55rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+    }
+
+    .scoreboard-score--win {
+      color: #5ee39a;
+    }
+
+    .scoreboard-vs {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #f5c542;
+    }
+
+    /* Bump chart slide */
+    .bump-wrap {
+      padding: 10px 10px 8px;
+      border-radius: 16px;
+      background: rgba(0, 0, 0, 0.36);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .bump-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .bump-caption {
+      margin: 6px 2px 0;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.84);
+      min-height: 2.3em;
+    }
+
+    .bump-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .bump-pill {
+      appearance: none;
+      padding: 5px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.07);
+      color: rgba(255, 255, 255, 0.86);
+      font-family: var(--font);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+    }
+
+    .bump-pill.is-selected {
+      background: #f5c542;
+      border-color: #f5c542;
+      color: #111512;
+    }
+
+    /* Stacked story list */
+    .mini-cards {
+      display: grid;
+      gap: 8px;
+    }
+
+    .mini-card {
+      padding: 10px 12px;
+      border-radius: 13px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      font-size: 0.84rem;
+      line-height: 1.38;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .mini-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+
+    .mini-card-head strong {
+      font-size: 0.86rem;
+      color: #ffffff;
+    }
+
+    .mini-card-badge {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #f5c542;
+      white-space: nowrap;
+    }
+
+    /* Ship of Theseus compact bars */
+    .churn-list {
+      display: grid;
+      gap: 5px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+    }
+
+    .churn-row {
+      display: grid;
+      grid-template-columns: 30px 1fr auto;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .churn-row strong {
+      color: #ffffff;
+    }
+
+    .churn-meta {
+      color: rgba(255, 255, 255, 0.76);
+      white-space: nowrap;
+    }
+
+    /* Finale 10-owner Dundies grid */
+    .dundies-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .dundy {
+      padding: 8px 9px;
+      border-radius: 11px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+    }
+
+    .dundy-owner {
+      font-size: 0.72rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      color: #f5c542;
+    }
+
+    .dundy-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+      margin-top: 1px;
+    }
+
+    .dundy-note {
+      font-size: 0.68rem;
+      color: rgba(255, 255, 255, 0.72);
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    /* CTAs inside slides */
+    .slide-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .slide-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 12px;
+      border: 0;
+      background: #f5c542;
+      color: #111612 !important;
+      font-family: var(--font);
+      font-size: 0.84rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .slide-cta:hover {
+      background: #ffd45e;
+      text-decoration: none;
+    }
+
+    .slide-cta--ghost {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #ffffff !important;
+    }
+
+    .slide-cta--ghost:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .callout-note {
+      margin: 0;
+      padding: 9px 12px;
+      border-radius: 12px;
+      background: rgba(245, 197, 66, 0.14);
+      border-left: 3px solid #f5c542;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    /* Bottom navigation dock */
+    .story-dock {
+      position: relative;
+      z-index: 15;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px calc(12px + env(safe-area-inset-bottom, 0px));
+      background: linear-gradient(0deg, rgba(0, 0, 0, 0.56) 0%, rgba(0, 0, 0, 0) 100%);
+      flex-shrink: 0;
+    }
+
+    .dock-btn {
+      appearance: none;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(0, 0, 0, 0.36);
+      color: #ffffff;
+      font-family: var(--font);
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+    }
+
+    .dock-btn--next {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.32);
+    }
+
+    .dock-btn:disabled {
+      opacity: 0.3;
+      cursor: default;
+    }
+
+    .dock-hint {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.6);
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: absolute;
+      left: 50%;
+      bottom: 70px;
+      transform: translateX(-50%);
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #f5c542;
+      color: #111612;
+      font-size: 0.78rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+      z-index: 40;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+    }
+
+    /* All Cards sheet overlay */
+    .index-sheet {
+      position: absolute;
+      inset: 0;
+      z-index: 35;
+      background: rgba(10, 14, 12, 0.96);
+      display: flex;
+      flex-direction: column;
+      padding: calc(14px + env(safe-area-inset-top, 0px)) 16px calc(16px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .index-sheet[hidden] {
+      display: none;
+    }
+
+    .index-sheet-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .index-sheet-head h2 {
+      margin: 0;
+      border: 0;
+      padding: 0;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+      color: #f5c542;
+    }
+
+    .index-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      overflow-y: auto;
+      display: grid;
+      gap: 6px;
+    }
+
+    .index-item-btn {
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.05);
+      color: #ffffff;
+      font-family: var(--font);
+      cursor: pointer;
+    }
+
+    .index-item-btn.is-current {
+      border-color: #f5c542;
+      background: rgba(245, 197, 66, 0.16);
+    }
+
+    .index-item-num {
+      width: 24px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      color: #f5c542;
+      flex-shrink: 0;
+    }
+
+    .index-item-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    .index-item-sub {
+      display: block;
+      font-size: 0.74rem;
+      color: rgba(255, 255, 255, 0.68);
+    }
+  </style>
+</head>
+
+<body class="wrapped-page">
+  <div class="wrapped-shell">
+    <button type="button" class="side-nav side-nav--prev" id="desktop-prev" aria-label="Previous story">&#8249;</button>
+
+    <main
+      id="main"
+      class="story-stage"
+      data-theme="cover"
+      role="region"
+      aria-roledescription="carousel"
+      aria-label="Der Bruden 2026 Season Wrapped"
+    >
+      <header class="story-hud">
+        <div class="progress-bar" id="progress-bar" role="tablist" aria-label="Wrapped slides"></div>
+        <div class="hud-row">
+          <div class="hud-brand">
+            <img src="../static/img/league-logo.webp?v=1" alt="Der Bruden" width="26" height="26" />
+            <span class="hud-title">2026 Wrapped</span>
+            <span class="hud-count" id="slide-counter" aria-live="polite">1 / 12</span>
+          </div>
+          <div class="hud-actions">
+            <button type="button" class="hud-btn" id="open-index">Cards</button>
+            <button type="button" class="hud-btn" id="share-slide">Share</button>
+            <a href="./index.html" class="hud-btn hud-btn--close" aria-label="Back to DerBruden.com">&times;</a>
+          </div>
+        </div>
+      </header>
+
+      <div class="slides-viewport" id="slides-viewport">
+        <!-- SLIDE 1: COVER -->
+        <article class="story-slide is-active" data-theme="cover" data-title="2026 Season Wrapped" data-sub="The podium &amp; the chaos">
+          <p class="kicker">Der Bruden &middot; Season 13</p>
+          <h1 class="card-title">2026 Season Wrapped</h1>
+          <p class="card-sub">
+            13 regular-season weeks. 3 playoff rounds. <strong>242 waiver moves.</strong> One impossible repeat.
+          </p>
+
+          <ul class="podium-list" aria-label="2026 final results">
+            <li class="podium-item">
+              <span class="podium-medal" aria-hidden="true">🥇</span>
+              <img class="owner-avatar owner-avatar--sm" src="../static/img/owner-cr-logo.webp?v=2" alt="CR" width="36" height="36" />
+              <div class="podium-text">
+                <strong>CR &mdash; Apes Together Strong ⭐⭐</strong>
+                <span>10-3 &middot; First back-to-back champion in league history</span>
+              </div>
+            </li>
+            <li class="podium-item">
+              <span class="podium-medal" aria-hidden="true">🥈</span>
+              <img class="owner-avatar owner-avatar--sm" src="../static/img/owner-dm-logo.webp?v=2" alt="DM" width="36" height="36" />
+              <div class="podium-text">
+                <strong>DM &mdash; Cracked Unc</strong>
+                <span>10-3 &middot; #1 seed, #1 PF (1,685.6), 8.80 pts shy of #4</span>
+              </div>
+            </li>
+            <li class="podium-item">
+              <span class="podium-medal" aria-hidden="true">🍼</span>
+              <img class="owner-avatar owner-avatar--sm" src="../static/img/owner-gm-logo.webp?v=2" alt="GM" width="36" height="36" />
+              <div class="podium-text">
+                <strong>GM &mdash; Big Bawls Wub</strong>
+                <span>3-10 &middot; Started 2-0, then finished 1-10 for his first Diaper</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="slide-cta-row">
+            <button type="button" class="slide-cta" id="start-wrapped">Tap to start &rarr;</button>
+          </div>
+        </article>
+
+        <!-- SLIDE 2: CR FIRST REPEAT -->
+        <article class="story-slide" data-theme="repeat" data-title="The First Repeat" data-sub="CR's 11-game win streak">
+          <p class="kicker">History Made</p>
+          <div class="owner-chip">
+            <img class="owner-avatar" src="../static/img/owner-cr-logo.webp?v=2" alt="CR" width="52" height="52" />
+            <div>
+              <div class="owner-chip-name">CR &mdash; Apes Together Strong</div>
+              <div class="owner-chip-meta">Back-to-back champion (2025 &amp; 2026)</div>
+            </div>
+          </div>
+          <h2 class="card-title">First repeat in 13 seasons</h2>
+          <div class="hero-stat">
+            <span class="hero-stat-num hero-stat-num--green">11 STRAIGHT</span>
+            <span class="hero-stat-label">W5&ndash;W13 + Semifinal + Championship</span>
+          </div>
+          <p class="card-sub">
+            Started <strong>0-1 (#10 dead last in W1 Power Rankings)</strong> and <strong>1-3 after Week 4</strong>, then never lost again. Ties GM&rsquo;s all-time 11-game win streak (2024 W7&ndash;2025 W2) &mdash; one win in 2027 W1 breaks the record.
+          </p>
+          <div class="form-strip" aria-label="CR 2026 game log">
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--champ">SF W</span>
+            <span class="form-pill form-pill--champ">🏆 W</span>
+          </div>
+          <p class="callout-note">
+            Dynasty alert: <strong>5 consecutive top-3 finishes</strong> (2022 3rd, 2023 2nd, 2024 3rd, 2025 1st, 2026 1st).
+          </p>
+        </article>
+
+        <!-- SLIDE 3: CR 407-POINT BENCH -->
+        <article class="story-slide" data-theme="bench" data-title="The 407-Point Bench" data-sub="Task failed successfully">
+          <p class="kicker">Task Failed Successfully</p>
+          <h2 class="card-title">Broke both sit/start records at once</h2>
+          <div class="hero-stat">
+            <span class="hero-stat-num">407.3 PTS</span>
+            <span class="hero-stat-label">Left on CR&rsquo;s bench &middot; All-time league record</span>
+          </div>
+          <div class="bar-block" aria-label="CR optimal versus actual points">
+            <div class="bar-row">
+              <div class="bar-row-head">
+                <span>2026 Optimal Ceiling (#1 all-time)</span>
+                <span>2,068.3 pts</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill bar-fill--gold" style="width: 100%"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-row-head">
+                <span>2026 Actual Scored (#10 efficiency: 80.3%)</span>
+                <span>1,661.0 pts</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" style="width: 80.3%"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-row-head">
+                <span>Previous bench record (2019 DM)</span>
+                <span>338.5 pts</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill bar-fill--red" style="width: 83.1%"></div></div>
+            </div>
+          </div>
+          <p class="card-sub">
+            Zero perfect lineup weeks, dead last in 2026 sit/start efficiency, and nearly <strong>70 more bench points</strong> than the old record &mdash; and he still won the ring.
+          </p>
+          <p class="callout-note">
+            The cosmic irony: CR also holds the <strong>highest efficiency season ever (93.9% in 2023)</strong> &mdash; when he went 11-2 and <em>lost</em> the final.
+          </p>
+        </article>
+
+        <!-- SLIDE 4: GM PODIUM TO POTTY -->
+        <article class="story-slide" data-theme="diaper" data-title="Podium to Potty" data-sub="GM's 3-year speedrun">
+          <p class="kicker">The 3-Year Speedrun</p>
+          <div class="owner-chip">
+            <img class="owner-avatar" src="../static/img/owner-gm-logo.webp?v=2" alt="GM" width="52" height="52" />
+            <div>
+              <div class="owner-chip-name">GM &mdash; Big Bawls Wub</div>
+              <div class="owner-chip-meta">3-10 &middot; First Diaper in league history</div>
+            </div>
+          </div>
+          <div class="staircase" aria-label="GM 2024 to 2026 finishes">
+            <div class="stair-step">
+              <div class="stair-year">2024</div>
+              <div class="stair-icon" aria-hidden="true">🥇</div>
+              <div class="stair-label">Champion</div>
+            </div>
+            <div class="stair-step">
+              <div class="stair-year">2025</div>
+              <div class="stair-icon" aria-hidden="true">🥈</div>
+              <div class="stair-label">Runner-up</div>
+            </div>
+            <div class="stair-step stair-step--drop">
+              <div class="stair-year">2026</div>
+              <div class="stair-icon" aria-hidden="true">🍼</div>
+              <div class="stair-label">Diaper</div>
+            </div>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num hero-stat-num--red">2-0 &rarr; 3-10</span>
+            <span class="hero-stat-label">1-10 after Week 2 &middot; 6-game losing skid</span>
+          </div>
+          <div class="form-strip" aria-label="GM 2026 game log">
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--w">W</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--l">L</span>
+            <span class="form-pill form-pill--l">L</span>
+          </div>
+          <p class="card-sub">
+            One of just two undefeated teams after Week 2 (#4 Power Rankings). Even swapping Saquon Barkley for Kenneth Walker III (+147.4 pts) still leaves him <strong>3-10</strong>.
+          </p>
+          <p class="callout-note">
+            Clean sheet snapped: only <strong>CR and JO</strong> have never won a Diaper (since 2016).
+          </p>
+        </article>
+
+        <!-- SLIDE 5: DM 8.80 POINTS SHORT -->
+        <article class="story-slide" data-theme="near" data-title="8.80 Points Short" data-sub="DM's Diaper-to-Final surge">
+          <p class="kicker">Almost the Ultimate Flip</p>
+          <div class="owner-chip">
+            <img class="owner-avatar" src="../static/img/owner-dm-logo.webp?v=2" alt="DM" width="52" height="52" />
+            <div>
+              <div class="owner-chip-name">DM &mdash; Cracked Unc</div>
+              <div class="owner-chip-meta">2025 Diaper &rarr; 2026 #1 Seed</div>
+            </div>
+          </div>
+          <h2 class="card-title">8.80 pts from title #4</h2>
+          <div class="scoreboard" aria-label="2026 Championship final score">
+            <div class="scoreboard-team">
+              <strong>CR (2)</strong>
+              <div class="scoreboard-score scoreboard-score--win">133.94</div>
+            </div>
+            <div class="scoreboard-vs">W16 Final</div>
+            <div class="scoreboard-team">
+              <strong>DM (1)</strong>
+              <div class="scoreboard-score">125.14</div>
+            </div>
+          </div>
+          <div class="fact-grid">
+            <div class="fact-tile">
+              <strong>#10 &rarr; #1</strong>
+              <span>Preseason Elo #10 to #1 seed (10-3, 1,685.6 PF)</span>
+            </div>
+            <div class="fact-tile">
+              <strong>0 Skids</strong>
+              <span>Never lost two in a row all regular season</span>
+            </div>
+          </div>
+          <p class="card-sub">
+            Went <strong>WLWWWLWWLWWWW</strong>, broke a 2-year playoff drought, and came one touchdown and a two-point conversion away from going straight from the <strong>2025 Diaper</strong> to a league-record <strong>4th championship</strong>.
+          </p>
+        </article>
+
+        <!-- SLIDE 6: INTERACTIVE POWER RANKINGS BUMP CHART -->
+        <article class="story-slide" data-theme="bump" data-title="The Weekly Rollercoaster" data-sub="W0 to W13 Power Rankings">
+          <p class="kicker">The Season in One Chart</p>
+          <h2 class="card-title">W0 &rarr; W13 Power Rankings</h2>
+          <div class="bump-wrap" data-no-tap="true">
+            <svg
+              id="bump-chart"
+              class="bump-svg"
+              viewBox="0 0 360 220"
+              role="img"
+              aria-label="2026 weekly power rankings from week 0 to week 13"
+            ></svg>
+            <p class="bump-caption" id="bump-caption">
+              Tap an owner to isolate their arc: CR (#10&rarr;#1), DM (#10&rarr;#2), GM (#4&rarr;#10), JH (W5 #1).
+            </p>
+          </div>
+          <div class="bump-pills" id="bump-pills" data-no-tap="true" aria-label="Filter power ranking trajectory by owner"></div>
+        </article>
+
+        <!-- SLIDE 7: PLAYOFF WHIPLASH (AR & JO) -->
+        <article class="story-slide" data-theme="whiplash" data-title="Playoff Whiplash" data-sub="AR's 200.38 to 100.30 swing">
+          <p class="kicker">Playoff Whiplash</p>
+          <div class="owner-chip">
+            <img class="owner-avatar owner-avatar--sm" src="../static/img/owner-ar-logo.webp?v=2" alt="AR" width="36" height="36" />
+            <img class="owner-avatar owner-avatar--sm" src="../static/img/owner-jo-logo.webp?v=2" alt="JO" width="36" height="36" />
+            <div>
+              <div class="owner-chip-name">AR &amp; JO</div>
+              <div class="owner-chip-meta">104-pt obliteration &rarr; 4-pt heartbreaker</div>
+            </div>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">200.38 &rarr; 100.30</span>
+            <span class="hero-stat-label">AR dropped 100.08 points in 7 days</span>
+          </div>
+          <div class="bar-block" aria-label="AR two-week playoff comparison">
+            <div class="bar-row">
+              <div class="bar-row-head">
+                <span>W14 QF: #6 AR vs #3 JO (96.14)</span>
+                <span>+104.24 W</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill bar-fill--violet" style="width: 100%"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-row-head">
+                <span>W15 SF: #6 AR vs #2 CR (104.48)</span>
+                <span>&minus;4.18 L</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill bar-fill--red" style="width: 50.1%"></div></div>
+            </div>
+          </div>
+          <p class="card-sub">
+            <strong>JO</strong> held #1 Power Ranking <strong>6 of the first 8 weeks</strong> (started 4-0, 6-1, finished 9-4) and got vaporized by 104 points in Round 1. One week later, <strong>AR</strong> was 5 points away from ending CR&rsquo;s 11-game streak and repeat.
+          </p>
+        </article>
+
+        <!-- SLIDE 8: MIRAGES, CLIMBS & REDEMPTION -->
+        <article class="story-slide" data-theme="streaks" data-title="Mirages &amp; Climbs" data-sub="JH, IK, ZS &amp; DN">
+          <p class="kicker">Streaks &amp; Swings</p>
+          <h2 class="card-title">The mid-season plot twists</h2>
+          <div class="mini-cards">
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>JH &mdash; The Week 5 Mirage</strong>
+                <span class="mini-card-badge">Last add: Nov 8</span>
+              </div>
+              Hit <strong>#1 in Power Rankings in W5 (3-2)</strong>, went <strong>2-6</strong> the rest of the way, and made just <strong>8 waiver moves</strong> all season (zero in the final 7+ weeks).
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>IK &mdash; The 1-4 Comeback</strong>
+                <span class="mini-card-badge">#3 PF: 1,659.7</span>
+              </div>
+              Dug out of a <strong>1-4</strong> hole with a <strong>6-2</strong> surge to claim the 4-seed, only to run headfirst into DN&rsquo;s 151.68 in the QF.
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>ZS &mdash; One Win at a Time</strong>
+                <span class="mini-card-badge">Max streak: 1</span>
+              </div>
+              Never won two games in a row all season (<code>LLWLLLLWLWLLW</code>).
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>DN &mdash; Efficiency Redemption</strong>
+                <span class="mini-card-badge">#1 Eff: 90.9%</span>
+              </div>
+              Broke a <strong>3-year playoff drought</strong> and jumped from the all-time worst efficiency season (79.8% in 2020) to <strong>#1 in 2026 (+2 MWA)</strong>.
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 9: SHIP OF THESEUS -->
+        <article class="story-slide" data-theme="churn" data-title="Ship of Theseus" data-sub="Roster churn &amp; waiver kings">
+          <p class="kicker">Roster Turnover &middot; W1 &rarr; W16</p>
+          <h2 class="card-title">Loyalists vs. Churn Machines</h2>
+          <div class="churn-list" aria-label="Week 1 players still on Week 16 roster">
+            <div class="churn-row"><strong>AN</strong><div class="bar-track"><div class="bar-fill" style="width: 73%"></div></div><span class="churn-meta">11/15 kept &middot; 23 moves</span></div>
+            <div class="churn-row"><strong>CR</strong><div class="bar-track"><div class="bar-fill" style="width: 73%"></div></div><span class="churn-meta">11/15 kept &middot; 17 moves</span></div>
+            <div class="churn-row"><strong>DN</strong><div class="bar-track"><div class="bar-fill" style="width: 69%"></div></div><span class="churn-meta">11/16 kept &middot; 31 moves</span></div>
+            <div class="churn-row"><strong>JH</strong><div class="bar-track"><div class="bar-fill" style="width: 67%"></div></div><span class="churn-meta">10/15 kept &middot; 8 moves</span></div>
+            <div class="churn-row"><strong>AR</strong><div class="bar-track"><div class="bar-fill" style="width: 67%"></div></div><span class="churn-meta">10/15 kept &middot; 15 moves</span></div>
+            <div class="churn-row"><strong>JO</strong><div class="bar-track"><div class="bar-fill" style="width: 67%"></div></div><span class="churn-meta">10/15 kept &middot; 20 moves</span></div>
+            <div class="churn-row"><strong>ZS</strong><div class="bar-track"><div class="bar-fill bar-fill--gold" style="width: 60%"></div></div><span class="churn-meta">9/15 kept &middot; 31 moves</span></div>
+            <div class="churn-row"><strong>DM</strong><div class="bar-track"><div class="bar-fill bar-fill--gold" style="width: 47%"></div></div><span class="churn-meta">7/15 kept &middot; 45 moves</span></div>
+            <div class="churn-row"><strong>IK</strong><div class="bar-track"><div class="bar-fill bar-fill--gold" style="width: 44%"></div></div><span class="churn-meta">7/16 kept &middot; 24 moves</span></div>
+            <div class="churn-row"><strong>GM</strong><div class="bar-track"><div class="bar-fill bar-fill--red" style="width: 38%"></div></div><span class="churn-meta">6/16 kept &middot; 28 moves</span></div>
+          </div>
+          <p class="callout-note">
+            <strong>DM&rsquo;s revolving door:</strong> <strong>45 waiver moves</strong>, <strong>43 distinct players rostered</strong>, added <strong>Makai Lemon 3&times;</strong>, grabbed <strong>Jalen Coker on Christmas Eve</strong>, and shopped Caleb Williams to CR &amp; JH before flipping him to ZS for <strong>Lamar Jackson</strong>.
+          </p>
+        </article>
+
+        <!-- SLIDE 10: LEAGUE BICYCLES -->
+        <article class="story-slide" data-theme="bicycles" data-title="League Bicycles" data-sub="Most passed-around players">
+          <p class="kicker">242 Executed Moves</p>
+          <h2 class="card-title">Everybody had a turn</h2>
+          <p class="card-sub">The most frequently claimed players of 2026:</p>
+          <div class="mini-cards">
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>Cincinnati Bengals D/ST</strong>
+                <span class="mini-card-badge">Added 5&times;</span>
+              </div>
+              3 owners &mdash; ZS (2&times;), DN (2&times;), AN (1&times;).
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>Kansas City Chiefs D/ST</strong>
+                <span class="mini-card-badge">4 different owners</span>
+              </div>
+              Passed cleanly through ZS, AN, DN, and IK.
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>Makai Lemon</strong>
+                <span class="mini-card-badge">Added 4&times;</span>
+              </div>
+              DM just couldn&rsquo;t quit him &mdash; claimed 3 separate times by DM (plus 1 by GM).
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>Josh Downs</strong>
+                <span class="mini-card-badge">Added 4&times;</span>
+              </div>
+              Tour of duty with AN, GM, and DM (2&times;). Texans &amp; Jags D/ST tied at 4&times; each.
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 11: DRAFT WHAT-IFS -->
+        <article class="story-slide" data-theme="whatif" data-title="The Chuba Effect" data-sub="Wildest 2026 Draft What-Ifs">
+          <p class="kicker">Draft What-Ifs</p>
+          <h2 class="card-title">The Chuba Hubbard Pile-On</h2>
+          <div class="hero-stat">
+            <span class="hero-stat-num">4 OWNERS</span>
+            <span class="hero-stat-label">Passed on Chuba (R9P1 to DM) for +194 to +213 pts each</span>
+          </div>
+          <div class="mini-cards">
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>IK: Henderson &rarr; Hubbard</strong>
+                <span class="mini-card-badge">+196.3 pts</span>
+              </div>
+              Leaps from Quarterfinal exit all the way to <strong>Runner-up</strong>.
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>AN: Montgomery &rarr; Bucky Irving</strong>
+                <span class="mini-card-badge">+121.9 pts</span>
+              </div>
+              Flips 3 games: <strong>4-9 missed playoffs &rarr; 7-6 Quarterfinal</strong>.
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-head">
+                <strong>CR: Wan&rsquo;Dale &rarr; Steelers D/ST</strong>
+                <span class="mini-card-badge">Butterfly Effect</span>
+              </div>
+              Gains +65 pts and improves to 11-2&hellip; and <strong>loses the Championship</strong> by reshuffling his bracket.
+            </div>
+          </div>
+          <div class="slide-cta-row">
+            <a href="./draft-what-if.html" class="slide-cta">Explore all Draft What-Ifs &rarr;</a>
+          </div>
+        </article>
+
+        <!-- SLIDE 12: FINALE / 2026 DUNDIES -->
+        <article class="story-slide" data-theme="finale" data-title="The 2026 Dundies" data-sub="One award for every owner">
+          <p class="kicker">2026 League Awards</p>
+          <h2 class="card-title">The 2026 Dundies</h2>
+          <div class="dundies-grid" aria-label="2026 awards for all ten owners">
+            <div class="dundy">
+              <div class="dundy-owner">CR</div>
+              <div class="dundy-title">Task Failed Successfully</div>
+              <div class="dundy-note">407.3 bench pts, back-to-back champ</div>
+            </div>
+            <div class="dundy">
+              <div class="dundy-owner">DM</div>
+              <div class="dundy-title">The Churn Machine</div>
+              <div class="dundy-note">45 moves, 8.80 pts from title #4</div>
+            </div>
+            <div class="dundy">
+              <div class="dundy-owner">GM</div>
+              <div class="dundy-title">Podium-to-Potty</div>
+              <div class="dundy-note">1st &rarr; 2nd &rarr; first Diaper</div>
+            </div>
+            <div class="dundy">
+              <div class="dundy-owner">AR</div>
+              <div class="dundy-title">Biggest Whiplash</div>
+              <div class="dundy-note">200.38 QF &rarr; 100.30 SF</div>
+            </div>
+            <div class="dundy">
+              <div class="dundy-owner">JO</div>
+              <div class="dundy-title">Reg-Season Merchant</div>
+              <div class="dundy-note">6&times; #1 PR, bounced by 104</div>
+            </div>
+            <div class="dundy">
+              <div class="dundy-owner">DN</div>
+              <div class="dundy-title">Lineup Whisperer</div>
+              <div class="dundy-note">#1 eff (90.9%), drought over</div>
+            </div>
+            <div class="dundy">
+              <div class="dundy-owner">IK</div>
+              <div class="dundy-title">All Gas, Wrong Bracket</div>
+              <div class="dundy-note">1-4 &rarr; 7-6, #3 PF (1,659.7)</div>
+            </div>
+            <div class="dundy">
+              <div class="dundy-owner">JH</div>
+              <div class="dundy-title">Quiet Quitting</div>
+              <div class="dundy-note">W5 #1 PR, last add Nov 8</div>
+            </div>
+            <div class="dundy">
+              <div class="dundy-owner">AN</div>
+              <div class="dundy-title">Ride or Die</div>
+              <div class="dundy-note">Kept 11/15 W1 players to 4-9</div>
+            </div>
+            <div class="dundy">
+              <div class="dundy-owner">ZS</div>
+              <div class="dundy-title">One Win at a Time</div>
+              <div class="dundy-note">Never won two in a row</div>
+            </div>
+          </div>
+          <div class="slide-cta-row">
+            <button type="button" class="slide-cta" id="replay-wrapped">Replay &circlearrowleft;</button>
+            <a href="./draft-what-if.html" class="slide-cta slide-cta--ghost">Draft What-Ifs</a>
+            <a href="./index.html" class="slide-cta slide-cta--ghost">Home</a>
+          </div>
+        </article>
+      </div>
+
+      <footer class="story-dock">
+        <button type="button" class="dock-btn" id="btn-prev" aria-label="Previous slide">&larr; Prev</button>
+        <span class="dock-hint" id="dock-hint">Tap or swipe</span>
+        <button type="button" class="dock-btn dock-btn--next" id="btn-next" aria-label="Next slide">Next &rarr;</button>
+      </footer>
+
+      <div class="toast" id="share-toast" role="status" aria-live="polite">Link copied</div>
+
+      <section class="index-sheet" id="index-sheet" aria-label="All Wrapped cards" hidden>
+        <div class="index-sheet-head">
+          <h2>All 12 Cards</h2>
+          <button type="button" class="hud-btn hud-btn--close" id="close-index" aria-label="Close cards list">&times;</button>
+        </div>
+        <ol class="index-list" id="index-list"></ol>
+      </section>
+    </main>
+
+    <button type="button" class="side-nav side-nav--next" id="desktop-next" aria-label="Next story">&#8250;</button>
+  </div>
+
+  <script src="../static/js/wrapped.js?v=1" defer></script>
+</body>
+
+</html>

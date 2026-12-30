@@ -162,13 +162,30 @@ export function replayWeek({ week, kickoff, moves, teamId, entries, players, slo
   return { receipts, ungraded }
 }
 
-function playerScore(player, week, teamEntry) {
+export function rosterDropMoves(transactions = []) {
+  const seen = new Set()
+  const moves = []
+  for (const tx of transactions) {
+    if (tx?.status !== 'EXECUTED' || tx.type !== 'ROSTER' || !ownerOf(tx.teamId)) continue
+    const id = String(tx.id ?? tx.transactionId ?? '')
+    const date = Number(tx.processDate ?? tx.proposedDate ?? tx.statusDate)
+    const drops = (tx.items ?? [])
+      .filter(i => i?.type === 'DROP' && playerId(Number(i.playerId)))
+      .map(i => Number(i.playerId))
+    if (!id || seen.has(id) || !Number.isFinite(date) || !drops.length) continue
+    seen.add(id)
+    moves.push({ id, kind: 'waiver', date, teamId: tx.teamId, adds: [], drops, inNames: [], outNames: [] })
+  }
+  return moves
+}
+
+function playerScore(player, week, teamEntry, allowZero = false) {
   if (!Array.isArray(player.eligibleSlots)) return null
   const points = weekScoreOf(player, week)
   // A rostered bye scores zero, per sit/start. For players outside the
-  // weekly rosters, require the pool to explicitly supply an actual split:
-  // absent stats could mean that ESPN omitted the requested historical week.
-  if (points == null && !teamEntry) return null
+  // weekly rosters, require the pool to carry week actuals (confirming ESPN
+  // returned the requested historical week) before treating a bye/DNP as zero.
+  if (points == null && !teamEntry && !(allowZero && Array.isArray(player.stats))) return null
   return {
     playerId: player.id,
     points: points ?? 0,
@@ -180,8 +197,9 @@ function playerScore(player, week, teamEntry) {
 export function readWeek(week, roster, pool = []) {
   const players = new Map()
   const teams = new Map()
+  const poolHasWeek = pool.some(item => weekScoreOf(item.player ?? item, week) != null)
   for (const item of pool) {
-    const p = playerScore(item.player ?? item, week)
+    const p = playerScore(item.player ?? item, week, null, poolHasWeek)
     if (p && playerId(p.playerId)) players.set(p.playerId, p)
   }
   for (const t of roster.teams ?? []) {
@@ -362,6 +380,7 @@ export async function main(args = process.argv.slice(2), fetchImpl = globalThis.
   const season = Number(args.find(a => /^\d{4}$/.test(a))) || FIRST_SEASON
   if (season < FIRST_SEASON) throw new Error('Award replays start in 2026')
   applyEnvFile(path.join(root, 'scripts/.env'))
+  applyEnvFile(path.join(root, '.env'))
   const headers = espnAuthHeaders(process.env, 'derbruden.com manager impact generator')
   const url = seasonLeagueUrl(season)
   const read = (u, h = headers) => fetchJson(fetchImpl, u, { headers: h })
@@ -383,17 +402,26 @@ export async function main(args = process.argv.slice(2), fetchImpl = globalThis.
       .filter(id => id <= throughPeriod)
   )
   const rawRosters = new Map()
+  const rawRosterTx = []
   const rosterNames = []
+  const rosterTxFilter = JSON.stringify({ transactions: { filterType: { value: ['ROSTER'] } } })
   for (const week of weekIds) {
-    const data = await read(url + `?view=mRoster&scoringPeriodId=${week}`)
+    const [data, txData] = await Promise.all([
+      read(url + `?view=mRoster&scoringPeriodId=${week}`),
+      read(url + `?view=mTransactions2&scoringPeriodId=${week}`, {
+        ...headers,
+        'X-Fantasy-Filter': rosterTxFilter,
+      }),
+    ])
     rawRosters.set(week, data)
+    rawRosterTx.push(...(txData.transactions ?? []))
     for (const team of data.teams ?? []) {
       for (const entry of team.roster?.entries ?? []) {
         rosterNames.push([entry.playerPoolEntry?.player?.fullName, entry.playerId])
       }
     }
   }
-  const { moves, unresolved } = ledgerMoves(
+  const { moves: ledger, unresolved } = ledgerMoves(
     waivers,
     trades,
     names,
@@ -401,6 +429,7 @@ export async function main(args = process.argv.slice(2), fetchImpl = globalThis.
     draftDate > 0 ? draftDate : null,
     rosterNames
   )
+  const moves = [...ledger, ...rosterDropMoves(rawRosterTx)].sort((a, b) => b.date - a.date || a.id.localeCompare(b.id))
   const weeks = new Map()
   for (const week of weekIds) {
     const roster = rawRosters.get(week)
@@ -408,7 +437,7 @@ export async function main(args = process.argv.slice(2), fetchImpl = globalThis.
     const ids = [...new Set(moves.flatMap(m => m.drops))].filter(id => !rosterIds.has(id))
     let pool = []
     if (ids.length) {
-      const filter = JSON.stringify({ players: { filterIds: { value: ids }, limit: ids.length } })
+      const filter = JSON.stringify({ players: { filterIds: { value: ids } } })
       const data = await read(url + `?view=kona_player_info&scoringPeriodId=${week}`, {
         ...headers,
         'X-Fantasy-Filter': filter,

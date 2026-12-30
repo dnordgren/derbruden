@@ -1,6 +1,13 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { buildImpact, kickoffByWeek, ledgerMoves, readWeek, replayWeek } from './generate-manager-impact.mjs'
+import {
+  buildImpact,
+  kickoffByWeek,
+  ledgerMoves,
+  readWeek,
+  replayWeek,
+  rosterDropMoves,
+} from './generate-manager-impact.mjs'
 
 const starter = (playerId, points, lineupSlotId = 0) => ({ playerId, points, lineupSlotId, elig: [0] })
 const move = (kind, adds, drops, date) => ({
@@ -159,6 +166,65 @@ test('readWeek uses weekly actual splits, ignores projections, and carries bench
   assert.equal(
     readWeek(2, roster, [{ id: 4, eligibleSlots: [0], stats: [{ ...stats(8)[0], statSourceId: 1 }] }]).players.has(4),
     false
+  )
+  const byePool = readWeek(2, roster, [
+    { player: { id: 3, eligibleSlots: [0], stats: stats(18) } },
+    { player: { id: 5, eligibleSlots: [0], stats: [{ ...stats(0)[0], statSourceId: 1 }] } },
+  ])
+  assert.equal(byePool.players.get(5).points, 0)
+})
+
+test('rosterDropMoves extracts executed drop-only ROSTER transactions and ends acquisition stints', () => {
+  const drops = rosterDropMoves([
+    {
+      id: 'd1',
+      type: 'ROSTER',
+      status: 'EXECUTED',
+      teamId: 1,
+      processDate: 250,
+      items: [{ type: 'DROP', playerId: 9 }],
+    },
+    {
+      id: 'd1',
+      type: 'ROSTER',
+      status: 'EXECUTED',
+      teamId: 1,
+      processDate: 250,
+      items: [{ type: 'DROP', playerId: 9 }],
+    },
+    {
+      id: 'lineup',
+      type: 'ROSTER',
+      status: 'EXECUTED',
+      teamId: 1,
+      processDate: 250,
+      items: [{ type: 'LINEUP', playerId: 9 }],
+    },
+    {
+      id: 'waiver',
+      type: 'WAIVER',
+      status: 'EXECUTED',
+      teamId: 1,
+      processDate: 250,
+      items: [{ type: 'DROP', playerId: 9 }],
+    },
+  ])
+  assert.deepEqual(
+    drops.map(m => [m.id, m.teamId, m.adds, m.drops]),
+    [['d1', 1, [], [9]]]
+  )
+  const p = starter(2, 10)
+  assert.deepEqual(
+    replayWeek({
+      week: 2,
+      kickoff: 200,
+      teamId: 1,
+      entries: [p],
+      players: new Map([[2, p]]),
+      slots: [0],
+      moves: [...drops, move('waiver', [9], [], 100)],
+    }),
+    { receipts: [], ungraded: 0 }
   )
 })
 

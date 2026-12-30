@@ -1,3 +1,7004 @@
 {
-  "seasons": {}
+  "seasons": {
+    "2026": {
+      "season": 2026,
+      "weights": {
+        "perfect": 0.25,
+        "flip": 1,
+        "avoidable": -1,
+        "rosterPoints": 50,
+        "berth": 2,
+        "playoffWin": 1.5
+      },
+      "finished": true,
+      "complete": true,
+      "verified": true,
+      "missingLineups": 0,
+      "unresolved": 0,
+      "ungraded": 0,
+      "rows": [
+        {
+          "owner": "DM",
+          "team": "Cracked Unc",
+          "perfect": 1,
+          "flips": 0,
+          "avoidable": 0,
+          "playoffs": true,
+          "playoffWins": 1,
+          "waiver": 263.54,
+          "trade": -56.14,
+          "lineup": [
+            {
+              "week": 11,
+              "opponent": "JH",
+              "actual": 130.8,
+              "oppScore": 102.56,
+              "result": "perfect"
+            }
+          ],
+          "moves": [
+            {
+              "week": 1,
+              "kind": "trade",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Tee Higgins"
+              ],
+              "withMove": 167.66,
+              "withoutMove": 158.46,
+              "net": 9.2,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 2,
+              "kind": "waiver",
+              "incoming": [
+                "Dontayvion Wicks"
+              ],
+              "outgoing": [
+                "Jacob Saylors"
+              ],
+              "withMove": 144.18,
+              "withoutMove": 132.68,
+              "net": 11.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 2,
+              "kind": "trade",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Tee Higgins"
+              ],
+              "withMove": 132.68,
+              "withoutMove": 140.68,
+              "net": -8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Kyler Murray"
+              ],
+              "outgoing": [],
+              "withMove": 170.3,
+              "withoutMove": 170.3,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 10.92
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Josh Downs"
+              ],
+              "outgoing": [
+                "MarShawn Lloyd"
+              ],
+              "withMove": 170.3,
+              "withoutMove": 165.4,
+              "net": 4.9,
+              "starts": 1,
+              "starterPoints": 12.2
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 165.4,
+              "withoutMove": 147.9,
+              "net": 17.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Dontayvion Wicks"
+              ],
+              "outgoing": [
+                "Jacob Saylors"
+              ],
+              "withMove": 147.9,
+              "withoutMove": 147.9,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "trade",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Tee Higgins"
+              ],
+              "withMove": 147.9,
+              "withoutMove": 160.6,
+              "net": -12.7,
+              "starts": 1,
+              "starterPoints": 3.3
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Kyler Murray"
+              ],
+              "outgoing": [],
+              "withMove": 172.68,
+              "withoutMove": 170.38,
+              "net": 2.3,
+              "starts": 1,
+              "starterPoints": 11.98
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Josh Downs"
+              ],
+              "outgoing": [
+                "MarShawn Lloyd"
+              ],
+              "withMove": 170.38,
+              "withoutMove": 170.38,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 3.1
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 170.38,
+              "withoutMove": 159.88,
+              "net": 10.5,
+              "starts": 1,
+              "starterPoints": 10.5
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Dontayvion Wicks"
+              ],
+              "outgoing": [
+                "Jacob Saylors"
+              ],
+              "withMove": 159.88,
+              "withoutMove": 156.08,
+              "net": 3.8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "trade",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Tee Higgins"
+              ],
+              "withMove": 156.08,
+              "withoutMove": 181.28,
+              "net": -25.2,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Denzel Boston"
+              ],
+              "outgoing": [],
+              "withMove": 187.32,
+              "withoutMove": 180.92,
+              "net": 6.4,
+              "starts": 1,
+              "starterPoints": 13.1
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Kyler Murray"
+              ],
+              "outgoing": [],
+              "withMove": 180.92,
+              "withoutMove": 180.92,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 180.92,
+              "withoutMove": 167.42,
+              "net": 13.5,
+              "starts": 1,
+              "starterPoints": 13.5
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Dontayvion Wicks"
+              ],
+              "outgoing": [
+                "Jacob Saylors"
+              ],
+              "withMove": 167.42,
+              "withoutMove": 159.82,
+              "net": 7.6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "trade",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Tee Higgins"
+              ],
+              "withMove": 159.82,
+              "withoutMove": 160.32,
+              "net": -0.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "San Francisco 49ers D/ST"
+              ],
+              "outgoing": [
+                "Sione Vaki"
+              ],
+              "withMove": 115.8,
+              "withoutMove": 109.8,
+              "net": 6,
+              "starts": 1,
+              "starterPoints": 6
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Denzel Boston"
+              ],
+              "outgoing": [],
+              "withMove": 109.8,
+              "withoutMove": 107.3,
+              "net": 2.5,
+              "starts": 1,
+              "starterPoints": 2.5
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Kyler Murray"
+              ],
+              "outgoing": [],
+              "withMove": 107.3,
+              "withoutMove": 107.3,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 107.3,
+              "withoutMove": 107.3,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Kyle Pitts Sr."
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 145.02,
+              "withoutMove": 136.62,
+              "net": 8.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Omar Cooper Jr."
+              ],
+              "outgoing": [],
+              "withMove": 136.62,
+              "withoutMove": 123.02,
+              "net": 13.6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "trade",
+              "incoming": [
+                "Justin Jefferson"
+              ],
+              "outgoing": [
+                "Rashee Rice"
+              ],
+              "withMove": 123.02,
+              "withoutMove": 120.32,
+              "net": 2.7,
+              "starts": 1,
+              "starterPoints": 7.9
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Rachaad White"
+              ],
+              "outgoing": [
+                "Josh Downs"
+              ],
+              "withMove": 120.32,
+              "withoutMove": 120.32,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Denzel Boston"
+              ],
+              "outgoing": [],
+              "withMove": 120.32,
+              "withoutMove": 118.92,
+              "net": 1.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Kyler Murray"
+              ],
+              "outgoing": [],
+              "withMove": 118.92,
+              "withoutMove": 118.92,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 118.92,
+              "withoutMove": 106.92,
+              "net": 12,
+              "starts": 1,
+              "starterPoints": 12
+            },
+            {
+              "week": 8,
+              "kind": "trade",
+              "incoming": [
+                "Justin Jefferson"
+              ],
+              "outgoing": [
+                "Rashee Rice"
+              ],
+              "withMove": 129.1,
+              "withoutMove": 131.6,
+              "net": -2.5,
+              "starts": 1,
+              "starterPoints": 13.3
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Rachaad White"
+              ],
+              "outgoing": [
+                "Josh Downs"
+              ],
+              "withMove": 131.6,
+              "withoutMove": 132.6,
+              "net": -1,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Denzel Boston"
+              ],
+              "outgoing": [],
+              "withMove": 132.6,
+              "withoutMove": 132.6,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Kyler Murray"
+              ],
+              "outgoing": [],
+              "withMove": 132.6,
+              "withoutMove": 112.2,
+              "net": 20.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 112.2,
+              "withoutMove": 112.2,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 111.18,
+              "withoutMove": 111.18,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Houston Texans D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 111.18,
+              "withoutMove": 104.68,
+              "net": 6.5,
+              "starts": 1,
+              "starterPoints": 12.5
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Bo Nix"
+              ],
+              "outgoing": [],
+              "withMove": 104.68,
+              "withoutMove": 88.5,
+              "net": 16.18,
+              "starts": 1,
+              "starterPoints": 16.18
+            },
+            {
+              "week": 9,
+              "kind": "trade",
+              "incoming": [
+                "Lamar Jackson"
+              ],
+              "outgoing": [
+                "Caleb Williams"
+              ],
+              "withMove": 88.5,
+              "withoutMove": 102.26,
+              "net": -13.76,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "trade",
+              "incoming": [
+                "Justin Jefferson"
+              ],
+              "outgoing": [
+                "Rashee Rice"
+              ],
+              "withMove": 102.26,
+              "withoutMove": 102.26,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 8.8
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Rachaad White"
+              ],
+              "outgoing": [
+                "Josh Downs"
+              ],
+              "withMove": 102.26,
+              "withoutMove": 102.26,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Denzel Boston"
+              ],
+              "outgoing": [],
+              "withMove": 102.26,
+              "withoutMove": 96.86,
+              "net": 5.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 96.86,
+              "withoutMove": 90.86,
+              "net": 6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Matthew Stafford"
+              ],
+              "outgoing": [],
+              "withMove": 175.76,
+              "withoutMove": 156,
+              "net": 19.76,
+              "starts": 1,
+              "starterPoints": 19.76
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 156,
+              "withoutMove": 154.2,
+              "net": 1.8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Houston Texans D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 154.2,
+              "withoutMove": 154.2,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 6.5
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Bo Nix"
+              ],
+              "outgoing": [],
+              "withMove": 154.2,
+              "withoutMove": 154.2,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "trade",
+              "incoming": [
+                "Lamar Jackson"
+              ],
+              "outgoing": [
+                "Caleb Williams"
+              ],
+              "withMove": 154.2,
+              "withoutMove": 154.2,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "trade",
+              "incoming": [
+                "Justin Jefferson"
+              ],
+              "outgoing": [
+                "Rashee Rice"
+              ],
+              "withMove": 154.2,
+              "withoutMove": 151.5,
+              "net": 2.7,
+              "starts": 1,
+              "starterPoints": 14.4
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Rachaad White"
+              ],
+              "outgoing": [
+                "Josh Downs"
+              ],
+              "withMove": 151.5,
+              "withoutMove": 160.9,
+              "net": -9.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Denzel Boston"
+              ],
+              "outgoing": [],
+              "withMove": 160.9,
+              "withoutMove": 160.9,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 160.9,
+              "withoutMove": 137.9,
+              "net": 23,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 130.8,
+              "withoutMove": 130.8,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Bo Nix"
+              ],
+              "outgoing": [],
+              "withMove": 130.8,
+              "withoutMove": 119.3,
+              "net": 11.5,
+              "starts": 1,
+              "starterPoints": 11.5
+            },
+            {
+              "week": 11,
+              "kind": "trade",
+              "incoming": [
+                "Lamar Jackson"
+              ],
+              "outgoing": [
+                "Caleb Williams"
+              ],
+              "withMove": 119.3,
+              "withoutMove": 134.14,
+              "net": -14.84,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "trade",
+              "incoming": [
+                "Justin Jefferson"
+              ],
+              "outgoing": [
+                "Rashee Rice"
+              ],
+              "withMove": 134.14,
+              "withoutMove": 133.74,
+              "net": 0.4,
+              "starts": 1,
+              "starterPoints": 11.2
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Denzel Boston"
+              ],
+              "outgoing": [],
+              "withMove": 133.74,
+              "withoutMove": 133.74,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 133.74,
+              "withoutMove": 133.74,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 188.82,
+              "withoutMove": 188.82,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "trade",
+              "incoming": [
+                "Lamar Jackson"
+              ],
+              "outgoing": [
+                "Caleb Williams"
+              ],
+              "withMove": 188.82,
+              "withoutMove": 202,
+              "net": -13.18,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "trade",
+              "incoming": [
+                "Justin Jefferson"
+              ],
+              "outgoing": [
+                "Rashee Rice"
+              ],
+              "withMove": 202,
+              "withoutMove": 191.5,
+              "net": 10.5,
+              "starts": 1,
+              "starterPoints": 13.9
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Denzel Boston"
+              ],
+              "outgoing": [],
+              "withMove": 191.5,
+              "withoutMove": 191.5,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 191.5,
+              "withoutMove": 172,
+              "net": 19.5,
+              "starts": 1,
+              "starterPoints": 19.5
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Sam Darnold"
+              ],
+              "outgoing": [],
+              "withMove": 127.7,
+              "withoutMove": 127.7,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 6.28
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Joe Milton III"
+              ],
+              "outgoing": [],
+              "withMove": 127.7,
+              "withoutMove": 117.4,
+              "net": 10.3,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Dalton Kincaid"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 117.4,
+              "withoutMove": 110.7,
+              "net": 6.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "trade",
+              "incoming": [
+                "Lamar Jackson"
+              ],
+              "outgoing": [
+                "Caleb Williams"
+              ],
+              "withMove": 110.7,
+              "withoutMove": 131.86,
+              "net": -21.16,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "trade",
+              "incoming": [
+                "Justin Jefferson"
+              ],
+              "outgoing": [
+                "Rashee Rice"
+              ],
+              "withMove": 131.86,
+              "withoutMove": 101.66,
+              "net": 30.2,
+              "starts": 1,
+              "starterPoints": 38.9
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Denzel Boston"
+              ],
+              "outgoing": [],
+              "withMove": 101.66,
+              "withoutMove": 101.66,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Minnesota Vikings D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 101.66,
+              "withoutMove": 96.66,
+              "net": 5,
+              "starts": 1,
+              "starterPoints": 5
+            }
+          ],
+          "score": 7.9
+        },
+        {
+          "owner": "CR",
+          "team": "Apes Together Strong",
+          "perfect": 0,
+          "flips": 0,
+          "avoidable": 1,
+          "playoffs": true,
+          "playoffWins": 2,
+          "waiver": 153.2,
+          "trade": 0,
+          "lineup": [
+            {
+              "season": 2026,
+              "week": 3,
+              "owner": "CR",
+              "teamId": 7,
+              "opp": "ZS",
+              "actual": 132.68,
+              "expected": 136.85,
+              "oppScore": 132.74,
+              "result": "avoidable",
+              "opponent": "ZS"
+            }
+          ],
+          "moves": [
+            {
+              "week": 2,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 156.78,
+              "withoutMove": 156.78,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 155.08,
+              "withoutMove": 155.08,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 130.62,
+              "withoutMove": 130.62,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 9.7
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 130.62,
+              "withoutMove": 131.62,
+              "net": -1,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 206.2,
+              "withoutMove": 186.8,
+              "net": 19.4,
+              "starts": 1,
+              "starterPoints": 20.6
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 186.8,
+              "withoutMove": 186.8,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 149.42,
+              "withoutMove": 149.42,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 15.4
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 149.42,
+              "withoutMove": 147.52,
+              "net": 1.9,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 123.48,
+              "withoutMove": 104.08,
+              "net": 19.4,
+              "starts": 1,
+              "starterPoints": 19.4
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 104.08,
+              "withoutMove": 104.08,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 1.4
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Jacksonville Jaguars D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 185.58,
+              "withoutMove": 163.58,
+              "net": 22,
+              "starts": 1,
+              "starterPoints": 22
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "T.J. Hockenson"
+              ],
+              "outgoing": [
+                "New York Jets D/ST"
+              ],
+              "withMove": 163.58,
+              "withoutMove": 148.28,
+              "net": 15.3,
+              "starts": 1,
+              "starterPoints": 15.3
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 148.28,
+              "withoutMove": 121.48,
+              "net": 26.8,
+              "starts": 1,
+              "starterPoints": 26.8
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 121.48,
+              "withoutMove": 121.48,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 9.1
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Jacksonville Jaguars D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 158.74,
+              "withoutMove": 145.24,
+              "net": 13.5,
+              "starts": 1,
+              "starterPoints": 13.5
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "T.J. Hockenson"
+              ],
+              "outgoing": [
+                "New York Jets D/ST"
+              ],
+              "withMove": 145.24,
+              "withoutMove": 146.74,
+              "net": -1.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 146.74,
+              "withoutMove": 146.74,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 146.74,
+              "withoutMove": 146.74,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 5.6
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Woody Marks"
+              ],
+              "outgoing": [],
+              "withMove": 198.36,
+              "withoutMove": 195.46,
+              "net": 2.9,
+              "starts": 1,
+              "starterPoints": 9
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Jacksonville Jaguars D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 195.46,
+              "withoutMove": 192.46,
+              "net": 3,
+              "starts": 1,
+              "starterPoints": 3
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "T.J. Hockenson"
+              ],
+              "outgoing": [
+                "New York Jets D/ST"
+              ],
+              "withMove": 192.46,
+              "withoutMove": 195.46,
+              "net": -3,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 195.46,
+              "withoutMove": 190.36,
+              "net": 5.1,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 190.36,
+              "withoutMove": 190.36,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Jacory Croskey-Merritt"
+              ],
+              "outgoing": [
+                "Chris Rodriguez Jr."
+              ],
+              "withMove": 143.6,
+              "withoutMove": 136.9,
+              "net": 6.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Woody Marks"
+              ],
+              "outgoing": [],
+              "withMove": 136.9,
+              "withoutMove": 136.9,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Jacksonville Jaguars D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 136.9,
+              "withoutMove": 133.4,
+              "net": 3.5,
+              "starts": 1,
+              "starterPoints": 3.5
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "T.J. Hockenson"
+              ],
+              "outgoing": [
+                "New York Jets D/ST"
+              ],
+              "withMove": 133.4,
+              "withoutMove": 138,
+              "net": -4.6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 138,
+              "withoutMove": 131.7,
+              "net": 6.3,
+              "starts": 1,
+              "starterPoints": 12.4
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 131.7,
+              "withoutMove": 131.7,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Jacory Croskey-Merritt"
+              ],
+              "outgoing": [
+                "Chris Rodriguez Jr."
+              ],
+              "withMove": 182.14,
+              "withoutMove": 189.24,
+              "net": -7.1,
+              "starts": 1,
+              "starterPoints": 16.2
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "T.J. Hockenson"
+              ],
+              "outgoing": [
+                "New York Jets D/ST"
+              ],
+              "withMove": 189.24,
+              "withoutMove": 196.94,
+              "net": -7.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 196.94,
+              "withoutMove": 196.94,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 196.94,
+              "withoutMove": 180.14,
+              "net": 16.8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Chicago Bears D/ST"
+              ],
+              "outgoing": [
+                "Jacksonville Jaguars D/ST"
+              ],
+              "withMove": 130.24,
+              "withoutMove": 124.24,
+              "net": 6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Green Bay Packers D/ST"
+              ],
+              "outgoing": [
+                "Woody Marks"
+              ],
+              "withMove": 124.24,
+              "withoutMove": 114.74,
+              "net": 9.5,
+              "starts": 1,
+              "starterPoints": 11
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Jacory Croskey-Merritt"
+              ],
+              "outgoing": [
+                "Chris Rodriguez Jr."
+              ],
+              "withMove": 114.74,
+              "withoutMove": 114.74,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 13.4
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "T.J. Hockenson"
+              ],
+              "outgoing": [
+                "New York Jets D/ST"
+              ],
+              "withMove": 114.74,
+              "withoutMove": 114.74,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Braelon Allen"
+              ],
+              "outgoing": [],
+              "withMove": 114.74,
+              "withoutMove": 114.74,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Jalen Coker"
+              ],
+              "outgoing": [
+                "Wan'Dale Robinson"
+              ],
+              "withMove": 114.74,
+              "withoutMove": 114.74,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            }
+          ],
+          "score": 7.06
+        },
+        {
+          "owner": "AR",
+          "team": "Give 'er The Beans ",
+          "perfect": 1,
+          "flips": 1,
+          "avoidable": 1,
+          "playoffs": true,
+          "playoffWins": 1,
+          "waiver": 56.28,
+          "trade": 60.5,
+          "lineup": [
+            {
+              "week": 2,
+              "opponent": "IK",
+              "actual": 149.22,
+              "oppScore": 135.26,
+              "result": "flip",
+              "expected": 123.25
+            },
+            {
+              "season": 2026,
+              "week": 13,
+              "owner": "AR",
+              "teamId": 5,
+              "opp": "ZS",
+              "actual": 98.3,
+              "expected": 110.36,
+              "oppScore": 105.2,
+              "result": "avoidable",
+              "opponent": "ZS"
+            }
+          ],
+          "moves": [
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 152.6,
+              "withoutMove": 149.88,
+              "net": 2.72,
+              "starts": 1,
+              "starterPoints": 13.64
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 141.76,
+              "withoutMove": 141.76,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 21.96
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Will Shipley"
+              ],
+              "outgoing": [
+                "Joe Mixon"
+              ],
+              "withMove": 128.76,
+              "withoutMove": 125.36,
+              "net": 3.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 125.36,
+              "withoutMove": 125.36,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Will Shipley"
+              ],
+              "outgoing": [
+                "Joe Mixon"
+              ],
+              "withMove": 111.4,
+              "withoutMove": 111.4,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 111.4,
+              "withoutMove": 111.4,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "trade",
+              "incoming": [
+                "Javonte Williams"
+              ],
+              "outgoing": [
+                "Omarion Hampton"
+              ],
+              "withMove": 174.24,
+              "withoutMove": 148.74,
+              "net": 25.5,
+              "starts": 1,
+              "starterPoints": 25.5
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Germie Bernard"
+              ],
+              "outgoing": [
+                "Michael Pittman Jr."
+              ],
+              "withMove": 148.74,
+              "withoutMove": 148.74,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 4.7
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 148.74,
+              "withoutMove": 148.74,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Tampa Bay Buccaneers D/ST"
+              ],
+              "outgoing": [
+                "Houston Texans D/ST"
+              ],
+              "withMove": 132.46,
+              "withoutMove": 114.46,
+              "net": 18,
+              "starts": 1,
+              "starterPoints": 18
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Kimani Vidal"
+              ],
+              "outgoing": [
+                "Will Shipley"
+              ],
+              "withMove": 114.46,
+              "withoutMove": 114.46,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "trade",
+              "incoming": [
+                "Javonte Williams"
+              ],
+              "outgoing": [
+                "Omarion Hampton"
+              ],
+              "withMove": 114.46,
+              "withoutMove": 109.96,
+              "net": 4.5,
+              "starts": 1,
+              "starterPoints": 8.2
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Germie Bernard"
+              ],
+              "outgoing": [
+                "Michael Pittman Jr."
+              ],
+              "withMove": 109.96,
+              "withoutMove": 109.16,
+              "net": 0.8,
+              "starts": 1,
+              "starterPoints": 6.5
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 109.16,
+              "withoutMove": 109.16,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Tampa Bay Buccaneers D/ST"
+              ],
+              "outgoing": [
+                "Houston Texans D/ST"
+              ],
+              "withMove": 129.24,
+              "withoutMove": 130.24,
+              "net": -1,
+              "starts": 1,
+              "starterPoints": 11.5
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Kimani Vidal"
+              ],
+              "outgoing": [
+                "Will Shipley"
+              ],
+              "withMove": 130.24,
+              "withoutMove": 130.24,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "trade",
+              "incoming": [
+                "Javonte Williams"
+              ],
+              "outgoing": [
+                "Omarion Hampton"
+              ],
+              "withMove": 130.24,
+              "withoutMove": 114.34,
+              "net": 15.9,
+              "starts": 1,
+              "starterPoints": 22.9
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 114.34,
+              "withoutMove": 112.26,
+              "net": 2.08,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Tampa Bay Buccaneers D/ST"
+              ],
+              "outgoing": [
+                "Houston Texans D/ST"
+              ],
+              "withMove": 122.6,
+              "withoutMove": 126.1,
+              "net": -3.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Kimani Vidal"
+              ],
+              "outgoing": [
+                "Will Shipley"
+              ],
+              "withMove": 126.1,
+              "withoutMove": 126.1,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "trade",
+              "incoming": [
+                "Javonte Williams"
+              ],
+              "outgoing": [
+                "Omarion Hampton"
+              ],
+              "withMove": 126.1,
+              "withoutMove": 137.4,
+              "net": -11.3,
+              "starts": 1,
+              "starterPoints": 9.2
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 137.4,
+              "withoutMove": 132.82,
+              "net": 4.58,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Tampa Bay Buccaneers D/ST"
+              ],
+              "outgoing": [
+                "Houston Texans D/ST"
+              ],
+              "withMove": 99.36,
+              "withoutMove": 115.36,
+              "net": -16,
+              "starts": 1,
+              "starterPoints": -1
+            },
+            {
+              "week": 11,
+              "kind": "trade",
+              "incoming": [
+                "Javonte Williams"
+              ],
+              "outgoing": [
+                "Omarion Hampton"
+              ],
+              "withMove": 115.36,
+              "withoutMove": 102.56,
+              "net": 12.8,
+              "starts": 1,
+              "starterPoints": 25.1
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 102.56,
+              "withoutMove": 86.6,
+              "net": 15.96,
+              "starts": 1,
+              "starterPoints": 15.96
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Austin Ekeler"
+              ],
+              "outgoing": [
+                "J.J. McCarthy"
+              ],
+              "withMove": 181.26,
+              "withoutMove": 181.26,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Deshaun Watson"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 181.26,
+              "withoutMove": 181.26,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 17.4
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Tampa Bay Buccaneers D/ST"
+              ],
+              "outgoing": [
+                "Houston Texans D/ST"
+              ],
+              "withMove": 181.26,
+              "withoutMove": 183.76,
+              "net": -2.5,
+              "starts": 1,
+              "starterPoints": -1.5
+            },
+            {
+              "week": 12,
+              "kind": "trade",
+              "incoming": [
+                "Javonte Williams"
+              ],
+              "outgoing": [
+                "Omarion Hampton"
+              ],
+              "withMove": 183.76,
+              "withoutMove": 170.86,
+              "net": 12.9,
+              "starts": 1,
+              "starterPoints": 34.8
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 170.86,
+              "withoutMove": 163.32,
+              "net": 7.54,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Tampa Bay Buccaneers D/ST"
+              ],
+              "outgoing": [
+                "Houston Texans D/ST"
+              ],
+              "withMove": 137.9,
+              "withoutMove": 133.9,
+              "net": 4,
+              "starts": 1,
+              "starterPoints": 12
+            },
+            {
+              "week": 13,
+              "kind": "trade",
+              "incoming": [
+                "Javonte Williams"
+              ],
+              "outgoing": [
+                "Omarion Hampton"
+              ],
+              "withMove": 133.9,
+              "withoutMove": 133.7,
+              "net": 0.2,
+              "starts": 1,
+              "starterPoints": 6.6
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Bryce Young"
+              ],
+              "outgoing": [
+                "Kyler Murray"
+              ],
+              "withMove": 133.7,
+              "withoutMove": 113.5,
+              "net": 20.2,
+              "starts": 1,
+              "starterPoints": 20.2
+            }
+          ],
+          "score": 6.09
+        },
+        {
+          "owner": "IK",
+          "team": "Olave Garden Breadsticks",
+          "perfect": 0,
+          "flips": 0,
+          "avoidable": 2,
+          "playoffs": true,
+          "playoffWins": 0,
+          "waiver": 256.2,
+          "trade": 0,
+          "lineup": [
+            {
+              "season": 2026,
+              "week": 3,
+              "owner": "IK",
+              "teamId": 11,
+              "opp": "JH",
+              "actual": 100.02,
+              "expected": 118.84,
+              "oppScore": 116.84,
+              "result": "avoidable",
+              "opponent": "JH"
+            },
+            {
+              "season": 2026,
+              "week": 8,
+              "owner": "IK",
+              "teamId": 11,
+              "opp": "ZS",
+              "actual": 109.7,
+              "expected": 125.66,
+              "oppScore": 122.84,
+              "result": "avoidable",
+              "opponent": "ZS"
+            }
+          ],
+          "moves": [
+            {
+              "week": 1,
+              "kind": "trade",
+              "incoming": [
+                "Daniel Jones"
+              ],
+              "outgoing": [
+                "Jaylen Warren"
+              ],
+              "withMove": 202.52,
+              "withoutMove": 202.52,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Dalton Schultz"
+              ],
+              "outgoing": [
+                "Michael Mayer"
+              ],
+              "withMove": 134.68,
+              "withoutMove": 141.88,
+              "net": -7.2,
+              "starts": 1,
+              "starterPoints": 5
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Alvin Kamara"
+              ],
+              "outgoing": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "withMove": 173.82,
+              "withoutMove": 159.12,
+              "net": 14.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 159.12,
+              "withoutMove": 160.12,
+              "net": -1,
+              "starts": 1,
+              "starterPoints": 17.4
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Tyreek Hill"
+              ],
+              "outgoing": [
+                "Quentin Johnston"
+              ],
+              "withMove": 160.12,
+              "withoutMove": 160.12,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 160.12,
+              "withoutMove": 160.12,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 13.58
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Alvin Kamara"
+              ],
+              "outgoing": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "withMove": 115.14,
+              "withoutMove": 115.14,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 115.14,
+              "withoutMove": 104.44,
+              "net": 10.7,
+              "starts": 1,
+              "starterPoints": 21.3
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Tyreek Hill"
+              ],
+              "outgoing": [
+                "Quentin Johnston"
+              ],
+              "withMove": 104.44,
+              "withoutMove": 104.44,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 104.44,
+              "withoutMove": 95.2,
+              "net": 9.24,
+              "starts": 1,
+              "starterPoints": 22.24
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Pat Freiermuth"
+              ],
+              "outgoing": [
+                "T.J. Hockenson"
+              ],
+              "withMove": 136.04,
+              "withoutMove": 136.04,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 2.6
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Alvin Kamara"
+              ],
+              "outgoing": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "withMove": 136.04,
+              "withoutMove": 134.94,
+              "net": 1.1,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 134.94,
+              "withoutMove": 125.94,
+              "net": 9,
+              "starts": 1,
+              "starterPoints": 9
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Tyreek Hill"
+              ],
+              "outgoing": [
+                "Quentin Johnston"
+              ],
+              "withMove": 125.94,
+              "withoutMove": 125.94,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 125.94,
+              "withoutMove": 98.6,
+              "net": 27.34,
+              "starts": 1,
+              "starterPoints": 27.34
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "C.J. Stroud"
+              ],
+              "outgoing": [],
+              "withMove": 122.32,
+              "withoutMove": 104.8,
+              "net": 17.52,
+              "starts": 1,
+              "starterPoints": 17.52
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Allgeier"
+              ],
+              "outgoing": [
+                "Rachaad White"
+              ],
+              "withMove": 104.8,
+              "withoutMove": 104.8,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Pat Freiermuth"
+              ],
+              "outgoing": [
+                "T.J. Hockenson"
+              ],
+              "withMove": 104.8,
+              "withoutMove": 109,
+              "net": -4.2,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Alvin Kamara"
+              ],
+              "outgoing": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "withMove": 109,
+              "withoutMove": 106.1,
+              "net": 2.9,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 106.1,
+              "withoutMove": 111,
+              "net": -4.9,
+              "starts": 1,
+              "starterPoints": 3.3
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 111,
+              "withoutMove": 111,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "C.J. Stroud"
+              ],
+              "outgoing": [],
+              "withMove": 144.8,
+              "withoutMove": 144.8,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Allgeier"
+              ],
+              "outgoing": [
+                "Rachaad White"
+              ],
+              "withMove": 144.8,
+              "withoutMove": 122.2,
+              "net": 22.6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Alvin Kamara"
+              ],
+              "outgoing": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "withMove": 122.2,
+              "withoutMove": 122.2,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 122.2,
+              "withoutMove": 127.4,
+              "net": -5.2,
+              "starts": 1,
+              "starterPoints": 1
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 127.4,
+              "withoutMove": 107.5,
+              "net": 19.9,
+              "starts": 1,
+              "starterPoints": 19.9
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Cleveland Browns D/ST"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 185.26,
+              "withoutMove": 175.26,
+              "net": 10,
+              "starts": 1,
+              "starterPoints": 10
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Brenton Strange"
+              ],
+              "outgoing": [
+                "Pat Freiermuth"
+              ],
+              "withMove": 175.26,
+              "withoutMove": 175.26,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 3.7
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "C.J. Stroud"
+              ],
+              "outgoing": [],
+              "withMove": 175.26,
+              "withoutMove": 152.48,
+              "net": 22.78,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Allgeier"
+              ],
+              "outgoing": [
+                "Rachaad White"
+              ],
+              "withMove": 152.48,
+              "withoutMove": 152.48,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Alvin Kamara"
+              ],
+              "outgoing": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "withMove": 152.48,
+              "withoutMove": 165.98,
+              "net": -13.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 165.98,
+              "withoutMove": 163.78,
+              "net": 2.2,
+              "starts": 1,
+              "starterPoints": 17.6
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 163.78,
+              "withoutMove": 150.2,
+              "net": 13.58,
+              "starts": 1,
+              "starterPoints": 13.58
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Cleveland Browns D/ST"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 122.28,
+              "withoutMove": 133.58,
+              "net": -11.3,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Brenton Strange"
+              ],
+              "outgoing": [
+                "Pat Freiermuth"
+              ],
+              "withMove": 133.58,
+              "withoutMove": 136.18,
+              "net": -2.6,
+              "starts": 1,
+              "starterPoints": 8.4
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "C.J. Stroud"
+              ],
+              "outgoing": [],
+              "withMove": 136.18,
+              "withoutMove": 136.18,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Allgeier"
+              ],
+              "outgoing": [
+                "Rachaad White"
+              ],
+              "withMove": 136.18,
+              "withoutMove": 137.88,
+              "net": -1.7,
+              "starts": 1,
+              "starterPoints": 1.9
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Alvin Kamara"
+              ],
+              "outgoing": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "withMove": 137.88,
+              "withoutMove": 141.48,
+              "net": -3.6,
+              "starts": 1,
+              "starterPoints": 15.9
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 141.48,
+              "withoutMove": 138.38,
+              "net": 3.1,
+              "starts": 1,
+              "starterPoints": 8.1
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 138.38,
+              "withoutMove": 110.1,
+              "net": 28.28,
+              "starts": 1,
+              "starterPoints": 28.28
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Cleveland Browns D/ST"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 111.36,
+              "withoutMove": 111.36,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Brenton Strange"
+              ],
+              "outgoing": [
+                "Pat Freiermuth"
+              ],
+              "withMove": 111.36,
+              "withoutMove": 114.56,
+              "net": -3.2,
+              "starts": 1,
+              "starterPoints": 3.6
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "C.J. Stroud"
+              ],
+              "outgoing": [],
+              "withMove": 114.56,
+              "withoutMove": 106.34,
+              "net": 8.22,
+              "starts": 1,
+              "starterPoints": 20.96
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Allgeier"
+              ],
+              "outgoing": [
+                "Rachaad White"
+              ],
+              "withMove": 106.34,
+              "withoutMove": 106.34,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 2.8
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 106.34,
+              "withoutMove": 113.54,
+              "net": -7.2,
+              "starts": 1,
+              "starterPoints": 1.4
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 113.54,
+              "withoutMove": 100.8,
+              "net": 12.74,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Samaje Perine"
+              ],
+              "outgoing": [
+                "Alvin Kamara"
+              ],
+              "withMove": 189.14,
+              "withoutMove": 189.14,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 8.4
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Cleveland Browns D/ST"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 189.14,
+              "withoutMove": 189.14,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Brenton Strange"
+              ],
+              "outgoing": [
+                "Pat Freiermuth"
+              ],
+              "withMove": 189.14,
+              "withoutMove": 180.74,
+              "net": 8.4,
+              "starts": 1,
+              "starterPoints": 10.3
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "C.J. Stroud"
+              ],
+              "outgoing": [],
+              "withMove": 180.74,
+              "withoutMove": 172.12,
+              "net": 8.62,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Allgeier"
+              ],
+              "outgoing": [
+                "Rachaad White"
+              ],
+              "withMove": 172.12,
+              "withoutMove": 154.62,
+              "net": 17.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 154.62,
+              "withoutMove": 147.92,
+              "net": 6.7,
+              "starts": 1,
+              "starterPoints": 16.1
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 147.92,
+              "withoutMove": 131,
+              "net": 16.92,
+              "starts": 1,
+              "starterPoints": 16.92
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Cleveland Browns D/ST"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 147.16,
+              "withoutMove": 140.66,
+              "net": 6.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Brenton Strange"
+              ],
+              "outgoing": [
+                "Pat Freiermuth"
+              ],
+              "withMove": 140.66,
+              "withoutMove": 146.06,
+              "net": -5.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "C.J. Stroud"
+              ],
+              "outgoing": [],
+              "withMove": 146.06,
+              "withoutMove": 146.06,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 11.82
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Allgeier"
+              ],
+              "outgoing": [
+                "Rachaad White"
+              ],
+              "withMove": 146.06,
+              "withoutMove": 131.46,
+              "net": 14.6,
+              "starts": 1,
+              "starterPoints": 26.8
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Spencer Shrader"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 131.46,
+              "withoutMove": 131.46,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Trevor Lawrence"
+              ],
+              "outgoing": [],
+              "withMove": 131.46,
+              "withoutMove": 119.4,
+              "net": 12.06,
+              "starts": 0,
+              "starterPoints": 0
+            }
+          ],
+          "score": 5.12
+        },
+        {
+          "owner": "DN",
+          "team": "Washington Redskins",
+          "perfect": 2,
+          "flips": 0,
+          "avoidable": 0,
+          "playoffs": true,
+          "playoffWins": 1,
+          "waiver": 44.7,
+          "trade": 0,
+          "lineup": [
+            {
+              "week": 4,
+              "opponent": "IK",
+              "actual": 149.72,
+              "oppScore": 120.48,
+              "result": "perfect"
+            },
+            {
+              "week": 8,
+              "opponent": "CR",
+              "actual": 128.68,
+              "oppScore": 158.68,
+              "result": "perfect"
+            }
+          ],
+          "moves": [
+            {
+              "week": 2,
+              "kind": "waiver",
+              "incoming": [
+                "Caleb Douglas"
+              ],
+              "outgoing": [
+                "Jayden Reed"
+              ],
+              "withMove": 105.88,
+              "withoutMove": 105.88,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Caleb Douglas"
+              ],
+              "outgoing": [
+                "Jayden Reed"
+              ],
+              "withMove": 129.58,
+              "withoutMove": 129.58,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Khalil Shakir"
+              ],
+              "outgoing": [
+                "Denzel Boston"
+              ],
+              "withMove": 149.72,
+              "withoutMove": 151.42,
+              "net": -1.7,
+              "starts": 1,
+              "starterPoints": 10.7
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Caleb Douglas"
+              ],
+              "outgoing": [
+                "Jayden Reed"
+              ],
+              "withMove": 151.42,
+              "withoutMove": 151.42,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Khalil Shakir"
+              ],
+              "outgoing": [
+                "Denzel Boston"
+              ],
+              "withMove": 148.86,
+              "withoutMove": 151.46,
+              "net": -2.6,
+              "starts": 1,
+              "starterPoints": 10.5
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Khalil Shakir"
+              ],
+              "outgoing": [
+                "Denzel Boston"
+              ],
+              "withMove": 113.3,
+              "withoutMove": 107.7,
+              "net": 5.6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Brian Thomas Jr."
+              ],
+              "outgoing": [
+                "MarShawn Lloyd"
+              ],
+              "withMove": 140.62,
+              "withoutMove": 140.62,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Bass"
+              ],
+              "outgoing": [
+                "Ka'imi Fairbairn"
+              ],
+              "withMove": 128.68,
+              "withoutMove": 112.78,
+              "net": 15.9,
+              "starts": 1,
+              "starterPoints": 15.9
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Keenan Allen"
+              ],
+              "outgoing": [
+                "Khalil Shakir"
+              ],
+              "withMove": 112.78,
+              "withoutMove": 110.48,
+              "net": 2.3,
+              "starts": 1,
+              "starterPoints": 12.7
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Omar Cooper Jr."
+              ],
+              "outgoing": [
+                "Woody Marks"
+              ],
+              "withMove": 149.98,
+              "withoutMove": 149.28,
+              "net": 0.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Bass"
+              ],
+              "outgoing": [
+                "Ka'imi Fairbairn"
+              ],
+              "withMove": 149.28,
+              "withoutMove": 153.48,
+              "net": -4.2,
+              "starts": 1,
+              "starterPoints": 13.6
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Keenan Allen"
+              ],
+              "outgoing": [
+                "Khalil Shakir"
+              ],
+              "withMove": 153.48,
+              "withoutMove": 153.48,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Corey Kiner"
+              ],
+              "outgoing": [],
+              "withMove": 140.96,
+              "withoutMove": 140.96,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Buffalo Bills D/ST"
+              ],
+              "outgoing": [
+                "New York Giants D/ST"
+              ],
+              "withMove": 140.96,
+              "withoutMove": 131.46,
+              "net": 9.5,
+              "starts": 1,
+              "starterPoints": 14.5
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Bass"
+              ],
+              "outgoing": [
+                "Ka'imi Fairbairn"
+              ],
+              "withMove": 131.46,
+              "withoutMove": 131.26,
+              "net": 0.2,
+              "starts": 1,
+              "starterPoints": 7.7
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Malik Washington"
+              ],
+              "outgoing": [
+                "Keenan Allen"
+              ],
+              "withMove": 136.3,
+              "withoutMove": 136.3,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Buffalo Bills D/ST"
+              ],
+              "outgoing": [
+                "New York Giants D/ST"
+              ],
+              "withMove": 136.3,
+              "withoutMove": 133.3,
+              "net": 3,
+              "starts": 1,
+              "starterPoints": 10
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Bass"
+              ],
+              "outgoing": [
+                "Ka'imi Fairbairn"
+              ],
+              "withMove": 133.3,
+              "withoutMove": 121.5,
+              "net": 11.8,
+              "starts": 1,
+              "starterPoints": 17.5
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Kenny Gainwell"
+              ],
+              "outgoing": [
+                "Corey Kiner"
+              ],
+              "withMove": 119.8,
+              "withoutMove": 119.8,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Malik Washington"
+              ],
+              "outgoing": [
+                "Keenan Allen"
+              ],
+              "withMove": 119.8,
+              "withoutMove": 119.8,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Buffalo Bills D/ST"
+              ],
+              "outgoing": [
+                "New York Giants D/ST"
+              ],
+              "withMove": 119.8,
+              "withoutMove": 118.8,
+              "net": 1,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Bass"
+              ],
+              "outgoing": [
+                "Ka'imi Fairbairn"
+              ],
+              "withMove": 118.8,
+              "withoutMove": 124.8,
+              "net": -6,
+              "starts": 1,
+              "starterPoints": 12.1
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Kenny Gainwell"
+              ],
+              "outgoing": [
+                "Corey Kiner"
+              ],
+              "withMove": 140.92,
+              "withoutMove": 140.92,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Buffalo Bills D/ST"
+              ],
+              "outgoing": [
+                "New York Giants D/ST"
+              ],
+              "withMove": 140.92,
+              "withoutMove": 135.92,
+              "net": 5,
+              "starts": 1,
+              "starterPoints": 6
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Bass"
+              ],
+              "outgoing": [
+                "Ka'imi Fairbairn"
+              ],
+              "withMove": 135.92,
+              "withoutMove": 131.72,
+              "net": 4.2,
+              "starts": 1,
+              "starterPoints": 7.9
+            }
+          ],
+          "score": 4.89
+        },
+        {
+          "owner": "AN",
+          "team": "El Fusilado",
+          "perfect": 1,
+          "flips": 0,
+          "avoidable": 2,
+          "playoffs": false,
+          "playoffWins": 0,
+          "waiver": 246.4,
+          "trade": 49.08,
+          "lineup": [
+            {
+              "season": 2026,
+              "week": 1,
+              "owner": "AN",
+              "teamId": 4,
+              "opp": "JO",
+              "actual": 114.8,
+              "expected": 127.5,
+              "oppScore": 118.8,
+              "result": "avoidable",
+              "opponent": "JO"
+            },
+            {
+              "season": 2026,
+              "week": 7,
+              "owner": "AN",
+              "teamId": 4,
+              "opp": "IK",
+              "actual": 114.36,
+              "expected": 130.78,
+              "oppScore": 118.62,
+              "result": "avoidable",
+              "opponent": "IK"
+            },
+            {
+              "week": 9,
+              "opponent": "ZS",
+              "actual": 164.68,
+              "oppScore": 129.68,
+              "result": "perfect"
+            }
+          ],
+          "moves": [
+            {
+              "week": 1,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 149.5,
+              "withoutMove": 149.5,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 1,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 149.5,
+              "withoutMove": 157.4,
+              "net": -7.9,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 2,
+              "kind": "waiver",
+              "incoming": [
+                "Pat Freiermuth"
+              ],
+              "outgoing": [],
+              "withMove": 88.8,
+              "withoutMove": 88.8,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 2,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 88.8,
+              "withoutMove": 98.5,
+              "net": -9.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 2,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 98.5,
+              "withoutMove": 105.5,
+              "net": -7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Cincinnati Bengals D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 137.4,
+              "withoutMove": 137.4,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 2
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Shough"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 137.4,
+              "withoutMove": 113.1,
+              "net": 24.3,
+              "starts": 1,
+              "starterPoints": 24.3
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Romeo Doubs"
+              ],
+              "outgoing": [
+                "De'Zhaun Stribling"
+              ],
+              "withMove": 113.1,
+              "withoutMove": 113.1,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 113.1,
+              "withoutMove": 109.8,
+              "net": 3.3,
+              "starts": 1,
+              "starterPoints": 22.6
+            },
+            {
+              "week": 3,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 109.8,
+              "withoutMove": 99.9,
+              "net": 9.9,
+              "starts": 1,
+              "starterPoints": 20
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Kalif Raymond"
+              ],
+              "outgoing": [
+                "Pat Freiermuth"
+              ],
+              "withMove": 141.84,
+              "withoutMove": 148.54,
+              "net": -6.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 148.54,
+              "withoutMove": 150.94,
+              "net": -2.4,
+              "starts": 1,
+              "starterPoints": 2
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Shough"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 150.94,
+              "withoutMove": 134.5,
+              "net": 16.44,
+              "starts": 1,
+              "starterPoints": 16.44
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Romeo Doubs"
+              ],
+              "outgoing": [
+                "De'Zhaun Stribling"
+              ],
+              "withMove": 134.5,
+              "withoutMove": 125.8,
+              "net": 8.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 125.8,
+              "withoutMove": 128.72,
+              "net": -2.92,
+              "starts": 1,
+              "starterPoints": 18.1
+            },
+            {
+              "week": 4,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 128.72,
+              "withoutMove": 114.92,
+              "net": 13.8,
+              "starts": 1,
+              "starterPoints": 25.2
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 134.2,
+              "withoutMove": 133.5,
+              "net": 0.7,
+              "starts": 1,
+              "starterPoints": 7.1
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Shough"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 133.5,
+              "withoutMove": 133.5,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": -0.16
+            },
+            {
+              "week": 5,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 133.5,
+              "withoutMove": 115.78,
+              "net": 17.72,
+              "starts": 1,
+              "starterPoints": 36.3
+            },
+            {
+              "week": 5,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 115.78,
+              "withoutMove": 115.78,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 3.7
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Dameon Pierce"
+              ],
+              "outgoing": [
+                "Romeo Doubs"
+              ],
+              "withMove": 132.56,
+              "withoutMove": 117.06,
+              "net": 15.5,
+              "starts": 1,
+              "starterPoints": 15.5
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Jordan Love"
+              ],
+              "outgoing": [
+                "Kalif Raymond"
+              ],
+              "withMove": 117.06,
+              "withoutMove": 117.06,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 21.24
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 117.06,
+              "withoutMove": 103.76,
+              "net": 13.3,
+              "starts": 1,
+              "starterPoints": 18.6
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Shough"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 103.76,
+              "withoutMove": 79.6,
+              "net": 24.16,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 79.6,
+              "withoutMove": 82.06,
+              "net": -2.46,
+              "starts": 1,
+              "starterPoints": 11.3
+            },
+            {
+              "week": 6,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 82.06,
+              "withoutMove": 82.06,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Jordan Love"
+              ],
+              "outgoing": [
+                "Kalif Raymond"
+              ],
+              "withMove": 153.36,
+              "withoutMove": 150.72,
+              "net": 2.64,
+              "starts": 1,
+              "starterPoints": 16.96
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 150.72,
+              "withoutMove": 141.12,
+              "net": 9.6,
+              "starts": 1,
+              "starterPoints": 11.6
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Shough"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 141.12,
+              "withoutMove": 126.8,
+              "net": 14.32,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 126.8,
+              "withoutMove": 126.22,
+              "net": 0.58,
+              "starts": 1,
+              "starterPoints": 19.2
+            },
+            {
+              "week": 7,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 126.22,
+              "withoutMove": 118.72,
+              "net": 7.5,
+              "starts": 1,
+              "starterPoints": 26.8
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Tre Tucker"
+              ],
+              "outgoing": [],
+              "withMove": 157.92,
+              "withoutMove": 157.92,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Jordan Love"
+              ],
+              "outgoing": [
+                "Kalif Raymond"
+              ],
+              "withMove": 157.92,
+              "withoutMove": 136.4,
+              "net": 21.52,
+              "starts": 1,
+              "starterPoints": 21.52
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 136.4,
+              "withoutMove": 123.2,
+              "net": 13.2,
+              "starts": 1,
+              "starterPoints": 13.2
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Shough"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 123.2,
+              "withoutMove": 123.2,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 123.2,
+              "withoutMove": 112.26,
+              "net": 10.94,
+              "starts": 1,
+              "starterPoints": 24.3
+            },
+            {
+              "week": 8,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 112.26,
+              "withoutMove": 95.26,
+              "net": 17,
+              "starts": 1,
+              "starterPoints": 37
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 164.68,
+              "withoutMove": 151.18,
+              "net": 13.5,
+              "starts": 1,
+              "starterPoints": 13.5
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Jordan Love"
+              ],
+              "outgoing": [
+                "Kalif Raymond"
+              ],
+              "withMove": 151.18,
+              "withoutMove": 135.7,
+              "net": 15.48,
+              "starts": 1,
+              "starterPoints": 36.68
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 135.7,
+              "withoutMove": 134.9,
+              "net": 0.8,
+              "starts": 1,
+              "starterPoints": 9.3
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Shough"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 134.9,
+              "withoutMove": 113.7,
+              "net": 21.2,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 113.7,
+              "withoutMove": 124.5,
+              "net": -10.8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 124.5,
+              "withoutMove": 113.8,
+              "net": 10.7,
+              "starts": 1,
+              "starterPoints": 19.7
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Chris Boswell"
+              ],
+              "outgoing": [
+                "Tre Tucker"
+              ],
+              "withMove": 113.6,
+              "withoutMove": 108.1,
+              "net": 5.5,
+              "starts": 1,
+              "starterPoints": 5.5
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Khalil Shakir"
+              ],
+              "outgoing": [
+                "Mike Washington Jr."
+              ],
+              "withMove": 108.1,
+              "withoutMove": 107.7,
+              "net": 0.4,
+              "starts": 1,
+              "starterPoints": 8.5
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 107.7,
+              "withoutMove": 94.2,
+              "net": 13.5,
+              "starts": 1,
+              "starterPoints": 13.5
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Jordan Love"
+              ],
+              "outgoing": [
+                "Kalif Raymond"
+              ],
+              "withMove": 94.2,
+              "withoutMove": 93.88,
+              "net": 0.32,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 93.88,
+              "withoutMove": 101.68,
+              "net": -7.8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Shough"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 101.68,
+              "withoutMove": 91.2,
+              "net": 10.48,
+              "starts": 1,
+              "starterPoints": 10.48
+            },
+            {
+              "week": 10,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 91.2,
+              "withoutMove": 92.52,
+              "net": -1.32,
+              "starts": 1,
+              "starterPoints": 8.1
+            },
+            {
+              "week": 10,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 92.52,
+              "withoutMove": 88.22,
+              "net": 4.3,
+              "starts": 1,
+              "starterPoints": 11.6
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Josh Downs"
+              ],
+              "outgoing": [
+                "David Montgomery"
+              ],
+              "withMove": 121.08,
+              "withoutMove": 133.58,
+              "net": -12.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Khalil Shakir"
+              ],
+              "outgoing": [
+                "Mike Washington Jr."
+              ],
+              "withMove": 133.58,
+              "withoutMove": 131.58,
+              "net": 2,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Jordan Love"
+              ],
+              "outgoing": [
+                "Kalif Raymond"
+              ],
+              "withMove": 131.58,
+              "withoutMove": 131.58,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 131.58,
+              "withoutMove": 133.58,
+              "net": -2,
+              "starts": 1,
+              "starterPoints": 3
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Tyler Shough"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 133.58,
+              "withoutMove": 118.8,
+              "net": 14.78,
+              "starts": 1,
+              "starterPoints": 14.78
+            },
+            {
+              "week": 11,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 118.8,
+              "withoutMove": 122.86,
+              "net": -4.06,
+              "starts": 1,
+              "starterPoints": 4.4
+            },
+            {
+              "week": 11,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 122.86,
+              "withoutMove": 117.36,
+              "net": 5.5,
+              "starts": 1,
+              "starterPoints": 12.3
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Washington Commanders D/ST"
+              ],
+              "outgoing": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "withMove": 80.62,
+              "withoutMove": 71.12,
+              "net": 9.5,
+              "starts": 1,
+              "starterPoints": 21.5
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Josh Downs"
+              ],
+              "outgoing": [
+                "David Montgomery"
+              ],
+              "withMove": 71.12,
+              "withoutMove": 72.72,
+              "net": -1.6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Jordan Love"
+              ],
+              "outgoing": [
+                "Kalif Raymond"
+              ],
+              "withMove": 72.72,
+              "withoutMove": 72.72,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 9.12
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 72.72,
+              "withoutMove": 79.72,
+              "net": -7,
+              "starts": 1,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 79.72,
+              "withoutMove": 79.42,
+              "net": 0.3,
+              "starts": 1,
+              "starterPoints": 6.1
+            },
+            {
+              "week": 12,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 79.42,
+              "withoutMove": 79.42,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Brandon Aiyuk"
+              ],
+              "outgoing": [
+                "Khalil Shakir"
+              ],
+              "withMove": 118.56,
+              "withoutMove": 126.76,
+              "net": -8.2,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "De'Zhaun Stribling"
+              ],
+              "outgoing": [
+                "Keenan Allen"
+              ],
+              "withMove": 126.76,
+              "withoutMove": 133.56,
+              "net": -6.8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Philadelphia Eagles D/ST"
+              ],
+              "outgoing": [
+                "Tyler Shough"
+              ],
+              "withMove": 133.56,
+              "withoutMove": 123.06,
+              "net": 10.5,
+              "starts": 1,
+              "starterPoints": 11.5
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Washington Commanders D/ST"
+              ],
+              "outgoing": [
+                "Kansas City Chiefs D/ST"
+              ],
+              "withMove": 123.06,
+              "withoutMove": 131.06,
+              "net": -8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Josh Downs"
+              ],
+              "outgoing": [
+                "David Montgomery"
+              ],
+              "withMove": 131.06,
+              "withoutMove": 131.06,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Jordan Love"
+              ],
+              "outgoing": [
+                "Kalif Raymond"
+              ],
+              "withMove": 131.06,
+              "withoutMove": 107.3,
+              "net": 23.76,
+              "starts": 1,
+              "starterPoints": 23.76
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Chase McLaughlin"
+              ],
+              "outgoing": [
+                "Eddy Pineiro"
+              ],
+              "withMove": 107.3,
+              "withoutMove": 104,
+              "net": 3.3,
+              "starts": 1,
+              "starterPoints": 11.7
+            },
+            {
+              "week": 13,
+              "kind": "trade",
+              "incoming": [
+                "Jaylen Warren"
+              ],
+              "outgoing": [
+                "Daniel Jones"
+              ],
+              "withMove": 104,
+              "withoutMove": 102.6,
+              "net": 1.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "trade",
+              "incoming": [
+                "Tee Higgins"
+              ],
+              "outgoing": [
+                "Dalton Kincaid"
+              ],
+              "withMove": 102.6,
+              "withoutMove": 110.3,
+              "net": -7.7,
+              "starts": 0,
+              "starterPoints": 0
+            }
+          ],
+          "score": 4.16
+        },
+        {
+          "owner": "GM",
+          "team": "Big Bawls Wub",
+          "perfect": 0,
+          "flips": 0,
+          "avoidable": 0,
+          "playoffs": false,
+          "playoffWins": 0,
+          "waiver": 201.08,
+          "trade": -75.1,
+          "lineup": [],
+          "moves": [
+            {
+              "week": 2,
+              "kind": "waiver",
+              "incoming": [
+                "Devaughn Vele"
+              ],
+              "outgoing": [
+                "Tyrone Tracy Jr."
+              ],
+              "withMove": 134.62,
+              "withoutMove": 132.22,
+              "net": 2.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Tank Bigsby"
+              ],
+              "outgoing": [
+                "Alec Pierce"
+              ],
+              "withMove": 128.64,
+              "withoutMove": 128.64,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Evan McPherson"
+              ],
+              "outgoing": [
+                "Chris Boswell"
+              ],
+              "withMove": 128.64,
+              "withoutMove": 131.14,
+              "net": -2.5,
+              "starts": 1,
+              "starterPoints": 11.8
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "Devaughn Vele"
+              ],
+              "outgoing": [
+                "Tyrone Tracy Jr."
+              ],
+              "withMove": 131.14,
+              "withoutMove": 130.64,
+              "net": 0.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Emanuel Wilson"
+              ],
+              "outgoing": [
+                "Jonah Coleman"
+              ],
+              "withMove": 139.22,
+              "withoutMove": 118.22,
+              "net": 21,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Evan McPherson"
+              ],
+              "outgoing": [
+                "Chris Boswell"
+              ],
+              "withMove": 118.22,
+              "withoutMove": 116.42,
+              "net": 1.8,
+              "starts": 1,
+              "starterPoints": 4.9
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Devaughn Vele"
+              ],
+              "outgoing": [
+                "Tyrone Tracy Jr."
+              ],
+              "withMove": 116.42,
+              "withoutMove": 108.12,
+              "net": 8.3,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Emanuel Wilson"
+              ],
+              "outgoing": [
+                "Jonah Coleman"
+              ],
+              "withMove": 146.1,
+              "withoutMove": 143,
+              "net": 3.1,
+              "starts": 1,
+              "starterPoints": 14.2
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Devaughn Vele"
+              ],
+              "outgoing": [
+                "Tyrone Tracy Jr."
+              ],
+              "withMove": 143,
+              "withoutMove": 143,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Blake Corum"
+              ],
+              "outgoing": [
+                "Jake Ferguson"
+              ],
+              "withMove": 90.7,
+              "withoutMove": 78,
+              "net": 12.7,
+              "starts": 1,
+              "starterPoints": 15
+            },
+            {
+              "week": 7,
+              "kind": "trade",
+              "incoming": [
+                "Omarion Hampton"
+              ],
+              "outgoing": [
+                "Javonte Williams"
+              ],
+              "withMove": 101.18,
+              "withoutMove": 110.58,
+              "net": -9.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Kendre Miller"
+              ],
+              "outgoing": [
+                "Indianapolis Colts D/ST"
+              ],
+              "withMove": 110.58,
+              "withoutMove": 113.08,
+              "net": -2.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Ryan Fitzgerald"
+              ],
+              "outgoing": [
+                "Tyler Loop"
+              ],
+              "withMove": 113.08,
+              "withoutMove": 118.88,
+              "net": -5.8,
+              "starts": 1,
+              "starterPoints": 1
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Jonah Coleman"
+              ],
+              "outgoing": [
+                "Jacory Croskey-Merritt"
+              ],
+              "withMove": 118.88,
+              "withoutMove": 118.88,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "DeMario Douglas"
+              ],
+              "outgoing": [
+                "Devaughn Vele"
+              ],
+              "withMove": 118.88,
+              "withoutMove": 130.48,
+              "net": -11.6,
+              "starts": 1,
+              "starterPoints": 4.3
+            },
+            {
+              "week": 7,
+              "kind": "trade",
+              "incoming": [
+                "Rashee Rice"
+              ],
+              "outgoing": [
+                "Justin Jefferson"
+              ],
+              "withMove": 130.48,
+              "withoutMove": 130.58,
+              "net": -0.1,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Blake Corum"
+              ],
+              "outgoing": [
+                "Jake Ferguson"
+              ],
+              "withMove": 130.58,
+              "withoutMove": 126.58,
+              "net": 4,
+              "starts": 1,
+              "starterPoints": 20.1
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Kaelon Black"
+              ],
+              "outgoing": [
+                "Aaron Rodgers"
+              ],
+              "withMove": 138.76,
+              "withoutMove": 138.76,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "trade",
+              "incoming": [
+                "Omarion Hampton"
+              ],
+              "outgoing": [
+                "Javonte Williams"
+              ],
+              "withMove": 138.76,
+              "withoutMove": 138.76,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Kendre Miller"
+              ],
+              "outgoing": [
+                "Indianapolis Colts D/ST"
+              ],
+              "withMove": 138.76,
+              "withoutMove": 138.76,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Jonah Coleman"
+              ],
+              "outgoing": [
+                "Jacory Croskey-Merritt"
+              ],
+              "withMove": 138.76,
+              "withoutMove": 130.26,
+              "net": 8.5,
+              "starts": 1,
+              "starterPoints": 21.4
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "DeMario Douglas"
+              ],
+              "outgoing": [
+                "Devaughn Vele"
+              ],
+              "withMove": 130.26,
+              "withoutMove": 124.26,
+              "net": 6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "trade",
+              "incoming": [
+                "Rashee Rice"
+              ],
+              "outgoing": [
+                "Justin Jefferson"
+              ],
+              "withMove": 124.26,
+              "withoutMove": 121.76,
+              "net": 2.5,
+              "starts": 1,
+              "starterPoints": 15.8
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Blake Corum"
+              ],
+              "outgoing": [
+                "Jake Ferguson"
+              ],
+              "withMove": 121.76,
+              "withoutMove": 115.16,
+              "net": 6.6,
+              "starts": 1,
+              "starterPoints": 14.8
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Ka'imi Fairbairn"
+              ],
+              "outgoing": [
+                "Ryan Fitzgerald"
+              ],
+              "withMove": 111.96,
+              "withoutMove": 96.16,
+              "net": 15.8,
+              "starts": 1,
+              "starterPoints": 17.8
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Kaelon Black"
+              ],
+              "outgoing": [
+                "Aaron Rodgers"
+              ],
+              "withMove": 96.16,
+              "withoutMove": 96.16,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "trade",
+              "incoming": [
+                "Omarion Hampton"
+              ],
+              "outgoing": [
+                "Javonte Williams"
+              ],
+              "withMove": 96.16,
+              "withoutMove": 109.86,
+              "net": -13.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Jonah Coleman"
+              ],
+              "outgoing": [
+                "Jacory Croskey-Merritt"
+              ],
+              "withMove": 109.86,
+              "withoutMove": 100.26,
+              "net": 9.6,
+              "starts": 1,
+              "starterPoints": 18.8
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "DeMario Douglas"
+              ],
+              "outgoing": [
+                "Devaughn Vele"
+              ],
+              "withMove": 100.26,
+              "withoutMove": 90.86,
+              "net": 9.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "trade",
+              "incoming": [
+                "Rashee Rice"
+              ],
+              "outgoing": [
+                "Justin Jefferson"
+              ],
+              "withMove": 90.86,
+              "withoutMove": 90.76,
+              "net": 0.1,
+              "starts": 1,
+              "starterPoints": 8.9
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Blake Corum"
+              ],
+              "outgoing": [
+                "Jake Ferguson"
+              ],
+              "withMove": 90.76,
+              "withoutMove": 87.06,
+              "net": 3.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Los Angeles Rams D/ST"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 127.54,
+              "withoutMove": 110.04,
+              "net": 17.5,
+              "starts": 1,
+              "starterPoints": 17.5
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Tank Dell"
+              ],
+              "outgoing": [
+                "Kendre Miller"
+              ],
+              "withMove": 110.04,
+              "withoutMove": 106.84,
+              "net": 3.2,
+              "starts": 1,
+              "starterPoints": 4.1
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Ka'imi Fairbairn"
+              ],
+              "outgoing": [
+                "Ryan Fitzgerald"
+              ],
+              "withMove": 106.84,
+              "withoutMove": 111.24,
+              "net": -4.4,
+              "starts": 1,
+              "starterPoints": 7.5
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Kaelon Black"
+              ],
+              "outgoing": [
+                "Aaron Rodgers"
+              ],
+              "withMove": 111.24,
+              "withoutMove": 97.54,
+              "net": 13.7,
+              "starts": 1,
+              "starterPoints": 15.6
+            },
+            {
+              "week": 10,
+              "kind": "trade",
+              "incoming": [
+                "Omarion Hampton"
+              ],
+              "outgoing": [
+                "Javonte Williams"
+              ],
+              "withMove": 97.54,
+              "withoutMove": 86.24,
+              "net": 11.3,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Jonah Coleman"
+              ],
+              "outgoing": [
+                "Jacory Croskey-Merritt"
+              ],
+              "withMove": 86.24,
+              "withoutMove": 86.24,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "trade",
+              "incoming": [
+                "Rashee Rice"
+              ],
+              "outgoing": [
+                "Justin Jefferson"
+              ],
+              "withMove": 86.24,
+              "withoutMove": 88.94,
+              "net": -2.7,
+              "starts": 1,
+              "starterPoints": 11.7
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Blake Corum"
+              ],
+              "outgoing": [
+                "Jake Ferguson"
+              ],
+              "withMove": 88.94,
+              "withoutMove": 65.84,
+              "net": 23.1,
+              "starts": 1,
+              "starterPoints": 23.4
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Ryan Flournoy"
+              ],
+              "outgoing": [
+                "DeMario Douglas"
+              ],
+              "withMove": 118.66,
+              "withoutMove": 118.66,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 2.1
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Los Angeles Rams D/ST"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 118.66,
+              "withoutMove": 118.66,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Ka'imi Fairbairn"
+              ],
+              "outgoing": [
+                "Ryan Fitzgerald"
+              ],
+              "withMove": 118.66,
+              "withoutMove": 122.96,
+              "net": -4.3,
+              "starts": 1,
+              "starterPoints": 5.7
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Kaelon Black"
+              ],
+              "outgoing": [
+                "Aaron Rodgers"
+              ],
+              "withMove": 122.96,
+              "withoutMove": 128.28,
+              "net": -5.32,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "trade",
+              "incoming": [
+                "Omarion Hampton"
+              ],
+              "outgoing": [
+                "Javonte Williams"
+              ],
+              "withMove": 128.28,
+              "withoutMove": 141.08,
+              "net": -12.8,
+              "starts": 1,
+              "starterPoints": 12.3
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Jonah Coleman"
+              ],
+              "outgoing": [
+                "Jacory Croskey-Merritt"
+              ],
+              "withMove": 141.08,
+              "withoutMove": 121.38,
+              "net": 19.7,
+              "starts": 1,
+              "starterPoints": 36.9
+            },
+            {
+              "week": 11,
+              "kind": "trade",
+              "incoming": [
+                "Rashee Rice"
+              ],
+              "outgoing": [
+                "Justin Jefferson"
+              ],
+              "withMove": 121.38,
+              "withoutMove": 121.78,
+              "net": -0.4,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Blake Corum"
+              ],
+              "outgoing": [
+                "Jake Ferguson"
+              ],
+              "withMove": 121.78,
+              "withoutMove": 121.78,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Los Angeles Rams D/ST"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 130.54,
+              "withoutMove": 124.54,
+              "net": 6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Ka'imi Fairbairn"
+              ],
+              "outgoing": [
+                "Ryan Fitzgerald"
+              ],
+              "withMove": 124.54,
+              "withoutMove": 113.54,
+              "net": 11,
+              "starts": 1,
+              "starterPoints": 18.1
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Kaelon Black"
+              ],
+              "outgoing": [
+                "Aaron Rodgers"
+              ],
+              "withMove": 113.54,
+              "withoutMove": 113.54,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "trade",
+              "incoming": [
+                "Omarion Hampton"
+              ],
+              "outgoing": [
+                "Javonte Williams"
+              ],
+              "withMove": 113.54,
+              "withoutMove": 126.44,
+              "net": -12.9,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Jonah Coleman"
+              ],
+              "outgoing": [
+                "Jacory Croskey-Merritt"
+              ],
+              "withMove": 126.44,
+              "withoutMove": 129.94,
+              "net": -3.5,
+              "starts": 1,
+              "starterPoints": 12.7
+            },
+            {
+              "week": 12,
+              "kind": "trade",
+              "incoming": [
+                "Rashee Rice"
+              ],
+              "outgoing": [
+                "Justin Jefferson"
+              ],
+              "withMove": 129.94,
+              "withoutMove": 137.64,
+              "net": -7.7,
+              "starts": 1,
+              "starterPoints": 3.4
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Blake Corum"
+              ],
+              "outgoing": [
+                "Jake Ferguson"
+              ],
+              "withMove": 137.64,
+              "withoutMove": 111.84,
+              "net": 25.8,
+              "starts": 1,
+              "starterPoints": 32
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Josh Cameron"
+              ],
+              "outgoing": [
+                "Ryan Flournoy"
+              ],
+              "withMove": 128.28,
+              "withoutMove": 128.28,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 3
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Los Angeles Rams D/ST"
+              ],
+              "outgoing": [
+                "Devin Singletary"
+              ],
+              "withMove": 128.28,
+              "withoutMove": 128.28,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Ka'imi Fairbairn"
+              ],
+              "outgoing": [
+                "Ryan Fitzgerald"
+              ],
+              "withMove": 128.28,
+              "withoutMove": 127.38,
+              "net": 0.9,
+              "starts": 1,
+              "starterPoints": 3.7
+            },
+            {
+              "week": 13,
+              "kind": "trade",
+              "incoming": [
+                "Omarion Hampton"
+              ],
+              "outgoing": [
+                "Javonte Williams"
+              ],
+              "withMove": 127.38,
+              "withoutMove": 127.38,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 6.4
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Jonah Coleman"
+              ],
+              "outgoing": [
+                "Jacory Croskey-Merritt"
+              ],
+              "withMove": 127.38,
+              "withoutMove": 122.48,
+              "net": 4.9,
+              "starts": 1,
+              "starterPoints": 18.3
+            },
+            {
+              "week": 13,
+              "kind": "trade",
+              "incoming": [
+                "Rashee Rice"
+              ],
+              "outgoing": [
+                "Justin Jefferson"
+              ],
+              "withMove": 122.48,
+              "withoutMove": 151.78,
+              "net": -29.3,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Blake Corum"
+              ],
+              "outgoing": [
+                "Jake Ferguson"
+              ],
+              "withMove": 151.78,
+              "withoutMove": 149.98,
+              "net": 1.8,
+              "starts": 1,
+              "starterPoints": 14
+            }
+          ],
+          "score": 2.52
+        },
+        {
+          "owner": "JO",
+          "team": "Adam's Revenge",
+          "perfect": 0,
+          "flips": 0,
+          "avoidable": 1,
+          "playoffs": true,
+          "playoffWins": 0,
+          "waiver": 49.48,
+          "trade": 0,
+          "lineup": [
+            {
+              "season": 2026,
+              "week": 8,
+              "owner": "JO",
+              "teamId": 9,
+              "opp": "DM",
+              "actual": 89,
+              "expected": 120.89,
+              "oppScore": 104.2,
+              "result": "avoidable",
+              "opponent": "DM"
+            }
+          ],
+          "moves": [
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 170.4,
+              "withoutMove": 170.4,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 86.64,
+              "withoutMove": 82.44,
+              "net": 4.2,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Hunter Henry"
+              ],
+              "outgoing": [
+                "Tyjae Spears"
+              ],
+              "withMove": 130.42,
+              "withoutMove": 129.12,
+              "net": 1.3,
+              "starts": 1,
+              "starterPoints": 14.8
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Harrison Butker"
+              ],
+              "outgoing": [
+                "Harrison Mevis"
+              ],
+              "withMove": 129.12,
+              "withoutMove": 116.72,
+              "net": 12.4,
+              "starts": 1,
+              "starterPoints": 12.4
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 116.72,
+              "withoutMove": 116.72,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Hunter Henry"
+              ],
+              "outgoing": [
+                "Tyjae Spears"
+              ],
+              "withMove": 156.18,
+              "withoutMove": 156.18,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 156.18,
+              "withoutMove": 147.88,
+              "net": 8.3,
+              "starts": 1,
+              "starterPoints": 20.3
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Hunter Henry"
+              ],
+              "outgoing": [
+                "Tyjae Spears"
+              ],
+              "withMove": 139.3,
+              "withoutMove": 139.3,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 139.3,
+              "withoutMove": 139.3,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 8.9
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Hunter Henry"
+              ],
+              "outgoing": [
+                "Tyjae Spears"
+              ],
+              "withMove": 123.9,
+              "withoutMove": 123.9,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 123.9,
+              "withoutMove": 137.5,
+              "net": -13.6,
+              "starts": 1,
+              "starterPoints": 7.9
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Dominic Zvada"
+              ],
+              "outgoing": [
+                "Cairo Santos"
+              ],
+              "withMove": 153.52,
+              "withoutMove": 152.52,
+              "net": 1,
+              "starts": 1,
+              "starterPoints": 1
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Baltimore Ravens D/ST"
+              ],
+              "outgoing": [
+                "Chicago Bears D/ST"
+              ],
+              "withMove": 152.52,
+              "withoutMove": 149.52,
+              "net": 3,
+              "starts": 1,
+              "starterPoints": 3
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Hunter Henry"
+              ],
+              "outgoing": [
+                "Tyjae Spears"
+              ],
+              "withMove": 149.52,
+              "withoutMove": 145.82,
+              "net": 3.7,
+              "starts": 1,
+              "starterPoints": 3.7
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 145.82,
+              "withoutMove": 150.12,
+              "net": -4.3,
+              "starts": 1,
+              "starterPoints": 15.5
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Dominic Zvada"
+              ],
+              "outgoing": [
+                "Cairo Santos"
+              ],
+              "withMove": 176.8,
+              "withoutMove": 170.4,
+              "net": 6.4,
+              "starts": 1,
+              "starterPoints": 15
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 170.4,
+              "withoutMove": 169,
+              "net": 1.4,
+              "starts": 1,
+              "starterPoints": 9.2
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Chris Rodriguez Jr."
+              ],
+              "outgoing": [
+                "J.K. Dobbins"
+              ],
+              "withMove": 169.84,
+              "withoutMove": 163.84,
+              "net": 6,
+              "starts": 1,
+              "starterPoints": 23.3
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Dominic Zvada"
+              ],
+              "outgoing": [
+                "Cairo Santos"
+              ],
+              "withMove": 163.84,
+              "withoutMove": 162.34,
+              "net": 1.5,
+              "starts": 1,
+              "starterPoints": 9.5
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 162.34,
+              "withoutMove": 164.34,
+              "net": -2,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Houston Texans D/ST"
+              ],
+              "outgoing": [
+                "New York Giants D/ST"
+              ],
+              "withMove": 111.2,
+              "withoutMove": 104.2,
+              "net": 7,
+              "starts": 1,
+              "starterPoints": 8
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Hunter Henry"
+              ],
+              "outgoing": [
+                "Colston Loveland"
+              ],
+              "withMove": 104.2,
+              "withoutMove": 92.9,
+              "net": 11.3,
+              "starts": 1,
+              "starterPoints": 11.3
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Cam Ward"
+              ],
+              "outgoing": [
+                "Brandon Aiyuk"
+              ],
+              "withMove": 92.9,
+              "withoutMove": 74.12,
+              "net": 18.78,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Dominic Zvada"
+              ],
+              "outgoing": [
+                "Cairo Santos"
+              ],
+              "withMove": 74.12,
+              "withoutMove": 79.42,
+              "net": -5.3,
+              "starts": 1,
+              "starterPoints": 5.1
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Ollie Gordon II"
+              ],
+              "outgoing": [
+                "Darren Waller"
+              ],
+              "withMove": 79.42,
+              "withoutMove": 91.02,
+              "net": -11.6,
+              "starts": 1,
+              "starterPoints": 5.1
+            }
+          ],
+          "score": 1.99
+        },
+        {
+          "owner": "ZS",
+          "team": "Tomato Toes",
+          "perfect": 0,
+          "flips": 0,
+          "avoidable": 0,
+          "playoffs": false,
+          "playoffWins": 0,
+          "waiver": 22.9,
+          "trade": 25.6,
+          "lineup": [],
+          "moves": [
+            {
+              "week": 2,
+              "kind": "waiver",
+              "incoming": [
+                "San Francisco 49ers D/ST"
+              ],
+              "outgoing": [
+                "Jacksonville Jaguars D/ST"
+              ],
+              "withMove": 113.18,
+              "withoutMove": 104.68,
+              "net": 8.5,
+              "starts": 1,
+              "starterPoints": 10.5
+            },
+            {
+              "week": 3,
+              "kind": "waiver",
+              "incoming": [
+                "San Francisco 49ers D/ST"
+              ],
+              "outgoing": [
+                "Jacksonville Jaguars D/ST"
+              ],
+              "withMove": 135.24,
+              "withoutMove": 152.74,
+              "net": -17.5,
+              "starts": 1,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Harrison Butker"
+              ],
+              "outgoing": [
+                "Cameron Dicker"
+              ],
+              "withMove": 127.58,
+              "withoutMove": 135.28,
+              "net": -7.7,
+              "starts": 1,
+              "starterPoints": 5.8
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "San Francisco 49ers D/ST"
+              ],
+              "outgoing": [
+                "Jacksonville Jaguars D/ST"
+              ],
+              "withMove": 135.28,
+              "withoutMove": 138.28,
+              "net": -3,
+              "starts": 1,
+              "starterPoints": 5.5
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Wan'Dale Robinson"
+              ],
+              "outgoing": [
+                "Brian Thomas Jr."
+              ],
+              "withMove": 102.08,
+              "withoutMove": 99.28,
+              "net": 2.8,
+              "starts": 1,
+              "starterPoints": 4.2
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Chicago Bears D/ST"
+              ],
+              "outgoing": [
+                "San Francisco 49ers D/ST"
+              ],
+              "withMove": 99.28,
+              "withoutMove": 92.78,
+              "net": 6.5,
+              "starts": 1,
+              "starterPoints": 12.5
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Dylan Sampson"
+              ],
+              "outgoing": [
+                "Jake Bates"
+              ],
+              "withMove": 91.6,
+              "withoutMove": 96.4,
+              "net": -4.8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Wan'Dale Robinson"
+              ],
+              "outgoing": [
+                "Brian Thomas Jr."
+              ],
+              "withMove": 96.4,
+              "withoutMove": 96.4,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 2.7
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Chicago Bears D/ST"
+              ],
+              "outgoing": [
+                "San Francisco 49ers D/ST"
+              ],
+              "withMove": 96.4,
+              "withoutMove": 92.4,
+              "net": 4,
+              "starts": 1,
+              "starterPoints": 4
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Chad Ryland"
+              ],
+              "outgoing": [],
+              "withMove": 134.08,
+              "withoutMove": 131.28,
+              "net": 2.8,
+              "starts": 1,
+              "starterPoints": 2.8
+            },
+            {
+              "week": 9,
+              "kind": "trade",
+              "incoming": [
+                "Caleb Williams"
+              ],
+              "outgoing": [
+                "Lamar Jackson"
+              ],
+              "withMove": 131.28,
+              "withoutMove": 131.28,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "trade",
+              "incoming": [
+                "Caleb Williams"
+              ],
+              "outgoing": [
+                "Lamar Jackson"
+              ],
+              "withMove": 185.92,
+              "withoutMove": 185.92,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Chig Okonkwo"
+              ],
+              "outgoing": [
+                "Adonai Mitchell"
+              ],
+              "withMove": 113.46,
+              "withoutMove": 105.76,
+              "net": 7.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Cincinnati Bengals D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 105.76,
+              "withoutMove": 102.76,
+              "net": 3,
+              "starts": 1,
+              "starterPoints": 3
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "David Montgomery"
+              ],
+              "outgoing": [
+                "Kenny Gainwell"
+              ],
+              "withMove": 102.76,
+              "withoutMove": 94.76,
+              "net": 8,
+              "starts": 1,
+              "starterPoints": 16.9
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Jake Bates"
+              ],
+              "outgoing": [
+                "Chad Ryland"
+              ],
+              "withMove": 94.76,
+              "withoutMove": 87.16,
+              "net": 7.6,
+              "starts": 1,
+              "starterPoints": 8.6
+            },
+            {
+              "week": 11,
+              "kind": "trade",
+              "incoming": [
+                "Caleb Williams"
+              ],
+              "outgoing": [
+                "Lamar Jackson"
+              ],
+              "withMove": 87.16,
+              "withoutMove": 87.16,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Chig Okonkwo"
+              ],
+              "outgoing": [
+                "Adonai Mitchell"
+              ],
+              "withMove": 120.7,
+              "withoutMove": 126,
+              "net": -5.3,
+              "starts": 1,
+              "starterPoints": 5.3
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Cincinnati Bengals D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 126,
+              "withoutMove": 116,
+              "net": 10,
+              "starts": 1,
+              "starterPoints": 10
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "David Montgomery"
+              ],
+              "outgoing": [
+                "Kenny Gainwell"
+              ],
+              "withMove": 116,
+              "withoutMove": 116,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 7.4
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Jake Bates"
+              ],
+              "outgoing": [
+                "Chad Ryland"
+              ],
+              "withMove": 116,
+              "withoutMove": 111.4,
+              "net": 4.6,
+              "starts": 1,
+              "starterPoints": 9.4
+            },
+            {
+              "week": 12,
+              "kind": "trade",
+              "incoming": [
+                "Caleb Williams"
+              ],
+              "outgoing": [
+                "Lamar Jackson"
+              ],
+              "withMove": 111.4,
+              "withoutMove": 93.26,
+              "net": 18.14,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Chig Okonkwo"
+              ],
+              "outgoing": [
+                "Adonai Mitchell"
+              ],
+              "withMove": 123.26,
+              "withoutMove": 121.06,
+              "net": 2.2,
+              "starts": 1,
+              "starterPoints": 2.2
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Cincinnati Bengals D/ST"
+              ],
+              "outgoing": [],
+              "withMove": 121.06,
+              "withoutMove": 117.06,
+              "net": 4,
+              "starts": 1,
+              "starterPoints": 4
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "David Montgomery"
+              ],
+              "outgoing": [
+                "Kenny Gainwell"
+              ],
+              "withMove": 117.06,
+              "withoutMove": 117.06,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 6.9
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Jake Bates"
+              ],
+              "outgoing": [
+                "Chad Ryland"
+              ],
+              "withMove": 117.06,
+              "withoutMove": 127.56,
+              "net": -10.5,
+              "starts": 1,
+              "starterPoints": 7.1
+            },
+            {
+              "week": 13,
+              "kind": "trade",
+              "incoming": [
+                "Caleb Williams"
+              ],
+              "outgoing": [
+                "Lamar Jackson"
+              ],
+              "withMove": 127.56,
+              "withoutMove": 120.1,
+              "net": 7.46,
+              "starts": 0,
+              "starterPoints": 0
+            }
+          ],
+          "score": 0.97
+        },
+        {
+          "owner": "JH",
+          "team": "ORACLE AI",
+          "perfect": 1,
+          "flips": 0,
+          "avoidable": 2,
+          "playoffs": false,
+          "playoffWins": 0,
+          "waiver": 90.1,
+          "trade": 0,
+          "lineup": [
+            {
+              "week": 5,
+              "opponent": "ZS",
+              "actual": 168.34,
+              "oppScore": 105.68,
+              "result": "perfect"
+            },
+            {
+              "season": 2026,
+              "week": 7,
+              "owner": "JH",
+              "teamId": 12,
+              "opp": "CR",
+              "actual": 90.62,
+              "expected": 109.75,
+              "oppScore": 103.18,
+              "result": "avoidable",
+              "opponent": "CR"
+            },
+            {
+              "season": 2026,
+              "week": 9,
+              "owner": "JH",
+              "teamId": 12,
+              "opp": "GM",
+              "actual": 86.38,
+              "expected": 93.02,
+              "oppScore": 92.56,
+              "result": "avoidable",
+              "opponent": "GM"
+            }
+          ],
+          "moves": [
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Sam Darnold"
+              ],
+              "outgoing": [
+                "Kaelon Black"
+              ],
+              "withMove": 113.38,
+              "withoutMove": 113.38,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 4,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 113.38,
+              "withoutMove": 116.78,
+              "net": -3.4,
+              "starts": 1,
+              "starterPoints": 10.4
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Sam Darnold"
+              ],
+              "outgoing": [
+                "Kaelon Black"
+              ],
+              "withMove": 168.34,
+              "withoutMove": 168.34,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 5,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 168.34,
+              "withoutMove": 164.24,
+              "net": 4.1,
+              "starts": 1,
+              "starterPoints": 4.1
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Matt Gay"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 89.52,
+              "withoutMove": 108.42,
+              "net": -18.9,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Sam Darnold"
+              ],
+              "outgoing": [
+                "Kaelon Black"
+              ],
+              "withMove": 108.42,
+              "withoutMove": 106.16,
+              "net": 2.26,
+              "starts": 1,
+              "starterPoints": 11.52
+            },
+            {
+              "week": 6,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 106.16,
+              "withoutMove": 109.56,
+              "net": -3.4,
+              "starts": 1,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Matt Gay"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 128.7,
+              "withoutMove": 137.9,
+              "net": -9.2,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Sam Darnold"
+              ],
+              "outgoing": [
+                "Kaelon Black"
+              ],
+              "withMove": 137.9,
+              "withoutMove": 142.9,
+              "net": -5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 7,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 142.9,
+              "withoutMove": 142.9,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 1.7
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Michael Mayer"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 152.48,
+              "withoutMove": 143.68,
+              "net": 8.8,
+              "starts": 1,
+              "starterPoints": 8.8
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Kirk Cousins"
+              ],
+              "outgoing": [
+                "Justin Herbert"
+              ],
+              "withMove": 143.68,
+              "withoutMove": 131.52,
+              "net": 12.16,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Matt Gay"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 131.52,
+              "withoutMove": 123.52,
+              "net": 8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Sam Darnold"
+              ],
+              "outgoing": [
+                "Kaelon Black"
+              ],
+              "withMove": 123.52,
+              "withoutMove": 115.54,
+              "net": 7.98,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 8,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 115.54,
+              "withoutMove": 115.54,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Devaughn Vele"
+              ],
+              "outgoing": [
+                "Terry McLaurin"
+              ],
+              "withMove": 103.42,
+              "withoutMove": 103.42,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Michael Mayer"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 103.42,
+              "withoutMove": 111.52,
+              "net": -8.1,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Kirk Cousins"
+              ],
+              "outgoing": [
+                "Justin Herbert"
+              ],
+              "withMove": 111.52,
+              "withoutMove": 108.8,
+              "net": 2.72,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Matt Gay"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 108.8,
+              "withoutMove": 108.3,
+              "net": 0.5,
+              "starts": 1,
+              "starterPoints": 7
+            },
+            {
+              "week": 9,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 108.3,
+              "withoutMove": 100.7,
+              "net": 7.6,
+              "starts": 1,
+              "starterPoints": 11.4
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "San Francisco 49ers D/ST"
+              ],
+              "outgoing": [
+                "Sam Darnold"
+              ],
+              "withMove": 135.82,
+              "withoutMove": 135.82,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Devaughn Vele"
+              ],
+              "outgoing": [
+                "Terry McLaurin"
+              ],
+              "withMove": 135.82,
+              "withoutMove": 132.92,
+              "net": 2.9,
+              "starts": 1,
+              "starterPoints": 2.9
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Michael Mayer"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 132.92,
+              "withoutMove": 135.62,
+              "net": -2.7,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Kirk Cousins"
+              ],
+              "outgoing": [
+                "Justin Herbert"
+              ],
+              "withMove": 135.62,
+              "withoutMove": 135.62,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Matt Gay"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 135.62,
+              "withoutMove": 130.12,
+              "net": 5.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 10,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 130.12,
+              "withoutMove": 131.92,
+              "net": -1.8,
+              "starts": 1,
+              "starterPoints": 4.3
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "San Francisco 49ers D/ST"
+              ],
+              "outgoing": [
+                "Sam Darnold"
+              ],
+              "withMove": 113.76,
+              "withoutMove": 96.26,
+              "net": 17.5,
+              "starts": 1,
+              "starterPoints": 17.5
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Devaughn Vele"
+              ],
+              "outgoing": [
+                "Terry McLaurin"
+              ],
+              "withMove": 96.26,
+              "withoutMove": 86.46,
+              "net": 9.8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Michael Mayer"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 86.46,
+              "withoutMove": 85.56,
+              "net": 0.9,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Kirk Cousins"
+              ],
+              "outgoing": [
+                "Justin Herbert"
+              ],
+              "withMove": 85.56,
+              "withoutMove": 87.64,
+              "net": -2.08,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Matt Gay"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 87.64,
+              "withoutMove": 81.84,
+              "net": 5.8,
+              "starts": 1,
+              "starterPoints": 5.8
+            },
+            {
+              "week": 11,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 81.84,
+              "withoutMove": 81.84,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "San Francisco 49ers D/ST"
+              ],
+              "outgoing": [
+                "Sam Darnold"
+              ],
+              "withMove": 151.12,
+              "withoutMove": 139.12,
+              "net": 12,
+              "starts": 1,
+              "starterPoints": 15
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Devaughn Vele"
+              ],
+              "outgoing": [
+                "Terry McLaurin"
+              ],
+              "withMove": 139.12,
+              "withoutMove": 135.32,
+              "net": 3.8,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Michael Mayer"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 135.32,
+              "withoutMove": 117.52,
+              "net": 17.8,
+              "starts": 1,
+              "starterPoints": 17.8
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Kirk Cousins"
+              ],
+              "outgoing": [
+                "Justin Herbert"
+              ],
+              "withMove": 117.52,
+              "withoutMove": 117.52,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Matt Gay"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 117.52,
+              "withoutMove": 112.72,
+              "net": 4.8,
+              "starts": 1,
+              "starterPoints": 14.5
+            },
+            {
+              "week": 12,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 112.72,
+              "withoutMove": 112.72,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "San Francisco 49ers D/ST"
+              ],
+              "outgoing": [
+                "Sam Darnold"
+              ],
+              "withMove": 132.58,
+              "withoutMove": 132.58,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 5
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Devaughn Vele"
+              ],
+              "outgoing": [
+                "Terry McLaurin"
+              ],
+              "withMove": 132.58,
+              "withoutMove": 125.08,
+              "net": 7.5,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Michael Mayer"
+              ],
+              "outgoing": [
+                "Seth McGowan"
+              ],
+              "withMove": 125.08,
+              "withoutMove": 125.08,
+              "net": 0,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Kirk Cousins"
+              ],
+              "outgoing": [
+                "Justin Herbert"
+              ],
+              "withMove": 125.08,
+              "withoutMove": 117.22,
+              "net": 7.86,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Matt Gay"
+              ],
+              "outgoing": [
+                "Kyle Pitts Sr."
+              ],
+              "withMove": 117.22,
+              "withoutMove": 122.82,
+              "net": -5.6,
+              "starts": 0,
+              "starterPoints": 0
+            },
+            {
+              "week": 13,
+              "kind": "waiver",
+              "incoming": [
+                "Juwan Johnson"
+              ],
+              "outgoing": [
+                "Rashid Shaheed"
+              ],
+              "withMove": 122.82,
+              "withoutMove": 122.82,
+              "net": 0,
+              "starts": 1,
+              "starterPoints": 0.8
+            }
+          ],
+          "score": 0.05
+        }
+      ],
+      "winners": [
+        "DM"
+      ]
+    }
+  }
 }

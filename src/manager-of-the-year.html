@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Manager Impact Award | DerBruden</title>
+    <title>Manager of the Year | DerBruden</title>
     <meta
       name="description"
       content="How Der Bruden managers changed their season through lineup decisions, waiver moves, and trades."
@@ -58,7 +58,7 @@
         white-space: nowrap;
       }
     </style>
-    <script defer src="./static/js/manager-impact.js?v=3"></script>
+    <script defer src="./static/js/manager-of-the-year.js?v=1"></script>
   </head>
   <body>
     <!--#include file="partials/site-header.html" -->
@@ -66,21 +66,21 @@
     <main id="main">
       <header class="award-hero">
         <p class="award-label">Der Bruden League Award</p>
-        <h1>Manager Impact Award</h1>
+        <h1>Manager of the Year</h1>
         <p>Who changed their season the most through lineup calls, waiver moves, and trades?</p>
       </header>
       <div class="award-toolbar">
-        <label for="impact-season">Season</label>
-        <select id="impact-season" disabled></select>
+        <label for="moty-season">Season</label>
+        <select id="moty-season" disabled></select>
       </div>
-      <p id="impact-status" role="status">Loading manager impact data…</p>
+      <p id="moty-status" role="status">Loading Manager of the Year data…</p>
       <noscript><p>Enable JavaScript to load the leaderboard and matchup receipts.</p></noscript>
-      <section id="impact-leaderboard" class="award-panel" aria-labelledby="impact-heading" hidden>
-        <h2 id="impact-heading">Leaderboard</h2>
+      <section id="moty-leaderboard" class="award-panel" aria-labelledby="moty-heading" hidden>
+        <h2 id="moty-heading">Leaderboard</h2>
         <div class="table-container">
           <table class="stats-table">
             <caption class="visually-hidden">
-              Manager impact by owner
+              Manager of the Year standings by owner
             </caption>
             <thead>
               <tr>
@@ -95,18 +95,18 @@
                 <th scope="col" class="number">Award score</th>
               </tr>
             </thead>
-            <tbody id="impact-rows"></tbody>
+            <tbody id="moty-rows"></tbody>
           </table>
         </div>
       </section>
-      <section id="impact-receipts" class="award-panel" aria-labelledby="receipts-heading" hidden>
+      <section id="moty-receipts" class="award-panel" aria-labelledby="receipts-heading" hidden>
         <h2 id="receipts-heading">Receipts</h2>
         <p class="section-note">
           See matchup scores, estimated roster changes, and draft what-ifs. Draft regret is the largest regular-season
           points gain among the published non-keeper swaps within the draft replay’s pick window. It does not affect the
           award.
         </p>
-        <div id="impact-details"></div>
+        <div id="moty-details"></div>
       </section>
       <section class="award-panel" aria-labelledby="method-heading">
         <h2 id="method-heading">How it works</h2>
@@ -130,7 +130,7 @@
             count.
           </dd>
         </dl>
-        <p class="section-note" id="impact-formula">
+        <p class="section-note" id="moty-formula">
           Scoring: +0.25 per perfect lineup, +1 per perfect flip, −1 per avoidable loss, +1 per 50 net roster points, +2
           for a playoff berth, and +1.5 per playoff win. Everyone is eligible.
         </p>

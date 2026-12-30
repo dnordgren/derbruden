@@ -2,11 +2,11 @@
 // seasons predating the award. It never estimates a perfect flip from a count.
 ;(async () => {
   const el = id => document.getElementById(id)
-  const select = el('impact-season')
-  const status = el('impact-status')
-  const leaderboard = el('impact-leaderboard')
-  const receipts = el('impact-receipts')
-  const defaultFormula = el('impact-formula').textContent.trim()
+  const select = el('moty-season')
+  const status = el('moty-status')
+  const leaderboard = el('moty-leaderboard')
+  const receipts = el('moty-receipts')
+  const defaultFormula = el('moty-formula').textContent.trim()
   const get = async file => {
     const response = await fetch(`./static/data/${file}.json`)
     if (!response.ok) throw new Error(`Couldn't load ${file}`)
@@ -24,7 +24,7 @@
   }
 
   const [awards, sit, race, draft] = await Promise.all([
-    get('manager-impact').catch(() => ({ seasons: {} })),
+    get('manager-of-the-year').catch(() => ({ seasons: {} })),
     get('sit-start').catch(() => null),
     get('playoff-race').catch(() => null),
     get('draft-what-if').catch(() => null),
@@ -33,7 +33,7 @@
     (a, b) => b - a
   )
   if (!seasons.length) {
-    status.textContent = 'Manager impact data is unavailable. Try refreshing the page.'
+    status.textContent = 'Manager of the Year data is unavailable. Try refreshing the page.'
     return
   }
 
@@ -124,14 +124,14 @@
           }.`
     status.textContent = byline
     const weights = award?.weights
-    el('impact-formula').textContent = weights
+    el('moty-formula').textContent = weights
       ? `Scoring: +${weights.perfect} per perfect lineup, +${weights.flip} per perfect flip, ${weights.avoidable} per avoidable loss, +1 per ${weights.rosterPoints} net roster points, +${weights.berth} for a playoff berth, and +${weights.playoffWin} per playoff win. Everyone is eligible.`
       : defaultFormula
     leaderboard.hidden = rows.length === 0
     receipts.hidden = !rows.some(r => r.lineup?.length || r.moves?.length || draftOwners.has(r.owner))
 
-    const body = el('impact-rows')
-    const details = el('impact-details')
+    const body = el('moty-rows')
+    const details = el('moty-details')
     body.replaceChildren()
     details.replaceChildren()
     for (const r of rows) {

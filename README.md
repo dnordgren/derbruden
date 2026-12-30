@@ -14,10 +14,10 @@ macOS:
 brew install cweb
 ```
 
-### Manager Impact Award
+### Manager of the Year
 
-See [scoring, roster replay, and data review](docs/manager-impact.md). Run
-`make manager-impact IMPACT_ARGS="2026 --dry-run"` to check coverage without writing data.
+See [scoring, roster replay, and data review](docs/manager-of-the-year.md). Run
+`make manager-of-the-year MOTY_ARGS="2026 --dry-run"` to check coverage without writing data.
 
 ### Generate stats
 

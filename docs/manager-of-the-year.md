@@ -1,6 +1,6 @@
-# Manager Impact Award
+# Manager of the Year
 
-[Manager Award](../src/manager-impact.html) starts with the 2026 season. The season selector also shows older sit/start data, but those seasons are not award seasons. The 2026 page can show published lineup counts and Manager Wins Added receipts before a full replay exists. Those receipts are **not** proof that a stolen win used a perfect lineup.
+[Manager of the Year](../src/manager-of-the-year.html) starts with the 2026 season. The season selector also shows older sit/start data, but those seasons are not award seasons. The 2026 page can show published lineup counts and Manager Wins Added receipts before a full replay exists. Those receipts are **not** proof that a stolen win used a perfect lineup.
 
 ## Scoring
 
@@ -38,7 +38,7 @@ optimal redraft. No change to award scoring or eligibility.
 
 1. Install dependencies with `npm ci`. Use a signed-in session's `ESPN_S2` and `SWID` in git-ignored `scripts/.env`, or set them in the environment. Do not commit cookies.
 2. Review the checked-in waiver and trade ledgers for the target season. Refresh waivers with `make waivers` as needed. Compare accepted trades against ESPN and available first-party records (e.g. archived trade messages and weekly roster snapshots); no missing or ambiguous trade terms should be filled in by guessing. ESPN ages transactions out of the response.
-3. Run `make manager-impact IMPACT_ARGS="2026 --dry-run"` to see coverage counts. Run `make manager-impact IMPACT_ARGS=2026` to write a provisional replay. Once ledger completeness is independently verified, add `--verified-ledgers`; missing lineups, unresolved transactions or ungraded roster-weeks still withhold scores.
-4. Review the resulting `static/data/manager-impact.json` and run `make build`. The normal site deploy serves that data with revalidation; generating or building the page does not deploy it.
+3. Run `make manager-of-the-year MOTY_ARGS="2026 --dry-run"` to see coverage counts. Run `make manager-of-the-year MOTY_ARGS=2026` to write a provisional replay. Once ledger completeness is independently verified, add `--verified-ledgers`; missing lineups, unresolved transactions or ungraded roster-weeks still withhold scores.
+4. Review the resulting `static/data/manager-of-the-year.json` and run `make build`. The normal site deploy serves that data with revalidation; generating or building the page does not deploy it.
 
 Future seasons can be added to the award archive with the same command while their ledgers are current. The award is not scheduled to publish automatically.

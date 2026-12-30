@@ -1,13 +1,13 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import {
-  buildImpact,
+  buildManagerOfTheYear,
   kickoffByWeek,
   ledgerMoves,
   readWeek,
   replayWeek,
   rosterDropMoves,
-} from './generate-manager-impact.mjs'
+} from './generate-manager-of-the-year.mjs'
 
 const starter = (playerId, points, lineupSlotId = 0) => ({ playerId, points, lineupSlotId, elig: [0] })
 const move = (kind, adds, drops, date) => ({
@@ -278,7 +278,7 @@ function fixture() {
 }
 
 test('playoff bonuses apply only to the winners bracket, but a non-playoff manager can win', () => {
-  const result = buildImpact(fixture())
+  const result = buildManagerOfTheYear(fixture())
   const [first, second, ...rest] = result.rows
   assert.equal(result.finished, true)
   assert.deepEqual(result.winners, ['GM'])
@@ -297,12 +297,12 @@ test('playoff bonuses apply only to the winners bracket, but a non-playoff manag
 test('incomplete move or lineup coverage withholds scores and awards; unfinished brackets withhold only awards', () => {
   const args = fixture()
   for (const patch of [{ verified: false }, { unresolved: 1 }, { weeks: new Map() }]) {
-    const result = buildImpact({ ...args, ...patch })
+    const result = buildManagerOfTheYear({ ...args, ...patch })
     assert.equal(result.complete, false)
     assert.ok(result.rows.every(r => r.score === null))
     assert.deepEqual(result.winners, [])
   }
-  const live = buildImpact({ ...args, throughPeriod: 2 })
+  const live = buildManagerOfTheYear({ ...args, throughPeriod: 2 })
   assert.equal(live.complete, true)
   assert.equal(live.finished, false)
   assert.deepEqual(live.winners, [])

@@ -216,7 +216,7 @@ export function readWeek(week, roster, pool = []) {
   return { teams, players }
 }
 
-export function buildImpact({ season, league, weeks, starts, moves, unresolved, verified, throughPeriod }) {
+export function buildManagerOfTheYear({ season, league, weeks, starts, moves, unresolved, verified, throughPeriod }) {
   const counts = league.settings?.rosterSettings?.lineupSlotCounts
   if (!counts) throw new Error('ESPN lineup slot counts missing')
   const slots = starterSlotList(counts)
@@ -383,13 +383,13 @@ export function buildImpact({ season, league, weeks, starts, moves, unresolved, 
 
 export async function main(args = process.argv.slice(2), fetchImpl = globalThis.fetch) {
   if (args.some(arg => !/^\d{4}$/.test(arg) && !['--dry-run', '--verified-ledgers'].includes(arg))) {
-    throw new Error('Usage: generate-manager-impact.mjs [season] [--dry-run] [--verified-ledgers]')
+    throw new Error('Usage: generate-manager-of-the-year.mjs [season] [--dry-run] [--verified-ledgers]')
   }
   const season = Number(args.find(a => /^\d{4}$/.test(a))) || FIRST_SEASON
   if (season < FIRST_SEASON) throw new Error('Award replays start in 2026')
   applyEnvFile(path.join(root, 'scripts/.env'))
   applyEnvFile(path.join(root, '.env'))
-  const headers = espnAuthHeaders(process.env, 'derbruden.com manager impact generator')
+  const headers = espnAuthHeaders(process.env, 'derbruden.com manager of the year generator')
   const url = seasonLeagueUrl(season)
   const read = (u, h = headers) => fetchJson(fetchImpl, u, { headers: h })
   const [league, nfl] = await Promise.all([
@@ -454,7 +454,7 @@ export async function main(args = process.argv.slice(2), fetchImpl = globalThis.
     }
     weeks.set(week, readWeek(week, roster, pool))
   }
-  const result = buildImpact({
+  const result = buildManagerOfTheYear({
     season,
     league,
     weeks,
@@ -466,13 +466,13 @@ export async function main(args = process.argv.slice(2), fetchImpl = globalThis.
       args.includes('--verified-ledgers') && draftDate > 0 && waivers.season === season && trades.season === season,
   })
   if (!args.includes('--dry-run')) {
-    const file = path.join(dataDir, 'manager-impact.json')
+    const file = path.join(dataDir, 'manager-of-the-year.json')
     const archive = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { seasons: {} }
     archive.seasons[season] = result
     writeJsonAtomic(file, archive)
   }
   console.log(
-    `Manager Impact ${season}: ${result.rows.length} managers; ${result.complete ? 'scored' : 'provisional'}; ` +
+    `Manager of the Year ${season}: ${result.rows.length} managers; ${result.complete ? 'scored' : 'provisional'}; ` +
       `ledgers verified: ${result.verified}; ${result.missingLineups} missing lineups, ` +
       `${result.unresolved} unresolved moves, ${result.ungraded} ungraded roster checks`
   )

@@ -14,6 +14,11 @@ macOS:
 brew install cweb
 ```
 
+### Manager of the Year
+
+See [scoring, roster replay, and data review](docs/manager-of-the-year.md). Run
+`make manager-of-the-year MOTY_ARGS="2026 --dry-run"` to check coverage without writing data.
+
 ### Generate stats
 
 #### Owners table index

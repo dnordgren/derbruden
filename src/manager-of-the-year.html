@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manager of the Year | DerBruden</title>
+    <meta name="description" content="Peak effort, silver medal. Congrats on caring the most." />
+    <meta property="og:title" content="Manager of the Year" />
+    <meta property="og:description" content="Peak effort, silver medal. Congrats on caring the most." />
+    <meta property="og:url" content="https://derbruden.com/manager-of-the-year.html" />
+    <meta property="og:image" content="https://derbruden.com/static/img/league-logo.webp?v=1" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Manager of the Year" />
+    <meta name="twitter:description" content="Peak effort, silver medal. Congrats on caring the most." />
+    <meta name="twitter:image" content="https://derbruden.com/static/img/league-logo.webp?v=1" />
+    <!--#include file="partials/head-common.html" -->
+    <style>
+      .award-hero {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 1.25rem;
+      }
+      .award-label {
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .award-toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        align-items: center;
+        margin-block: 1rem;
+      }
+      .award-toolbar label {
+        font-weight: 700;
+      }
+      .award-toolbar select {
+        font: inherit;
+        color: inherit;
+        background: var(--surface);
+        padding: 0.25rem 0.5rem;
+      }
+      .award-panel {
+        margin-block: 1.25rem;
+        border: 1px solid var(--line);
+        border-radius: 0.5rem;
+        padding: 1rem;
+      }
+      .award-panel > :first-child {
+        margin-top: 0;
+      }
+      .award-panel > :last-child {
+        margin-bottom: 0;
+      }
+      .award-panel details + details {
+        margin-top: 0.75rem;
+      }
+      .award-panel summary {
+        cursor: pointer;
+        font-weight: 700;
+      }
+      .award-panel .move-group {
+        margin-top: 0.45rem;
+        margin-left: 0.75rem;
+      }
+      .award-panel .move-group > summary {
+        font-weight: 400;
+      }
+      .award-panel .move-group ul {
+        margin-block: 0.35rem 0.5rem;
+      }
+      .award-panel .stats-table td:first-child {
+        white-space: nowrap;
+      }
+    </style>
+    <script defer src="./static/js/manager-of-the-year.js?v=3"></script>
+  </head>
+  <body>
+    <!--#include file="partials/site-header.html" -->
+    <!--#include file="partials/nav.html" -->
+    <main id="main">
+      <header class="award-hero">
+        <p class="award-label">Der Bruden League Award</p>
+        <h1>Manager of the Year</h1>
+        <p>Who changed their season the most through lineup calls, waiver moves, and trades?</p>
+      </header>
+      <div class="award-toolbar">
+        <label for="moty-season">Season</label>
+        <select id="moty-season" disabled></select>
+      </div>
+      <p id="moty-status" role="status">Loading Manager of the Year data…</p>
+      <noscript><p>Enable JavaScript to load the leaderboard and matchup receipts.</p></noscript>
+      <section id="moty-leaderboard" class="award-panel" aria-labelledby="moty-heading" hidden>
+        <h2 id="moty-heading">Leaderboard</h2>
+        <div class="table-container">
+          <table class="stats-table">
+            <caption class="visually-hidden">
+              Manager of the Year standings by owner
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Owner</th>
+                <th scope="col" class="number">Award score</th>
+                <th scope="col" class="number">Eff%</th>
+                <th scope="col" class="number">Perfect</th>
+                <th scope="col" class="number">Perfect flips</th>
+                <th scope="col" class="number">Avoidable losses</th>
+                <th scope="col" class="number">Waiver net</th>
+                <th scope="col" class="number">Trade net</th>
+                <th scope="col">Playoffs</th>
+              </tr>
+            </thead>
+            <tbody id="moty-rows"></tbody>
+          </table>
+        </div>
+      </section>
+      <section id="moty-receipts" class="award-panel" aria-labelledby="receipts-heading" hidden>
+        <h2 id="receipts-heading">Receipts</h2>
+        <p class="section-note">
+          See matchup scores, estimated roster changes, and draft what-ifs. Draft regret is the largest regular-season
+          points gain among the published non-keeper swaps within the draft replay’s pick window. It does not affect the
+          award.
+        </p>
+        <div id="moty-details"></div>
+      </section>
+      <section class="award-panel" aria-labelledby="method-heading">
+        <h2 id="method-heading">How it works</h2>
+        <dl>
+          <dt><strong>Lineup calls</strong></dt>
+          <dd>
+            A perfect lineup scores the maximum possible from that week's roster. A perfect flip is a win where
+            league-average lineup efficiency on that same roster would have lost. An avoidable loss is the reverse: an
+            average lineup would have won. Ties don't count as flips.
+          </dd>
+          <dt><strong>Roster moves</strong></dt>
+          <dd>
+            Waiver and trade net are estimated points gained or lost versus keeping the old roster. The replay compares
+            optimal legal lineups so it doesn't count the same start/sit decision again. Only full regular-season weeks
+            are credited; draft picks and consolation games are excluded. Pending or unverified moves aren't scored as
+            zero.
+          </dd>
+          <dt><strong>Season finish</strong></dt>
+          <dd>
+            Reaching the championship bracket and winning games in it count toward the award. Consolation, placement
+            (3rd/5th), and bye weeks don't count.
+          </dd>
+        </dl>
+        <p class="section-note" id="moty-formula">
+          Scoring: +0.25 per perfect lineup, +1 per perfect flip, −1 per avoidable loss, +1 per 50 net roster points, +2
+          for a playoff berth, and +1.5 per playoff win. Everyone is eligible.
+        </p>
+        <p>
+          <a href="./sit-start.html">Full sit/start and Manager Wins Added stats</a> ·
+          <a href="./transactions.html">Transaction history</a>
+        </p>
+      </section>
+    </main>
+    <!--#include file="partials/footer.html" -->
+  </body>
+</html>

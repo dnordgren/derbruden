@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-30T20:28:24.138Z",
+  "updated": "2026-12-30T18:52:04.746Z",
   "order": [
     {
       "rank": 1,
@@ -116,6 +116,10 @@
         "Jalen Coker"
       ],
       "drops": [],
+      "addIds": [
+        4695883
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -131,6 +135,12 @@
       "drops": [
         "Brenton Strange"
       ],
+      "addIds": [
+        4686728
+      ],
+      "dropIds": [
+        4430539
+      ],
       "bid": null
     },
     {
@@ -144,6 +154,10 @@
         "Makai Lemon"
       ],
       "drops": [],
+      "addIds": [
+        4870795
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -157,6 +171,10 @@
         "Justin Herbert"
       ],
       "drops": [],
+      "addIds": [
+        4038941
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -171,6 +189,12 @@
       ],
       "drops": [
         "Jacory Croskey-Merritt"
+      ],
+      "addIds": [
+        -16008
+      ],
+      "dropIds": [
+        4575131
       ],
       "bid": null
     },
@@ -187,6 +211,12 @@
       "drops": [
         "Chicago Bears D/ST"
       ],
+      "addIds": [
+        -16018
+      ],
+      "dropIds": [
+        -16003
+      ],
       "bid": null
     },
     {
@@ -201,6 +231,12 @@
       ],
       "drops": [
         "Jalen Coker"
+      ],
+      "addIds": [
+        4837248
+      ],
+      "dropIds": [
+        4695883
       ],
       "bid": null
     },
@@ -217,6 +253,12 @@
       "drops": [
         "Sione Vaki"
       ],
+      "addIds": [
+        4426338
+      ],
+      "dropIds": [
+        4912274
+      ],
       "bid": null
     },
     {
@@ -230,6 +272,10 @@
         "Raheim Sanders"
       ],
       "drops": [],
+      "addIds": [
+        4601080
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -244,6 +290,12 @@
       ],
       "drops": [
         "Jacksonville Jaguars D/ST"
+      ],
+      "addIds": [
+        -16034
+      ],
+      "dropIds": [
+        -16030
       ],
       "bid": null
     },
@@ -260,6 +312,12 @@
       "drops": [
         "Dominic Zvada"
       ],
+      "addIds": [
+        5081335
+      ],
+      "dropIds": [
+        5082424
+      ],
       "bid": null
     },
     {
@@ -273,6 +331,10 @@
         "New York Giants D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16019
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -286,6 +348,10 @@
         "New York Jets D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16020
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -301,6 +367,12 @@
       "drops": [
         "AJ Barner"
       ],
+      "addIds": [
+        4430871
+      ],
+      "dropIds": [
+        4576297
+      ],
       "bid": null
     },
     {
@@ -314,6 +386,10 @@
         "Kansas City Chiefs D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16012
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -328,6 +404,12 @@
       ],
       "drops": [
         "Houston Texans D/ST"
+      ],
+      "addIds": [
+        -16029
+      ],
+      "dropIds": [
+        -16034
       ],
       "bid": null
     },
@@ -345,6 +427,13 @@
         "Xavier Worthy",
         "Kenny Gainwell"
       ],
+      "addIds": [
+        4243331
+      ],
+      "dropIds": [
+        4683062,
+        4371733
+      ],
       "bid": null
     },
     {
@@ -360,6 +449,12 @@
       "drops": [
         "Buffalo Bills D/ST"
       ],
+      "addIds": [
+        -16030
+      ],
+      "dropIds": [
+        -16002
+      ],
       "bid": null
     },
     {
@@ -373,6 +468,10 @@
         "Dylan Sampson"
       ],
       "drops": [],
+      "addIds": [
+        5081397
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -386,6 +485,10 @@
         "Ameer Abdullah"
       ],
       "drops": [],
+      "addIds": [
+        2576336
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -401,6 +504,12 @@
       "drops": [
         "Austin Ekeler"
       ],
+      "addIds": [
+        3116385
+      ],
+      "dropIds": [
+        3068267
+      ],
       "bid": null
     },
     {
@@ -414,6 +523,10 @@
         "Las Vegas Raiders D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16013
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -427,6 +540,10 @@
         "Woody Marks"
       ],
       "drops": [],
+      "addIds": [
+        4429059
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -443,6 +560,13 @@
         "Deshaun Watson",
         "Brandon Aubrey"
       ],
+      "addIds": [
+        3124679
+      ],
+      "dropIds": [
+        3122840,
+        3953687
+      ],
       "bid": null
     },
     {
@@ -456,6 +580,10 @@
         "Shedeur Sanders"
       ],
       "drops": [],
+      "addIds": [
+        4432762
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -469,6 +597,10 @@
         "Baker Mayfield"
       ],
       "drops": [],
+      "addIds": [
+        3052587
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -482,6 +614,10 @@
         "Pat Bryant"
       ],
       "drops": [],
+      "addIds": [
+        4600981
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -497,6 +633,12 @@
       "drops": [
         "Drew Stevens"
       ],
+      "addIds": [
+        4361529
+      ],
+      "dropIds": [
+        5081335
+      ],
       "bid": null
     },
     {
@@ -510,6 +652,10 @@
         "Sione Vaki"
       ],
       "drops": [],
+      "addIds": [
+        4912274
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -524,6 +670,12 @@
       ],
       "drops": [
         "Jordyn Tyson"
+      ],
+      "addIds": [
+        4887558
+      ],
+      "dropIds": [
+        4880281
       ],
       "bid": null
     },
@@ -540,6 +692,12 @@
       "drops": [
         "Chris Rodriguez Jr."
       ],
+      "addIds": [
+        4038441
+      ],
+      "dropIds": [
+        4362619
+      ],
       "bid": null
     },
     {
@@ -555,6 +713,12 @@
       "drops": [
         "Devin Singletary"
       ],
+      "addIds": [
+        4576297
+      ],
+      "dropIds": [
+        4040761
+      ],
       "bid": null
     },
     {
@@ -568,6 +732,10 @@
         "Keenan Allen"
       ],
       "drops": [],
+      "addIds": [
+        15818
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -581,6 +749,10 @@
         "Samaje Perine"
       ],
       "drops": [],
+      "addIds": [
+        3116389
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -594,6 +766,10 @@
         "Devin Singletary"
       ],
       "drops": [],
+      "addIds": [
+        4040761
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -607,6 +783,10 @@
         "Makai Lemon"
       ],
       "drops": [],
+      "addIds": [
+        4870795
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -620,6 +800,10 @@
         "Cooper Kupp"
       ],
       "drops": [],
+      "addIds": [
+        2977187
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -634,6 +818,12 @@
       ],
       "drops": [
         "Makai Lemon"
+      ],
+      "addIds": [
+        4373678
+      ],
+      "dropIds": [
+        4870795
       ],
       "bid": null
     },
@@ -650,6 +840,12 @@
       "drops": [
         "Kaelon Black"
       ],
+      "addIds": [
+        4682648
+      ],
+      "dropIds": [
+        4696044
+      ],
       "bid": null
     },
     {
@@ -664,6 +860,12 @@
       ],
       "drops": [
         "Samaje Perine"
+      ],
+      "addIds": [
+        5081335
+      ],
+      "dropIds": [
+        3116389
       ],
       "bid": null
     },
@@ -680,6 +882,12 @@
       "drops": [
         "Dallas Goedert"
       ],
+      "addIds": [
+        4360248
+      ],
+      "dropIds": [
+        3121023
+      ],
       "bid": null
     },
     {
@@ -694,6 +902,12 @@
       ],
       "drops": [
         "Khalil Shakir"
+      ],
+      "addIds": [
+        4360438
+      ],
+      "dropIds": [
+        4373678
       ],
       "bid": null
     },
@@ -710,6 +924,12 @@
       "drops": [
         "New York Giants D/ST"
       ],
+      "addIds": [
+        -16034
+      ],
+      "dropIds": [
+        -16019
+      ],
       "bid": null
     },
     {
@@ -724,6 +944,12 @@
       ],
       "drops": [
         "Colston Loveland"
+      ],
+      "addIds": [
+        3046439
+      ],
+      "dropIds": [
+        4723086
       ],
       "bid": null
     },
@@ -740,6 +966,12 @@
       "drops": [
         "Jacksonville Jaguars D/ST"
       ],
+      "addIds": [
+        -16003
+      ],
+      "dropIds": [
+        -16030
+      ],
       "bid": null
     },
     {
@@ -754,6 +986,12 @@
       ],
       "drops": [
         "Antonio Williams"
+      ],
+      "addIds": [
+        4870795
+      ],
+      "dropIds": [
+        5081432
       ],
       "bid": null
     },
@@ -770,6 +1008,12 @@
       "drops": [
         "Ryan Flournoy"
       ],
+      "addIds": [
+        4879194
+      ],
+      "dropIds": [
+        5083754
+      ],
       "bid": null
     },
     {
@@ -783,6 +1027,10 @@
         "Sam Darnold"
       ],
       "drops": [],
+      "addIds": [
+        3912547
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -797,6 +1045,12 @@
       ],
       "drops": [
         "Keenan Allen"
+      ],
+      "addIds": [
+        4710714
+      ],
+      "dropIds": [
+        15818
       ],
       "bid": null
     },
@@ -813,6 +1067,12 @@
       "drops": [
         "Tyler Shough"
       ],
+      "addIds": [
+        -16021
+      ],
+      "dropIds": [
+        4360689
+      ],
       "bid": null
     },
     {
@@ -828,6 +1088,12 @@
       "drops": [
         "Brandon Aiyuk"
       ],
+      "addIds": [
+        4688380
+      ],
+      "dropIds": [
+        4360438
+      ],
       "bid": null
     },
     {
@@ -841,6 +1107,10 @@
         "Joe Milton III"
       ],
       "drops": [],
+      "addIds": [
+        4360698
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -856,6 +1126,12 @@
       "drops": [
         "Woody Marks"
       ],
+      "addIds": [
+        -16009
+      ],
+      "dropIds": [
+        4429059
+      ],
       "bid": null
     },
     {
@@ -869,6 +1145,10 @@
         "J.J. McCarthy"
       ],
       "drops": [],
+      "addIds": [
+        4433970
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -883,6 +1163,12 @@
       ],
       "drops": [
         "Max Hurleman"
+      ],
+      "addIds": [
+        -16024
+      ],
+      "dropIds": [
+        4694237
       ],
       "bid": null
     },
@@ -899,6 +1185,12 @@
       "drops": [
         "Baltimore Ravens D/ST"
       ],
+      "addIds": [
+        -16019
+      ],
+      "dropIds": [
+        -16033
+      ],
       "bid": null
     },
     {
@@ -913,6 +1205,12 @@
       ],
       "drops": [
         "Hunter Henry"
+      ],
+      "addIds": [
+        4360438
+      ],
+      "dropIds": [
+        3046439
       ],
       "bid": null
     },
@@ -929,6 +1227,12 @@
       "drops": [
         "Alvin Kamara"
       ],
+      "addIds": [
+        3116389
+      ],
+      "dropIds": [
+        3054850
+      ],
       "bid": null
     },
     {
@@ -943,6 +1247,12 @@
       ],
       "drops": [
         "J.J. McCarthy"
+      ],
+      "addIds": [
+        3068267
+      ],
+      "dropIds": [
+        4433970
       ],
       "bid": null
     },
@@ -959,6 +1269,12 @@
       "drops": [
         "Darren Waller"
       ],
+      "addIds": [
+        3122840
+      ],
+      "dropIds": [
+        2576925
+      ],
       "bid": null
     },
     {
@@ -973,6 +1289,12 @@
       ],
       "drops": [
         "MarShawn Lloyd"
+      ],
+      "addIds": [
+        4694237
+      ],
+      "dropIds": [
+        4429023
       ],
       "bid": null
     },
@@ -989,6 +1311,12 @@
       "drops": [
         "Kimani Vidal"
       ],
+      "addIds": [
+        4433970
+      ],
+      "dropIds": [
+        4430968
+      ],
       "bid": null
     },
     {
@@ -1003,6 +1331,12 @@
       ],
       "drops": [
         "Tank Dell"
+      ],
+      "addIds": [
+        5081432
+      ],
+      "dropIds": [
+        4366031
       ],
       "bid": null
     },
@@ -1019,6 +1353,12 @@
       "drops": [
         "J.K. Dobbins"
       ],
+      "addIds": [
+        4362619
+      ],
+      "dropIds": [
+        4241985
+      ],
       "bid": null
     },
     {
@@ -1033,6 +1373,12 @@
       ],
       "drops": [
         "Kansas City Chiefs D/ST"
+      ],
+      "addIds": [
+        -16028
+      ],
+      "dropIds": [
+        -16012
       ],
       "bid": null
     },
@@ -1049,6 +1395,12 @@
       "drops": [
         "Chris Boswell"
       ],
+      "addIds": [
+        15818
+      ],
+      "dropIds": [
+        17372
+      ],
       "bid": null
     },
     {
@@ -1063,6 +1415,12 @@
       ],
       "drops": [
         "Corey Kiner"
+      ],
+      "addIds": [
+        4371733
+      ],
+      "dropIds": [
+        4431431
       ],
       "bid": null
     },
@@ -1079,6 +1437,12 @@
       "drops": [
         "Adonai Mitchell"
       ],
+      "addIds": [
+        4360635
+      ],
+      "dropIds": [
+        4597500
+      ],
       "bid": null
     },
     {
@@ -1093,6 +1457,12 @@
       ],
       "drops": [
         "Chris Rodriguez Jr."
+      ],
+      "addIds": [
+        4575131
+      ],
+      "dropIds": [
+        4362619
       ],
       "bid": null
     },
@@ -1109,6 +1479,12 @@
       "drops": [
         "Chig Okonkwo"
       ],
+      "addIds": [
+        4869645
+      ],
+      "dropIds": [
+        4360635
+      ],
       "bid": null
     },
     {
@@ -1123,6 +1499,12 @@
       ],
       "drops": [
         "DeMario Douglas"
+      ],
+      "addIds": [
+        5083754
+      ],
+      "dropIds": [
+        4427095
       ],
       "bid": null
     },
@@ -1139,6 +1521,12 @@
       "drops": [
         "Ryan Flournoy"
       ],
+      "addIds": [
+        4686422
+      ],
+      "dropIds": [
+        5083754
+      ],
       "bid": null
     },
     {
@@ -1154,6 +1542,12 @@
       "drops": [
         "Audric Estime"
       ],
+      "addIds": [
+        4360635
+      ],
+      "dropIds": [
+        4569682
+      ],
       "bid": null
     },
     {
@@ -1167,6 +1561,10 @@
         "Cincinnati Bengals D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16004
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1182,6 +1580,12 @@
       "drops": [
         "Keenan Allen"
       ],
+      "addIds": [
+        4569603
+      ],
+      "dropIds": [
+        15818
+      ],
       "bid": null
     },
     {
@@ -1195,6 +1599,10 @@
         "Ryan Flournoy"
       ],
       "drops": [],
+      "addIds": [
+        5083754
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1209,6 +1617,12 @@
       ],
       "drops": [
         "Omar Cooper Jr."
+      ],
+      "addIds": [
+        4429023
+      ],
+      "dropIds": [
+        4723820
       ],
       "bid": null
     },
@@ -1225,6 +1639,12 @@
       "drops": [
         "Green Bay Packers D/ST"
       ],
+      "addIds": [
+        2576925
+      ],
+      "dropIds": [
+        -16009
+      ],
       "bid": null
     },
     {
@@ -1239,6 +1659,12 @@
       ],
       "drops": [
         "Kenny Gainwell"
+      ],
+      "addIds": [
+        4035538
+      ],
+      "dropIds": [
+        4371733
       ],
       "bid": null
     },
@@ -1255,6 +1681,12 @@
       "drops": [
         "Makai Lemon"
       ],
+      "addIds": [
+        4428718
+      ],
+      "dropIds": [
+        4870795
+      ],
       "bid": null
     },
     {
@@ -1269,6 +1701,12 @@
       ],
       "drops": [
         "Chad Ryland"
+      ],
+      "addIds": [
+        4689936
+      ],
+      "dropIds": [
+        4363538
       ],
       "bid": null
     },
@@ -1285,6 +1723,12 @@
       "drops": [
         "Cincinnati Bengals D/ST"
       ],
+      "addIds": [
+        -16011
+      ],
+      "dropIds": [
+        -16004
+      ],
       "bid": null
     },
     {
@@ -1300,6 +1744,12 @@
       "drops": [
         "David Montgomery"
       ],
+      "addIds": [
+        4688813
+      ],
+      "dropIds": [
+        4035538
+      ],
       "bid": null
     },
     {
@@ -1313,6 +1763,10 @@
         "Chris Rodriguez Jr."
       ],
       "drops": [],
+      "addIds": [
+        4362619
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1328,6 +1782,12 @@
       "drops": [
         "Tre Tucker"
       ],
+      "addIds": [
+        17372
+      ],
+      "dropIds": [
+        4428718
+      ],
       "bid": null
     },
     {
@@ -1341,6 +1801,10 @@
         "Corey Kiner"
       ],
       "drops": [],
+      "addIds": [
+        4431431
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1355,6 +1819,12 @@
       ],
       "drops": [
         "New York Giants D/ST"
+      ],
+      "addIds": [
+        -16002
+      ],
+      "dropIds": [
+        -16019
       ],
       "bid": null
     },
@@ -1371,6 +1841,12 @@
       "drops": [
         "Devin Singletary"
       ],
+      "addIds": [
+        -16014
+      ],
+      "dropIds": [
+        4040761
+      ],
       "bid": null
     },
     {
@@ -1386,6 +1862,12 @@
       "drops": [
         "Cairo Santos"
       ],
+      "addIds": [
+        5082424
+      ],
+      "dropIds": [
+        17427
+      ],
       "bid": null
     },
     {
@@ -1399,6 +1881,10 @@
         "Matthew Stafford"
       ],
       "drops": [],
+      "addIds": [
+        12483
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1413,6 +1899,12 @@
       ],
       "drops": [
         "Germie Bernard"
+      ],
+      "addIds": [
+        -16009
+      ],
+      "dropIds": [
+        4685261
       ],
       "bid": null
     },
@@ -1429,6 +1921,12 @@
       "drops": [
         "Mike Washington Jr."
       ],
+      "addIds": [
+        4373678
+      ],
+      "dropIds": [
+        4686658
+      ],
       "bid": null
     },
     {
@@ -1443,6 +1941,12 @@
       ],
       "drops": [
         "Kendre Miller"
+      ],
+      "addIds": [
+        4366031
+      ],
+      "dropIds": [
+        4599739
       ],
       "bid": null
     },
@@ -1459,6 +1963,12 @@
       "drops": [
         "Chicago Bears D/ST"
       ],
+      "addIds": [
+        -16033
+      ],
+      "dropIds": [
+        -16003
+      ],
       "bid": null
     },
     {
@@ -1474,6 +1984,12 @@
       "drops": [
         "Sam Darnold"
       ],
+      "addIds": [
+        -16025
+      ],
+      "dropIds": [
+        3912547
+      ],
       "bid": null
     },
     {
@@ -1487,6 +2003,10 @@
         "Cincinnati Bengals D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16004
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1501,6 +2021,12 @@
       ],
       "drops": [
         "Brian Robinson Jr."
+      ],
+      "addIds": [
+        4569682
+      ],
+      "dropIds": [
+        4241474
       ],
       "bid": null
     },
@@ -1517,6 +2043,12 @@
       "drops": [
         "Brandon Aiyuk"
       ],
+      "addIds": [
+        4597500
+      ],
+      "dropIds": [
+        4360438
+      ],
       "bid": null
     },
     {
@@ -1530,6 +2062,10 @@
         "Buffalo Bills D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16002
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1543,6 +2079,10 @@
         "Kenny Gainwell"
       ],
       "drops": [],
+      "addIds": [
+        4371733
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1558,6 +2098,12 @@
       "drops": [
         "Josh Downs"
       ],
+      "addIds": [
+        4040761
+      ],
+      "dropIds": [
+        4688813
+      ],
       "bid": null
     },
     {
@@ -1571,6 +2117,10 @@
         "Woody Marks"
       ],
       "drops": [],
+      "addIds": [
+        4429059
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1585,6 +2135,12 @@
       ],
       "drops": [
         "Tez Johnson"
+      ],
+      "addIds": [
+        4360438
+      ],
+      "dropIds": [
+        4608810
       ],
       "bid": null
     },
@@ -1601,6 +2157,12 @@
       "drops": [
         "New England Patriots D/ST"
       ],
+      "addIds": [
+        -16003
+      ],
+      "dropIds": [
+        -16017
+      ],
       "bid": null
     },
     {
@@ -1615,6 +2177,12 @@
       ],
       "drops": [
         "Chris Boswell"
+      ],
+      "addIds": [
+        17427
+      ],
+      "dropIds": [
+        17372
       ],
       "bid": null
     },
@@ -1631,6 +2199,12 @@
       "drops": [
         "Kyle Pitts Sr."
       ],
+      "addIds": [
+        4385690
+      ],
+      "dropIds": [
+        4360248
+      ],
       "bid": null
     },
     {
@@ -1645,6 +2219,12 @@
       ],
       "drops": [
         "Woody Marks"
+      ],
+      "addIds": [
+        4723820
+      ],
+      "dropIds": [
+        4429059
       ],
       "bid": null
     },
@@ -1661,6 +2241,12 @@
       "drops": [
         "Cincinnati Bengals D/ST"
       ],
+      "addIds": [
+        -16019
+      ],
+      "dropIds": [
+        -16004
+      ],
       "bid": null
     },
     {
@@ -1675,6 +2261,12 @@
       ],
       "drops": [
         "Ryan Fitzgerald"
+      ],
+      "addIds": [
+        2971573
+      ],
+      "dropIds": [
+        4568263
       ],
       "bid": null
     },
@@ -1691,6 +2283,12 @@
       "drops": [
         "Emanuel Wilson"
       ],
+      "addIds": [
+        4688813
+      ],
+      "dropIds": [
+        4887558
+      ],
       "bid": null
     },
     {
@@ -1705,6 +2303,12 @@
       ],
       "drops": [
         "Terry McLaurin"
+      ],
+      "addIds": [
+        4569559
+      ],
+      "dropIds": [
+        3121422
       ],
       "bid": null
     },
@@ -1721,6 +2325,12 @@
       "drops": [
         "Seth McGowan"
       ],
+      "addIds": [
+        -16005
+      ],
+      "dropIds": [
+        4686468
+      ],
       "bid": null
     },
     {
@@ -1734,6 +2344,10 @@
         "Bo Nix"
       ],
       "drops": [],
+      "addIds": [
+        4426338
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1747,6 +2361,10 @@
         "Houston Texans D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16034
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1760,6 +2378,10 @@
         "Mike Washington Jr."
       ],
       "drops": [],
+      "addIds": [
+        4686658
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1775,6 +2397,12 @@
       "drops": [
         "Chicago Bears D/ST"
       ],
+      "addIds": [
+        -16028
+      ],
+      "dropIds": [
+        -16003
+      ],
       "bid": null
     },
     {
@@ -1788,6 +2416,10 @@
         "Chad Ryland"
       ],
       "drops": [],
+      "addIds": [
+        4363538
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1801,6 +2433,10 @@
         "Tez Johnson"
       ],
       "drops": [],
+      "addIds": [
+        4608810
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1814,6 +2450,10 @@
         "Corey Kiner"
       ],
       "drops": [],
+      "addIds": [
+        4431431
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1828,6 +2468,12 @@
       ],
       "drops": [
         "Pat Freiermuth"
+      ],
+      "addIds": [
+        4430539
+      ],
+      "dropIds": [
+        4361411
       ],
       "bid": null
     },
@@ -1844,6 +2490,12 @@
       "drops": [
         "Jaydon Blue"
       ],
+      "addIds": [
+        4686468
+      ],
+      "dropIds": [
+        4685279
+      ],
       "bid": null
     },
     {
@@ -1859,6 +2511,12 @@
       "drops": [
         "Houston Texans D/ST"
       ],
+      "addIds": [
+        4870795
+      ],
+      "dropIds": [
+        -16034
+      ],
       "bid": null
     },
     {
@@ -1872,6 +2530,10 @@
         "Houston Texans D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16034
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1885,6 +2547,10 @@
         "Kansas City Chiefs D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16012
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1899,6 +2565,12 @@
       ],
       "drops": [
         "Seth McGowan"
+      ],
+      "addIds": [
+        4429086
+      ],
+      "dropIds": [
+        4686468
       ],
       "bid": null
     },
@@ -1915,6 +2587,12 @@
       "drops": [
         "San Francisco 49ers D/ST"
       ],
+      "addIds": [
+        -16014
+      ],
+      "dropIds": [
+        -16025
+      ],
       "bid": null
     },
     {
@@ -1929,6 +2607,12 @@
       ],
       "drops": [
         "Harrison Butker"
+      ],
+      "addIds": [
+        17372
+      ],
+      "dropIds": [
+        3055899
       ],
       "bid": null
     },
@@ -1945,6 +2629,12 @@
       "drops": [
         "Carolina Panthers D/ST"
       ],
+      "addIds": [
+        -16017
+      ],
+      "dropIds": [
+        -16029
+      ],
       "bid": null
     },
     {
@@ -1960,6 +2650,12 @@
       "drops": [
         "Christian Kirk"
       ],
+      "addIds": [
+        4685279
+      ],
+      "dropIds": [
+        3895856
+      ],
       "bid": null
     },
     {
@@ -1973,6 +2669,10 @@
         "Jacksonville Jaguars D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16030
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -1987,6 +2687,12 @@
       ],
       "drops": [
         "Houston Texans D/ST"
+      ],
+      "addIds": [
+        -16027
+      ],
+      "dropIds": [
+        -16034
       ],
       "bid": null
     },
@@ -2003,6 +2709,12 @@
       "drops": [
         "Cleveland Browns D/ST"
       ],
+      "addIds": [
+        -16004
+      ],
+      "dropIds": [
+        -16005
+      ],
       "bid": null
     },
     {
@@ -2017,6 +2729,12 @@
       ],
       "drops": [
         "Ka'imi Fairbairn"
+      ],
+      "addIds": [
+        3917232
+      ],
+      "dropIds": [
+        2971573
       ],
       "bid": null
     },
@@ -2033,6 +2751,12 @@
       "drops": [
         "Khalil Shakir"
       ],
+      "addIds": [
+        15818
+      ],
+      "dropIds": [
+        4373678
+      ],
       "bid": null
     },
     {
@@ -2047,6 +2771,12 @@
       ],
       "drops": [
         "Aaron Rodgers"
+      ],
+      "addIds": [
+        4696044
+      ],
+      "dropIds": [
+        8439
       ],
       "bid": null
     },
@@ -2063,6 +2793,12 @@
       "drops": [
         "Will Shipley"
       ],
+      "addIds": [
+        4430968
+      ],
+      "dropIds": [
+        4431545
+      ],
       "bid": null
     },
     {
@@ -2078,6 +2814,12 @@
       "drops": [
         "New York Jets D/ST"
       ],
+      "addIds": [
+        4036133
+      ],
+      "dropIds": [
+        -16020
+      ],
       "bid": null
     },
     {
@@ -2091,6 +2833,10 @@
         "Dominic Zvada"
       ],
       "drops": [],
+      "addIds": [
+        5082424
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2104,6 +2850,10 @@
         "Tre Tucker"
       ],
       "drops": [],
+      "addIds": [
+        4428718
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2118,6 +2868,12 @@
       ],
       "drops": [
         "Tyreek Hill"
+      ],
+      "addIds": [
+        3895856
+      ],
+      "dropIds": [
+        3116406
       ],
       "bid": null
     },
@@ -2134,6 +2890,12 @@
       "drops": [
         "Justin Herbert"
       ],
+      "addIds": [
+        14880
+      ],
+      "dropIds": [
+        4038941
+      ],
       "bid": null
     },
     {
@@ -2147,6 +2909,10 @@
         "Seth McGowan"
       ],
       "drops": [],
+      "addIds": [
+        4686468
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2161,6 +2927,12 @@
       ],
       "drops": [
         "Los Angeles Rams D/ST"
+      ],
+      "addIds": [
+        -16029
+      ],
+      "dropIds": [
+        -16014
       ],
       "bid": null
     },
@@ -2177,6 +2949,12 @@
       "drops": [
         "New England Patriots D/ST"
       ],
+      "addIds": [
+        -16020
+      ],
+      "dropIds": [
+        -16017
+      ],
       "bid": null
     },
     {
@@ -2191,6 +2969,12 @@
       ],
       "drops": [
         "Indianapolis Colts D/ST"
+      ],
+      "addIds": [
+        4599739
+      ],
+      "dropIds": [
+        -16011
       ],
       "bid": null
     },
@@ -2207,6 +2991,12 @@
       "drops": [
         "Tyler Loop"
       ],
+      "addIds": [
+        4568263
+      ],
+      "dropIds": [
+        4697745
+      ],
       "bid": null
     },
     {
@@ -2221,6 +3011,12 @@
       ],
       "drops": [
         "Bo Nix"
+      ],
+      "addIds": [
+        8439
+      ],
+      "dropIds": [
+        4426338
       ],
       "bid": null
     },
@@ -2237,6 +3033,12 @@
       "drops": [
         "Kirk Cousins"
       ],
+      "addIds": [
+        17372
+      ],
+      "dropIds": [
+        14880
+      ],
       "bid": null
     },
     {
@@ -2251,6 +3053,12 @@
       ],
       "drops": [
         "Dalton Kincaid"
+      ],
+      "addIds": [
+        4360248
+      ],
+      "dropIds": [
+        4385690
       ],
       "bid": null
     },
@@ -2267,6 +3075,12 @@
       "drops": [
         "MarShawn Lloyd"
       ],
+      "addIds": [
+        4432773
+      ],
+      "dropIds": [
+        4429023
+      ],
       "bid": null
     },
     {
@@ -2281,6 +3095,12 @@
       ],
       "drops": [
         "Kansas City Chiefs D/ST"
+      ],
+      "addIds": [
+        -16005
+      ],
+      "dropIds": [
+        -16012
       ],
       "bid": null
     },
@@ -2297,6 +3117,12 @@
       "drops": [
         "Jacory Croskey-Merritt"
       ],
+      "addIds": [
+        4702555
+      ],
+      "dropIds": [
+        4575131
+      ],
       "bid": null
     },
     {
@@ -2310,6 +3136,10 @@
         "Omar Cooper Jr."
       ],
       "drops": [],
+      "addIds": [
+        4723820
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2325,6 +3155,12 @@
       "drops": [
         "Devaughn Vele"
       ],
+      "addIds": [
+        4427095
+      ],
+      "dropIds": [
+        4569559
+      ],
       "bid": null
     },
     {
@@ -2338,6 +3174,10 @@
         "C.J. Stroud"
       ],
       "drops": [],
+      "addIds": [
+        4432577
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2352,6 +3192,12 @@
       ],
       "drops": [
         "Michael Pittman Jr."
+      ],
+      "addIds": [
+        4685261
+      ],
+      "dropIds": [
+        4035687
       ],
       "bid": null
     },
@@ -2368,6 +3214,12 @@
       "drops": [
         "Evan McPherson"
       ],
+      "addIds": [
+        16731
+      ],
+      "dropIds": [
+        4360234
+      ],
       "bid": null
     },
     {
@@ -2382,6 +3234,12 @@
       ],
       "drops": [
         "Josh Downs"
+      ],
+      "addIds": [
+        4697815
+      ],
+      "dropIds": [
+        4688813
       ],
       "bid": null
     },
@@ -2398,6 +3256,12 @@
       "drops": [
         "Rachaad White"
       ],
+      "addIds": [
+        4373626
+      ],
+      "dropIds": [
+        4697815
+      ],
       "bid": null
     },
     {
@@ -2412,6 +3276,12 @@
       ],
       "drops": [
         "Jake Bates"
+      ],
+      "addIds": [
+        5081397
+      ],
+      "dropIds": [
+        4689936
       ],
       "bid": null
     },
@@ -2428,6 +3298,12 @@
       "drops": [
         "Dontayvion Wicks"
       ],
+      "addIds": [
+        4688813
+      ],
+      "dropIds": [
+        4428850
+      ],
       "bid": null
     },
     {
@@ -2441,6 +3317,10 @@
         "Blake Grupe"
       ],
       "drops": [],
+      "addIds": [
+        4259619
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2455,6 +3335,12 @@
       ],
       "drops": [
         "Romeo Doubs"
+      ],
+      "addIds": [
+        4360238
+      ],
+      "dropIds": [
+        4361432
       ],
       "bid": null
     },
@@ -2471,6 +3357,12 @@
       "drops": [
         "Keon Coleman"
       ],
+      "addIds": [
+        -16011
+      ],
+      "dropIds": [
+        4635008
+      ],
       "bid": null
     },
     {
@@ -2485,6 +3377,12 @@
       ],
       "drops": [
         "Brian Thomas Jr."
+      ],
+      "addIds": [
+        4569587
+      ],
+      "dropIds": [
+        4432773
       ],
       "bid": null
     },
@@ -2501,6 +3399,12 @@
       "drops": [
         "Mike Gesicki"
       ],
+      "addIds": [
+        4360234
+      ],
+      "dropIds": [
+        3116164
+      ],
       "bid": null
     },
     {
@@ -2515,6 +3419,12 @@
       ],
       "drops": [
         "T.J. Hockenson"
+      ],
+      "addIds": [
+        4361411
+      ],
+      "dropIds": [
+        4036133
       ],
       "bid": null
     },
@@ -2531,6 +3441,12 @@
       "drops": [
         "Tyjae Spears"
       ],
+      "addIds": [
+        3046439
+      ],
+      "dropIds": [
+        4428557
+      ],
       "bid": null
     },
     {
@@ -2545,6 +3461,12 @@
       ],
       "drops": [
         "Jake Ferguson"
+      ],
+      "addIds": [
+        4429096
+      ],
+      "dropIds": [
+        4242355
       ],
       "bid": null
     },
@@ -2561,6 +3483,12 @@
       "drops": [
         "Harrison Mevis"
       ],
+      "addIds": [
+        3055899
+      ],
+      "dropIds": [
+        4574716
+      ],
       "bid": null
     },
     {
@@ -2575,6 +3503,12 @@
       ],
       "drops": [
         "Jacksonville Jaguars D/ST"
+      ],
+      "addIds": [
+        14880
+      ],
+      "dropIds": [
+        -16030
       ],
       "bid": null
     },
@@ -2591,6 +3525,12 @@
       "drops": [
         "Josh Downs"
       ],
+      "addIds": [
+        5082424
+      ],
+      "dropIds": [
+        4688813
+      ],
       "bid": null
     },
     {
@@ -2605,6 +3545,12 @@
       ],
       "drops": [
         "Cincinnati Bengals D/ST"
+      ],
+      "addIds": [
+        -16012
+      ],
+      "dropIds": [
+        -16004
       ],
       "bid": null
     },
@@ -2621,6 +3567,12 @@
       "drops": [
         "Evan McPherson"
       ],
+      "addIds": [
+        4697745
+      ],
+      "dropIds": [
+        4360234
+      ],
       "bid": null
     },
     {
@@ -2635,6 +3587,12 @@
       ],
       "drops": [
         "Sione Vaki"
+      ],
+      "addIds": [
+        -16025
+      ],
+      "dropIds": [
+        4912274
       ],
       "bid": null
     },
@@ -2651,6 +3609,12 @@
       "drops": [
         "Caleb Douglas"
       ],
+      "addIds": [
+        4429023
+      ],
+      "dropIds": [
+        4869645
+      ],
       "bid": null
     },
     {
@@ -2665,6 +3629,12 @@
       ],
       "drops": [
         "Kalif Raymond"
+      ],
+      "addIds": [
+        4036378
+      ],
+      "dropIds": [
+        2973405
       ],
       "bid": null
     },
@@ -2681,6 +3651,12 @@
       "drops": [
         "Harrison Butker"
       ],
+      "addIds": [
+        4689936
+      ],
+      "dropIds": [
+        3055899
+      ],
       "bid": null
     },
     {
@@ -2695,6 +3671,12 @@
       ],
       "drops": [
         "San Francisco 49ers D/ST"
+      ],
+      "addIds": [
+        -16003
+      ],
+      "dropIds": [
+        -16025
       ],
       "bid": null
     },
@@ -2711,6 +3693,12 @@
       "drops": [
         "Blake Corum"
       ],
+      "addIds": [
+        2578570
+      ],
+      "dropIds": [
+        4429096
+      ],
       "bid": null
     },
     {
@@ -2725,6 +3713,12 @@
       ],
       "drops": [
         "Indianapolis Colts D/ST"
+      ],
+      "addIds": [
+        -16004
+      ],
+      "dropIds": [
+        -16011
       ],
       "bid": null
     },
@@ -2741,6 +3735,12 @@
       "drops": [
         "Kyle Pitts Sr."
       ],
+      "addIds": [
+        4249087
+      ],
+      "dropIds": [
+        4360248
+      ],
       "bid": null
     },
     {
@@ -2756,6 +3756,12 @@
       "drops": [
         "Joe Mixon"
       ],
+      "addIds": [
+        4431545
+      ],
+      "dropIds": [
+        3116385
+      ],
       "bid": null
     },
     {
@@ -2769,6 +3775,10 @@
         "Jacksonville Jaguars D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16030
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2784,6 +3794,12 @@
       "drops": [
         "Green Bay Packers D/ST"
       ],
+      "addIds": [
+        -16011
+      ],
+      "dropIds": [
+        -16009
+      ],
       "bid": null
     },
     {
@@ -2797,6 +3813,10 @@
         "Sione Vaki"
       ],
       "drops": [],
+      "addIds": [
+        4912274
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2811,6 +3831,12 @@
       ],
       "drops": [
         "Cincinnati Bengals D/ST"
+      ],
+      "addIds": [
+        3116164
+      ],
+      "dropIds": [
+        -16004
       ],
       "bid": null
     },
@@ -2827,6 +3853,12 @@
       "drops": [
         "Dalton Schultz"
       ],
+      "addIds": [
+        4036133
+      ],
+      "dropIds": [
+        3117256
+      ],
       "bid": null
     },
     {
@@ -2842,6 +3874,12 @@
       "drops": [
         "Tank Bigsby"
       ],
+      "addIds": [
+        4635008
+      ],
+      "dropIds": [
+        4429013
+      ],
       "bid": null
     },
     {
@@ -2855,6 +3893,10 @@
         "Denzel Boston"
       ],
       "drops": [],
+      "addIds": [
+        4832800
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2870,6 +3912,12 @@
       "drops": [
         "AJ Dillon"
       ],
+      "addIds": [
+        3116385
+      ],
+      "dropIds": [
+        4239934
+      ],
       "bid": null
     },
     {
@@ -2883,6 +3931,10 @@
         "George Holani"
       ],
       "drops": [],
+      "addIds": [
+        4429835
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2896,6 +3948,10 @@
         "Kenyon Sadiq"
       ],
       "drops": [],
+      "addIds": [
+        5083315
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2911,6 +3967,12 @@
       "drops": [
         "Kansas City Chiefs D/ST"
       ],
+      "addIds": [
+        3054850
+      ],
+      "dropIds": [
+        -16012
+      ],
       "bid": null
     },
     {
@@ -2924,6 +3986,10 @@
         "AJ Dillon"
       ],
       "drops": [],
+      "addIds": [
+        4239934
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2938,6 +4004,12 @@
       ],
       "drops": [
         "Denzel Boston"
+      ],
+      "addIds": [
+        4373678
+      ],
+      "dropIds": [
+        4832800
       ],
       "bid": null
     },
@@ -2954,6 +4026,12 @@
       "drops": [
         "Carolina Panthers D/ST"
       ],
+      "addIds": [
+        -16009
+      ],
+      "dropIds": [
+        -16029
+      ],
       "bid": null
     },
     {
@@ -2967,6 +4045,10 @@
         "Buffalo Bills D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16002
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -2981,6 +4063,12 @@
       ],
       "drops": [
         "Pat Freiermuth"
+      ],
+      "addIds": [
+        2973405
+      ],
+      "dropIds": [
+        4361411
       ],
       "bid": null
     },
@@ -2997,6 +4085,12 @@
       "drops": [
         "Kaelon Black"
       ],
+      "addIds": [
+        3912547
+      ],
+      "dropIds": [
+        4696044
+      ],
       "bid": null
     },
     {
@@ -3012,6 +4106,12 @@
       "drops": [
         "Jake Bates"
       ],
+      "addIds": [
+        4571557
+      ],
+      "dropIds": [
+        4689936
+      ],
       "bid": null
     },
     {
@@ -3025,6 +4125,10 @@
         "Braelon Allen"
       ],
       "drops": [],
+      "addIds": [
+        4685247
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3039,6 +4143,12 @@
       ],
       "drops": [
         "Darren Waller"
+      ],
+      "addIds": [
+        4711533
+      ],
+      "dropIds": [
+        2576925
       ],
       "bid": null
     },
@@ -3055,6 +4165,12 @@
       "drops": [
         "Rashid Shaheed"
       ],
+      "addIds": [
+        3929645
+      ],
+      "dropIds": [
+        4032473
+      ],
       "bid": null
     },
     {
@@ -3068,6 +4184,10 @@
         "Tre Tucker"
       ],
       "drops": [],
+      "addIds": [
+        4428718
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3082,6 +4202,12 @@
       ],
       "drops": [
         "Jonah Coleman"
+      ],
+      "addIds": [
+        4887558
+      ],
+      "dropIds": [
+        4702555
       ],
       "bid": null
     },
@@ -3098,6 +4224,12 @@
       "drops": [
         "Quentin Johnston"
       ],
+      "addIds": [
+        3116406
+      ],
+      "dropIds": [
+        4429025
+      ],
       "bid": null
     },
     {
@@ -3111,6 +4243,10 @@
         "Trevor Lawrence"
       ],
       "drops": [],
+      "addIds": [
+        4360310
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3125,6 +4261,12 @@
       ],
       "drops": [
         "Eddy Pineiro"
+      ],
+      "addIds": [
+        3150744
+      ],
+      "dropIds": [
+        4034949
       ],
       "bid": null
     },
@@ -3141,6 +4283,12 @@
       "drops": [
         "Cameron Dicker"
       ],
+      "addIds": [
+        3055899
+      ],
+      "dropIds": [
+        4362081
+      ],
       "bid": null
     },
     {
@@ -3154,6 +4302,10 @@
         "Kyler Murray"
       ],
       "drops": [],
+      "addIds": [
+        3917315
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3167,6 +4319,10 @@
         "Cincinnati Bengals D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16004
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3181,6 +4337,12 @@
       ],
       "drops": [
         "Makai Lemon"
+      ],
+      "addIds": [
+        2576925
+      ],
+      "dropIds": [
+        4870795
       ],
       "bid": null
     },
@@ -3197,6 +4359,12 @@
       "drops": [
         "Alec Pierce"
       ],
+      "addIds": [
+        4429013
+      ],
+      "dropIds": [
+        4360078
+      ],
       "bid": null
     },
     {
@@ -3211,6 +4379,12 @@
       ],
       "drops": [
         "Los Angeles Chargers D/ST"
+      ],
+      "addIds": [
+        -16029
+      ],
+      "dropIds": [
+        -16024
       ],
       "bid": null
     },
@@ -3227,6 +4401,12 @@
       "drops": [
         "Chris Boswell"
       ],
+      "addIds": [
+        4360234
+      ],
+      "dropIds": [
+        17372
+      ],
       "bid": null
     },
     {
@@ -3242,6 +4422,12 @@
       "drops": [
         "MarShawn Lloyd"
       ],
+      "addIds": [
+        4688813
+      ],
+      "dropIds": [
+        4429023
+      ],
       "bid": null
     },
     {
@@ -3255,6 +4441,10 @@
         "Minnesota Vikings D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16016
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3269,6 +4459,12 @@
       ],
       "drops": [
         "Tampa Bay Buccaneers D/ST"
+      ],
+      "addIds": [
+        4702555
+      ],
+      "dropIds": [
+        -16027
       ],
       "bid": null
     },
@@ -3285,6 +4481,12 @@
       "drops": [
         "Devin Singletary"
       ],
+      "addIds": [
+        4360689
+      ],
+      "dropIds": [
+        4040761
+      ],
       "bid": null
     },
     {
@@ -3299,6 +4501,12 @@
       ],
       "drops": [
         "Kyler Murray"
+      ],
+      "addIds": [
+        4685720
+      ],
+      "dropIds": [
+        3917315
       ],
       "bid": null
     },
@@ -3315,6 +4523,12 @@
       "drops": [
         "Tyler Allgeier"
       ],
+      "addIds": [
+        4832800
+      ],
+      "dropIds": [
+        4373626
+      ],
       "bid": null
     },
     {
@@ -3329,6 +4543,12 @@
       ],
       "drops": [
         "Michael Mayer"
+      ],
+      "addIds": [
+        3117256
+      ],
+      "dropIds": [
+        4429086
       ],
       "bid": null
     },
@@ -3345,6 +4565,12 @@
       "drops": [
         "Malachi Fields"
       ],
+      "addIds": [
+        4360310
+      ],
+      "dropIds": [
+        4682648
+      ],
       "bid": null
     },
     {
@@ -3359,6 +4585,12 @@
       ],
       "drops": [
         "Keenan Allen"
+      ],
+      "addIds": [
+        -16012
+      ],
+      "dropIds": [
+        15818
       ],
       "bid": null
     },
@@ -3375,6 +4607,12 @@
       "drops": [
         "Jonah Coleman"
       ],
+      "addIds": [
+        4040761
+      ],
+      "dropIds": [
+        4702555
+      ],
       "bid": null
     },
     {
@@ -3389,6 +4627,12 @@
       ],
       "drops": [
         "De'Zhaun Stribling"
+      ],
+      "addIds": [
+        4361432
+      ],
+      "dropIds": [
+        4710714
       ],
       "bid": null
     },
@@ -3405,6 +4649,12 @@
       "drops": [
         "Tre Tucker"
       ],
+      "addIds": [
+        4362249
+      ],
+      "dropIds": [
+        4428718
+      ],
       "bid": null
     },
     {
@@ -3419,6 +4669,12 @@
       ],
       "drops": [
         "Jacksonville Jaguars D/ST"
+      ],
+      "addIds": [
+        -16025
+      ],
+      "dropIds": [
+        -16030
       ],
       "bid": null
     },
@@ -3435,6 +4691,12 @@
       "drops": [
         "Jayden Reed"
       ],
+      "addIds": [
+        4869645
+      ],
+      "dropIds": [
+        4362249
+      ],
       "bid": null
     },
     {
@@ -3449,6 +4711,12 @@
       ],
       "drops": [
         "Baker Mayfield"
+      ],
+      "addIds": [
+        -16027
+      ],
+      "dropIds": [
+        3052587
       ],
       "bid": null
     },
@@ -3465,6 +4733,12 @@
       "drops": [
         "Tyrone Tracy Jr."
       ],
+      "addIds": [
+        4569559
+      ],
+      "dropIds": [
+        4360516
+      ],
       "bid": null
     },
     {
@@ -3478,6 +4752,10 @@
         "Pat Freiermuth"
       ],
       "drops": [],
+      "addIds": [
+        4361411
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3492,6 +4770,12 @@
       ],
       "drops": [
         "Jacob Saylors"
+      ],
+      "addIds": [
+        4428850
+      ],
+      "dropIds": [
+        4383429
       ],
       "bid": null
     },
@@ -3508,6 +4792,12 @@
       "drops": [
         "Wan'Dale Robinson"
       ],
+      "addIds": [
+        4695883
+      ],
+      "dropIds": [
+        4569587
+      ],
       "bid": null
     },
     {
@@ -3522,6 +4812,12 @@
       ],
       "drops": [
         "Minnesota Vikings D/ST"
+      ],
+      "addIds": [
+        4373626
+      ],
+      "dropIds": [
+        -16016
       ],
       "bid": null
     },
@@ -3538,6 +4834,12 @@
       "drops": [
         "Trevor Lawrence"
       ],
+      "addIds": [
+        4682648
+      ],
+      "dropIds": [
+        4360310
+      ],
       "bid": null
     },
     {
@@ -3551,6 +4853,10 @@
         "Los Angeles Chargers D/ST"
       ],
       "drops": [],
+      "addIds": [
+        -16024
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3566,6 +4872,12 @@
       "drops": [
         "Detroit Lions D/ST"
       ],
+      "addIds": [
+        -16030
+      ],
+      "dropIds": [
+        -16008
+      ],
       "bid": null
     },
     {
@@ -3579,6 +4891,10 @@
         "Michael Mayer"
       ],
       "drops": [],
+      "addIds": [
+        4429086
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3592,6 +4908,10 @@
         "Jacob Saylors"
       ],
       "drops": [],
+      "addIds": [
+        4383429
+      ],
+      "dropIds": [],
       "bid": null
     },
     {
@@ -3605,6 +4925,10 @@
         "Baker Mayfield"
       ],
       "drops": [],
+      "addIds": [
+        3052587
+      ],
+      "dropIds": [],
       "bid": null
     }
   ]

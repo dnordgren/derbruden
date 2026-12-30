@@ -7,6 +7,7 @@ import { latestCompletedWeek } from './capture-rosters.mjs'
 import { extractGames } from './generate-records.js'
 import {
   computeWeekAvg,
+  efficiencyOf,
   findManagerWinsAdded,
   optimalLineup,
   PERFECT_EPS,
@@ -255,6 +256,7 @@ export function buildImpact({ season, league, weeks, starts, moves, unresolved, 
     if (win) win.playoffWins++
   }
 
+  const totals = new Map()
   let missingLineups = 0
   let ungraded = 0
   const scoreByKey = new Map()
@@ -285,6 +287,10 @@ export function buildImpact({ season, league, weeks, starts, moves, unresolved, 
         }
         scoreByKey.set(`${season}:${week}:${id}`, scored)
         weekRows.push({ ...scored, season, week, owner: row.owner })
+        const sum = totals.get(id) ?? { actual: 0, optimal: 0 }
+        sum.actual += scored.actual
+        sum.optimal += scored.optimal
+        totals.set(id, sum)
         if (scored.perfect) {
           row.perfect++
           row.lineup.push({ week, opponent: ownerOf(opponent), actual, oppScore, result: 'perfect' })
@@ -343,7 +349,9 @@ export function buildImpact({ season, league, weeks, starts, moves, unresolved, 
   ).length
   missingLineups += Math.max(0, expectedRegularGames - regular.length) * 2
   const complete = verified && !missingLineups && !unresolved && !ungraded && regular.length > 0
-  for (const r of rows.values()) {
+  for (const [id, r] of rows.entries()) {
+    const sum = totals.get(id)
+    r.efficiency = sum && sum.optimal > 0 ? efficiencyOf(sum.actual, sum.optimal) : null
     r.waiver = round(r.waiver)
     r.trade = round(r.trade)
     r.score = complete

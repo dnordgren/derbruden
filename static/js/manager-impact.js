@@ -14,6 +14,7 @@
   }
   const num = new Intl.NumberFormat(undefined, { maximumFractionDigits: 2 })
   const format = value => (value == null ? '—' : num.format(value))
+  const pct = value => (value == null ? '—' : `${(value * 100).toFixed(1)}%`)
   const signed = value => (value > 0 ? `+${format(value)}` : format(value))
   function node(tag, value, cls) {
     const e = document.createElement(tag)
@@ -97,6 +98,7 @@
     const season = Number(select.value)
     const award = awards.seasons?.[season]
     const rows = award?.rows ?? preview(season)
+    const sitByOwner = new Map((sit?.perSeason?.[season]?.rows ?? []).map(row => [row.owner, row]))
     const hasDraft = draft?.season === season && Array.isArray(draft.owners)
     const draftOwners = new Set(hasDraft ? draft.owners.map(row => row.owner) : [])
     const winners = award?.winners ?? []
@@ -149,7 +151,9 @@
               ? 'Qualified'
               : `Qualified · ${r.playoffWins} W`
             : 'Missed'
+      const efficiency = r.efficiency ?? sitByOwner.get(r.owner)?.efficiency ?? null
       for (const value of [
+        pct(efficiency),
         format(r.perfect),
         format(r.flips),
         format(r.avoidable),

@@ -1003,6 +1003,7 @@
               "starterPoints": 5
             }
           ],
+          "efficiency": 0.857,
           "score": 7.9
         },
         {
@@ -1584,6 +1585,7 @@
               "starterPoints": 0
             }
           ],
+          "efficiency": 0.803,
           "score": 7.06
         },
         {
@@ -2115,6 +2117,7 @@
               "starterPoints": 20.2
             }
           ],
+          "efficiency": 0.895,
           "score": 6.09
         },
         {
@@ -3006,6 +3009,7 @@
               "starterPoints": 0
             }
           ],
+          "efficiency": 0.858,
           "score": 5.12
         },
         {
@@ -3409,6 +3413,7 @@
               "starterPoints": 7.9
             }
           ],
+          "efficiency": 0.909,
           "score": 4.89
         },
         {
@@ -4541,6 +4546,7 @@
               "starterPoints": 0
             }
           ],
+          "efficiency": 0.877,
           "score": 4.16
         },
         {
@@ -5471,6 +5477,7 @@
               "starterPoints": 14
             }
           ],
+          "efficiency": 0.817,
           "score": 2.52
         },
         {
@@ -5874,6 +5881,7 @@
               "starterPoints": 5.1
             }
           ],
+          "efficiency": 0.843,
           "score": 1.99
         },
         {
@@ -6286,6 +6294,7 @@
               "starterPoints": 0
             }
           ],
+          "efficiency": 0.888,
           "score": 0.97
         },
         {
@@ -6993,6 +7002,7 @@
               "starterPoints": 0.8
             }
           ],
+          "efficiency": 0.88,
           "score": 0.05
         }
       ],

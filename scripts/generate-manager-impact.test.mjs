@@ -282,13 +282,16 @@ test('playoff bonuses apply only to the winners bracket, but a non-playoff manag
   const [first, second, ...rest] = result.rows
   assert.equal(result.finished, true)
   assert.deepEqual(result.winners, ['GM'])
+  assert.equal(first.efficiency, 1)
   assert.equal(first.perfect, 1)
   assert.equal(first.flips, 1)
   assert.equal(first.playoffs, false)
   assert.equal(first.score, 4.25)
   assert.equal(second.owner, 'AN')
+  assert.equal(second.efficiency, null)
   assert.equal(second.score, 3.5) // berth + championship win
   assert.equal(rest.find(r => r.owner === 'DM').avoidable, 1)
+  assert.equal(rest.find(r => r.owner === 'DM').efficiency, 0.778)
 })
 
 test('incomplete move or lineup coverage withholds scores and awards; unfinished brackets withhold only awards', () => {

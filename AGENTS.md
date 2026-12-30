@@ -360,7 +360,8 @@ id="owner-viz-data">`; `static/js/owner-charts.js` renders client-side
   (`scripts/generate-manager-of-the-year.mjs`) scores each season starting
   in 2026 and writes `static/data/manager-of-the-year.json` (excluded from
   immutable caching in `deploy-static`). Page lives at
-  `src/manager-of-the-year.html` (nav link in `src/partials/nav.html`),
+  `src/manager-of-the-year.html` (linked from `src/owners.html`,
+  `src/records.html`, and `src/sit-start.html`; no top-nav tab),
   rendered client-side by `static/js/manager-of-the-year.js` (bump `?v=N`
   when it changes). Methodology and review steps live in
   `docs/manager-of-the-year.md`.

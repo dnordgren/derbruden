@@ -808,6 +808,7 @@ function pageTemplate(content) {
       <img src="../static/img/league-logo.webp?v=1" alt="DB Logo" width="100" height="100">
       <h1>Sit/start efficiency</h1>
     </div>
+    <p class="section-note">See also: <a href="./manager-of-the-year.html">Manager of the Year</a> — combines perfect lineups, avoidable losses, roster moves, and playoff wins.</p>
     ${SITSTART_START}
 ${content}
 ${SITSTART_END}

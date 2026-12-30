@@ -233,6 +233,7 @@
             : 'Missed'
       const efficiency = r.efficiency ?? sitByOwner.get(r.owner)?.efficiency ?? null
       for (const value of [
+        format(r.score),
         pct(efficiency),
         format(r.perfect),
         format(r.flips),
@@ -242,7 +243,7 @@
       ]) {
         tr.append(node('td', value, 'number'))
       }
-      tr.append(node('td', playoffs), node('td', format(r.score), 'number'))
+      tr.append(node('td', playoffs))
       body.append(tr)
       const lines = r.lineup ?? []
       const moves = r.moves ?? []

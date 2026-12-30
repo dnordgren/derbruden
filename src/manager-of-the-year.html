@@ -4,10 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Manager of the Year | DerBruden</title>
-    <meta
-      name="description"
-      content="How Der Bruden managers changed their season through lineup decisions, waiver moves, and trades."
-    />
+    <meta name="description" content="Peak effort, silver medal. Congrats on caring the most." />
+    <meta property="og:title" content="Manager of the Year" />
+    <meta property="og:description" content="Peak effort, silver medal. Congrats on caring the most." />
+    <meta property="og:url" content="https://derbruden.com/manager-of-the-year.html" />
+    <meta property="og:image" content="https://derbruden.com/static/img/league-logo.webp?v=1" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Manager of the Year" />
+    <meta name="twitter:description" content="Peak effort, silver medal. Congrats on caring the most." />
+    <meta name="twitter:image" content="https://derbruden.com/static/img/league-logo.webp?v=1" />
     <!--#include file="partials/head-common.html" -->
     <style>
       .award-hero {
@@ -54,11 +60,21 @@
         cursor: pointer;
         font-weight: 700;
       }
+      .award-panel .move-group {
+        margin-top: 0.45rem;
+        margin-left: 0.75rem;
+      }
+      .award-panel .move-group > summary {
+        font-weight: 400;
+      }
+      .award-panel .move-group ul {
+        margin-block: 0.35rem 0.5rem;
+      }
       .award-panel .stats-table td:first-child {
         white-space: nowrap;
       }
     </style>
-    <script defer src="./static/js/manager-of-the-year.js?v=1"></script>
+    <script defer src="./static/js/manager-of-the-year.js?v=2"></script>
   </head>
   <body>
     <!--#include file="partials/site-header.html" -->
@@ -126,8 +142,8 @@
           </dd>
           <dt><strong>Season finish</strong></dt>
           <dd>
-            Reaching the championship bracket and winning games in it count toward the award. Consolation games don't
-            count.
+            Reaching the championship bracket and winning games in it count toward the award. Consolation, placement
+            (3rd/5th), and bye weeks don't count.
           </dd>
         </dl>
         <p class="section-note" id="moty-formula">

@@ -63,6 +63,86 @@
     return `Week ${r.week} · ${label}${opponent ? ` vs. ${opponent}` : ''} · ${format(r.actual)}–${format(r.oppScore)}${expected}`
   }
 
+  const round = value => Math.round(value * 100) / 100
+  const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`
+  function moveLabel(move) {
+    const incoming = move.incoming.join(', ') || 'No player'
+    const outgoing = move.outgoing.join(', ')
+    return outgoing ? `${incoming} in; ${outgoing} out` : `${incoming} in`
+  }
+  function groupMoves(moves) {
+    const byKey = new Map()
+    for (const row of moves) {
+      const key = `${row.kind}\0${row.incoming.join('\0')}\0${row.outgoing.join('\0')}`
+      let group = byKey.get(key)
+      if (!group) {
+        group = {
+          kind: row.kind,
+          incoming: row.incoming,
+          outgoing: row.outgoing,
+          net: 0,
+          starts: 0,
+          starterPoints: 0,
+          weeks: [],
+        }
+        byKey.set(key, group)
+      }
+      group.net = round(group.net + row.net)
+      group.starts += row.starts
+      group.starterPoints = round(group.starterPoints + row.starterPoints)
+      group.weeks.push(row)
+    }
+    for (const g of byKey.values()) g.weeks.sort((a, b) => a.week - b.week)
+    const all = [...byKey.values()]
+    const active = all
+      .filter(g => g.net !== 0 || g.starts > 0)
+      .sort((a, b) => Math.abs(b.net) - Math.abs(a.net) || a.weeks[0].week - b.weeks[0].week)
+    const zero = all.filter(g => g.net === 0 && g.starts === 0).sort((a, b) => a.weeks[0].week - b.weeks[0].week)
+    return { active, zero }
+  }
+  function renderMoves(moves) {
+    const frag = document.createDocumentFragment()
+    const { active, zero } = groupMoves(moves)
+    for (const g of active) {
+      const box = node('details', null, 'move-group')
+      const kind = g.kind === 'waiver' ? 'Waiver / free agent' : 'Trade'
+      const startsText = g.starts ? `${plural(g.starts, 'start')} for ${format(g.starterPoints)} points` : '0 starts'
+      box.append(
+        node(
+          'summary',
+          `${kind} · ${moveLabel(g)} · ${signed(g.net)} estimated points (${plural(g.weeks.length, 'week')}) · ${startsText}`
+        )
+      )
+      const list = node('ul')
+      for (const row of g.weeks) {
+        const wkStarts = row.starts
+          ? `${plural(row.starts, 'start')} for ${format(row.starterPoints)} points`
+          : '0 starts'
+        list.append(
+          node(
+            'li',
+            `Week ${row.week} · ${signed(row.net)} estimated points (${format(row.withMove)} vs. ${format(row.withoutMove)}) · ${wkStarts}`
+          )
+        )
+      }
+      box.append(list)
+      frag.append(box)
+    }
+    if (zero.length) {
+      const box = node('details', null, 'move-group')
+      box.append(node('summary', `${plural(zero.length, 'zero-impact bench move')} (0 estimated points, 0 starts)`))
+      const list = node('ul')
+      for (const g of zero) {
+        const kind = g.kind === 'waiver' ? 'Waiver / free agent' : 'Trade'
+        const wks = g.weeks.map(w => w.week).join(', ')
+        list.append(node('li', `${kind} · ${moveLabel(g)} · ${g.weeks.length === 1 ? 'Week' : 'Weeks'} ${wks}`))
+      }
+      box.append(list)
+      frag.append(box)
+    }
+    return frag
+  }
+
   function draftReceipt(owner) {
     const section = node('div')
     section.append(node('h3', 'Draft regret (not scored)'))
@@ -175,17 +255,7 @@
         detail.append(node('h3', 'Lineup calls'), list)
       }
       if (moves.length) {
-        const list = node('ul')
-        for (const row of moves) {
-          const who = `${row.incoming.join(', ') || 'No player'} in; ${row.outgoing.join(', ') || 'no player'} out`
-          list.append(
-            node(
-              'li',
-              `Week ${row.week} · ${row.kind === 'waiver' ? 'Waiver / free agent' : 'Trade'} · ${who} · ${signed(row.net)} estimated points (${format(row.withMove)} vs. ${format(row.withoutMove)}); ${row.starts} starts for ${format(row.starterPoints)} points`
-            )
-          )
-        }
-        detail.append(node('h3', 'Weekly roster replays'), list)
+        detail.append(node('h3', 'Roster move replays'), renderMoves(moves))
       }
       if (draftOwners.has(r.owner)) detail.append(draftReceipt(r.owner))
       details.append(detail)

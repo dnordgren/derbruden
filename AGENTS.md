@@ -354,6 +354,37 @@ id="owner-viz-data">`; `static/js/owner-charts.js` renders client-side
 - Tests: `node --test scripts/generate-sit-start.test.mjs scripts/generate-mwa.test.mjs`.
 - Manager Wins Added rides the same pass too: each decided week gets a league-average efficiency (total actual over total optimal across included owners, same per-team numbers as sit-start so bye/injured zeros match); expected = optimal x average. A win is stolen when expected trails the opponent's actual, a loss is avoidable when expected beats it (strict inequalities; ties neutral). MWA = stolen − avoidable, ranked descending. Results extend `sit-start.json` (`managerWinsAdded` key plus `stolen`/`avoidable`/`mwa` on season and career rows), render as a Manager Wins Added career table plus season selector on `src/sit-start.html`, and add Stolen/Avoidable/MWA columns to each owner-page sit/start section.
 
+## Manager of the Year
+
+- `make manager-of-the-year MOTY_ARGS="2026 --verified-ledgers"`
+  (`scripts/generate-manager-of-the-year.mjs`) scores each season starting
+  in 2026 and writes `static/data/manager-of-the-year.json` (excluded from
+  immutable caching in `deploy-static`). Page lives at
+  `src/manager-of-the-year.html` (nav link in `src/partials/nav.html`),
+  rendered client-side by `static/js/manager-of-the-year.js` (bump `?v=N`
+  when it changes). Methodology and review steps live in
+  `docs/manager-of-the-year.md`.
+- Auth: loads `scripts/.env` then repo-root `.env` fallback; needs BOTH
+  `ESPN_S2` and `SWID` because it queries `mTransactions2` for executed
+  `ROSTER` drop-only moves (which end acquisition stints without appearing
+  in `waivers.json`).
+- Scoring (`WEIGHTS`): `+0.25` per perfect regular-season lineup, `+1`
+  additional per perfect flip (perfect lineup that turned an expected loss
+  into a win), `-1` per avoidable loss, `+1` per `50` net roster points
+  from executed waivers and post-draft player trades (replayed newest-first
+  via optimal-lineup diff), `+2` for a championship-bracket berth, and
+  `+1.5` per `WINNERS_BRACKET` win. Everyone is eligible; consolation,
+  placement (3rd/5th), and bye weeks do not count. `Eff%` (`actual /
+  optimal`) is shown in the table alongside the scored signals; Draft
+  What-If "Draft regret" appears in Receipts when available and is not
+  scored.
+- ESPN quirks: `kona_player_info` omits `limit` (ESPN rejects `limit`
+  without a `sort`); outgoing pool players without an actual weekly split
+  score `0` (bye/DNP) only once the pool confirms actuals were returned
+  for that week. Withholds scores whenever ledgers are unverified or any
+  lineup/move/roster-week is missing or ungraded.
+- Tests: `node --test scripts/generate-manager-of-the-year.test.mjs`.
+
 ## Playoff race
 
 - `scripts/generate-playoff-race.mjs` fetches `view=mSettings` (for

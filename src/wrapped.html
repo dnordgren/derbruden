@@ -132,7 +132,7 @@
     .story-hud {
       position: relative;
       z-index: 15;
-      padding: calc(10px + env(safe-area-inset-top, 0px)) 14px 8px;
+      padding: calc(8px + env(safe-area-inset-top, 0px)) 14px 6px;
       background: linear-gradient(180deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 100%);
       flex-shrink: 0;
     }
@@ -141,13 +141,13 @@
       display: grid;
       grid-template-columns: repeat(12, 1fr);
       gap: 4px;
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
 
     .progress-seg {
       appearance: none;
       border: 0;
-      padding: 6px 0;
+      padding: 4px 0;
       background: transparent;
       cursor: pointer;
       display: flex;
@@ -177,19 +177,19 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 6px;
     }
 
     .hud-brand {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       min-width: 0;
     }
 
     .hud-brand img {
-      width: 26px;
-      height: 26px;
+      width: 24px;
+      height: 24px;
       border-radius: 50%;
       object-fit: cover;
       border: 1px solid rgba(255, 255, 255, 0.28);
@@ -197,26 +197,28 @@
     }
 
     .hud-title {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       color: rgba(255, 255, 255, 0.92);
       white-space: nowrap;
     }
 
     .hud-count {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       font-variant-numeric: tabular-nums;
-      color: rgba(255, 255, 255, 0.65);
-      margin-left: 2px;
+      color: rgba(255, 255, 255, 0.7);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .hud-actions {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
+      flex-shrink: 0;
     }
 
     .hud-btn {
@@ -224,19 +226,20 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 34px;
-      padding: 0 10px;
+      min-height: 32px;
+      padding: 0 9px;
       border-radius: 999px;
       border: 1px solid rgba(255, 255, 255, 0.22);
       background: rgba(0, 0, 0, 0.34);
       color: #f7f6f1;
       font-family: var(--font);
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       text-decoration: none;
       cursor: pointer;
+      white-space: nowrap;
     }
 
     .hud-btn:hover {
@@ -245,9 +248,9 @@
     }
 
     .hud-btn--close {
-      width: 34px;
+      width: 32px;
       padding: 0;
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       line-height: 1;
     }
 
@@ -263,13 +266,22 @@
     .story-slide {
       display: flex;
       flex-direction: column;
-      justify-content: center;
+      justify-content: flex-start;
       flex: 1;
       min-height: 0;
       overflow-y: auto;
       -webkit-overflow-scrolling: touch;
-      padding: 8px 20px 16px;
-      gap: 14px;
+      padding: 4px 18px 10px;
+      gap: 9px;
+    }
+
+    /* Safe vertical centering: centers when content fits, never clips top/bottom on small viewports */
+    .story-slide > :first-child {
+      margin-top: auto;
+    }
+
+    .story-slide > :last-child {
+      margin-bottom: auto;
     }
 
     .js-enabled .story-slide {
@@ -357,22 +369,24 @@
       align-items: center;
       gap: 6px;
       width: fit-content;
-      padding: 4px 10px;
+      padding: 3px 10px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.12);
       border: 1px solid rgba(255, 255, 255, 0.18);
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.11em;
       color: #f5c542;
       margin: 0;
     }
 
     .card-title {
-      font-size: clamp(1.75rem, 6.8vw, 2.35rem);
+      border-top: 0;
+      padding-top: 0;
+      font-size: clamp(1.38rem, 5.6vw, 2rem);
       font-weight: 900;
-      line-height: 1.04;
+      line-height: 1.06;
       letter-spacing: -0.02em;
       text-transform: uppercase;
       margin: 0;
@@ -381,8 +395,8 @@
 
     .card-sub {
       margin: 0;
-      font-size: 0.96rem;
-      line-height: 1.48;
+      font-size: 0.87rem;
+      line-height: 1.4;
       color: rgba(247, 246, 241, 0.88);
     }
 
@@ -394,16 +408,16 @@
       display: flex;
       flex-direction: column;
       gap: 2px;
-      padding: 14px 16px;
-      border-radius: 16px;
+      padding: 10px 13px;
+      border-radius: 14px;
       background: rgba(0, 0, 0, 0.3);
       border: 1px solid rgba(255, 255, 255, 0.14);
     }
 
     .hero-stat-num {
-      font-size: clamp(2.4rem, 10vw, 3.25rem);
+      font-size: clamp(1.9rem, 8.2vw, 2.75rem);
       font-weight: 900;
-      line-height: 0.98;
+      line-height: 1;
       letter-spacing: -0.03em;
       font-variant-numeric: tabular-nums;
       color: #f5c542;
@@ -418,10 +432,10 @@
     }
 
     .hero-stat-label {
-      font-size: 0.82rem;
+      font-size: 0.74rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.07em;
       color: rgba(255, 255, 255, 0.78);
     }
 
@@ -429,12 +443,12 @@
     .owner-chip {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .owner-avatar {
-      width: 52px;
-      height: 52px;
+      width: 42px;
+      height: 42px;
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid rgba(245, 197, 66, 0.75);
@@ -443,19 +457,19 @@
     }
 
     .owner-avatar--sm {
-      width: 36px;
-      height: 36px;
+      width: 32px;
+      height: 32px;
     }
 
     .owner-chip-name {
-      font-size: 1.05rem;
+      font-size: 0.96rem;
       font-weight: 900;
       line-height: 1.15;
       color: #ffffff;
     }
 
     .owner-chip-meta {
-      font-size: 0.8rem;
+      font-size: 0.75rem;
       color: rgba(255, 255, 255, 0.72);
     }
 
@@ -571,16 +585,16 @@
     /* Comparison bars */
     .bar-block {
       display: grid;
-      gap: 8px;
-      padding: 12px 14px;
-      border-radius: 14px;
+      gap: 6px;
+      padding: 10px 12px;
+      border-radius: 13px;
       background: rgba(0, 0, 0, 0.3);
       border: 1px solid rgba(255, 255, 255, 0.13);
     }
 
     .bar-row {
       display: grid;
-      gap: 4px;
+      gap: 3px;
     }
 
     .bar-row-head {
@@ -588,17 +602,18 @@
       justify-content: space-between;
       align-items: baseline;
       gap: 8px;
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       font-weight: 800;
     }
 
     .bar-row-head span:last-child {
       font-variant-numeric: tabular-nums;
       color: #f5c542;
+      white-space: nowrap;
     }
 
     .bar-track {
-      height: 10px;
+      height: 8px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.12);
       overflow: hidden;
@@ -626,12 +641,12 @@
     .staircase {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
+      gap: 6px;
     }
 
     .stair-step {
-      padding: 10px 8px;
-      border-radius: 14px;
+      padding: 7px 6px;
+      border-radius: 12px;
       text-align: center;
       background: rgba(0, 0, 0, 0.3);
       border: 1px solid rgba(255, 255, 255, 0.14);
@@ -643,19 +658,19 @@
     }
 
     .stair-year {
-      font-size: 0.7rem;
+      font-size: 0.66rem;
       font-weight: 800;
       letter-spacing: 0.08em;
       color: rgba(255, 255, 255, 0.7);
     }
 
     .stair-icon {
-      font-size: 1.4rem;
-      margin: 2px 0;
+      font-size: 1.2rem;
+      margin: 1px 0;
     }
 
     .stair-label {
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 800;
       color: #ffffff;
     }
@@ -749,16 +764,16 @@
     /* Stacked story list */
     .mini-cards {
       display: grid;
-      gap: 8px;
+      gap: 6px;
     }
 
     .mini-card {
-      padding: 10px 12px;
-      border-radius: 13px;
+      padding: 8px 10px;
+      border-radius: 12px;
       background: rgba(0, 0, 0, 0.3);
       border: 1px solid rgba(255, 255, 255, 0.13);
-      font-size: 0.84rem;
-      line-height: 1.38;
+      font-size: 0.79rem;
+      line-height: 1.32;
       color: rgba(255, 255, 255, 0.88);
     }
 
@@ -771,15 +786,15 @@
     }
 
     .mini-card-head strong {
-      font-size: 0.86rem;
+      font-size: 0.82rem;
       color: #ffffff;
     }
 
     .mini-card-badge {
-      font-size: 0.7rem;
+      font-size: 0.67rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: #f5c542;
       white-space: nowrap;
     }
@@ -787,19 +802,19 @@
     /* Ship of Theseus compact bars */
     .churn-list {
       display: grid;
-      gap: 5px;
-      padding: 10px 12px;
-      border-radius: 14px;
+      gap: 4px;
+      padding: 8px 10px;
+      border-radius: 13px;
       background: rgba(0, 0, 0, 0.3);
       border: 1px solid rgba(255, 255, 255, 0.13);
     }
 
     .churn-row {
       display: grid;
-      grid-template-columns: 30px 1fr auto;
+      grid-template-columns: 28px 1fr auto;
       align-items: center;
       gap: 8px;
-      font-size: 0.76rem;
+      font-size: 0.72rem;
       font-variant-numeric: tabular-nums;
     }
 
@@ -816,58 +831,58 @@
     .dundies-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 6px;
+      gap: 5px;
     }
 
     .dundy {
-      padding: 8px 9px;
-      border-radius: 11px;
+      padding: 6px 8px;
+      border-radius: 10px;
       background: rgba(0, 0, 0, 0.3);
       border: 1px solid rgba(255, 255, 255, 0.13);
     }
 
     .dundy-owner {
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       font-weight: 900;
       letter-spacing: 0.06em;
       color: #f5c542;
     }
 
     .dundy-title {
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 800;
       color: #ffffff;
-      line-height: 1.2;
+      line-height: 1.18;
       margin-top: 1px;
     }
 
     .dundy-note {
-      font-size: 0.68rem;
+      font-size: 0.64rem;
       color: rgba(255, 255, 255, 0.72);
-      line-height: 1.25;
-      margin-top: 2px;
+      line-height: 1.22;
+      margin-top: 1px;
     }
 
     /* CTAs inside slides */
     .slide-cta-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 2px;
+      gap: 7px;
+      margin-top: 0;
     }
 
     .slide-cta {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 44px;
-      padding: 0 16px;
-      border-radius: 12px;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 11px;
       border: 0;
       background: #f5c542;
       color: #111612 !important;
       font-family: var(--font);
-      font-size: 0.84rem;
+      font-size: 0.78rem;
       font-weight: 900;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -892,12 +907,12 @@
 
     .callout-note {
       margin: 0;
-      padding: 9px 12px;
-      border-radius: 12px;
+      padding: 7px 10px;
+      border-radius: 11px;
       background: rgba(245, 197, 66, 0.14);
       border-left: 3px solid #f5c542;
-      font-size: 0.8rem;
-      line-height: 1.4;
+      font-size: 0.76rem;
+      line-height: 1.35;
       color: rgba(255, 255, 255, 0.92);
     }
 
@@ -905,29 +920,32 @@
     .story-dock {
       position: relative;
       z-index: 15;
+      margin-top: 0;
+      border-top: 0;
       display: grid;
-      grid-template-columns: 1fr auto 1fr;
+      grid-template-columns: 1fr minmax(0, auto) 1fr;
       align-items: center;
       gap: 8px;
-      padding: 10px 14px calc(12px + env(safe-area-inset-bottom, 0px));
+      padding: 8px 14px calc(10px + env(safe-area-inset-bottom, 0px));
       background: linear-gradient(0deg, rgba(0, 0, 0, 0.56) 0%, rgba(0, 0, 0, 0) 100%);
       flex-shrink: 0;
     }
 
     .dock-btn {
       appearance: none;
-      min-height: 44px;
-      padding: 0 14px;
-      border-radius: 12px;
+      min-height: 40px;
+      padding: 0 12px;
+      border-radius: 11px;
       border: 1px solid rgba(255, 255, 255, 0.2);
       background: rgba(0, 0, 0, 0.36);
       color: #ffffff;
       font-family: var(--font);
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       cursor: pointer;
+      white-space: nowrap;
     }
 
     .dock-btn--next {
@@ -941,13 +959,15 @@
     }
 
     .dock-hint {
-      font-size: 0.7rem;
+      font-size: 0.66rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: rgba(255, 255, 255, 0.6);
+      letter-spacing: 0.07em;
+      color: rgba(255, 255, 255, 0.65);
       text-align: center;
       white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     /* Toast */

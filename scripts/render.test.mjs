@@ -384,6 +384,49 @@ test('drafts.html links to draft-what-if.html from the 2026 draft section', asyn
   }
 })
 
+test('wrapped.html renders 12 stories, bump chart, and navigation', async () => {
+  const { dom, doc, errors } = await render(buildDir, 'wrapped.html')
+  try {
+    assert.deepEqual(errors, [])
+    assert.equal(doc.querySelectorAll('.story-slide').length, 12)
+    assert.equal(doc.querySelectorAll('#progress-bar .progress-seg').length, 12)
+    assert.equal(doc.querySelectorAll('#index-list .index-item-btn').length, 12)
+    assert.equal(doc.getElementById('slide-counter').textContent, '1 / 12')
+    assert.equal(doc.querySelectorAll('#bump-chart path').length, 10)
+    assert.doesNotMatch(doc.body.textContent, /\b2\s*am\b/i)
+
+    // Advance via Next button
+    doc.getElementById('btn-next').click()
+    assert.equal(doc.getElementById('slide-counter').textContent, '2 / 12')
+    assert.equal(doc.querySelector('.story-stage').dataset.theme, 'repeat')
+
+    // Jump to bump chart slide (slide 6) via progress bar and isolate CR
+    doc.querySelectorAll('#progress-bar .progress-seg')[5].click()
+    assert.equal(doc.getElementById('slide-counter').textContent, '6 / 12')
+    const crPill = doc.querySelector('#bump-pills button[data-owner="CR"]')
+    assert.ok(crPill, 'missing CR bump chart pill')
+    crPill.click()
+    assert.match(doc.getElementById('bump-caption').textContent, /CR: #10/)
+  } finally {
+    dom.window.close()
+  }
+})
+
+test('index.html shows the Season Wrapped banner above main content', async () => {
+  const { dom, doc, errors } = await render(buildDir, 'index.html')
+  try {
+    assert.deepEqual(errors, [])
+    const wrapped = doc.querySelector('.wrapped-banner')
+    const main = doc.getElementById('main')
+    assert.ok(wrapped, 'missing .wrapped-banner on index.html')
+    assert.ok(main, 'missing #main on index.html')
+    assert.ok(wrapped.querySelector('a[href="./wrapped.html"]'), 'wrapped banner must link to ./wrapped.html')
+    assert.equal(wrapped.compareDocumentPosition(main) & dom.window.Node.DOCUMENT_POSITION_FOLLOWING, 4)
+  } finally {
+    dom.window.close()
+  }
+})
+
 test('every page builds and runs without console errors', async () => {
   for (const page of listPages()) {
     const { dom, errors } = await render(buildDir, page)

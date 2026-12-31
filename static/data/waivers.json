@@ -1,7 +1,7 @@
 {
   "leagueId": "794521",
   "season": 2026,
-  "updated": "2026-12-30T18:52:04.746Z",
+  "updated": "2026-12-31T20:43:36.882Z",
   "order": [
     {
       "rank": 1,
@@ -28,8 +28,8 @@
       "teamId": 8,
       "owner": "DN",
       "name": "Washington Redskins",
-      "wins": 7,
-      "losses": 6,
+      "wins": 6,
+      "losses": 7,
       "ties": 0,
       "moves": 31
     },
@@ -38,8 +38,8 @@
       "teamId": 4,
       "owner": "AN",
       "name": "El Fusilado",
-      "wins": 4,
-      "losses": 9,
+      "wins": 5,
+      "losses": 8,
       "ties": 0,
       "moves": 23
     },
@@ -78,8 +78,8 @@
       "teamId": 10,
       "owner": "ZS",
       "name": "Tomato Toes",
-      "wins": 4,
-      "losses": 9,
+      "wins": 3,
+      "losses": 10,
       "ties": 0,
       "moves": 31
     },
@@ -98,8 +98,8 @@
       "teamId": 7,
       "owner": "CR",
       "name": "Apes Together Strong",
-      "wins": 10,
-      "losses": 3,
+      "wins": 11,
+      "losses": 2,
       "ties": 0,
       "moves": 17
     }

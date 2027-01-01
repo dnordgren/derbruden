@@ -6,7 +6,7 @@ Guidance for AI coding agents working in this repo.
 
 DerBruden.com. Static fantasy football league site for the Der Bruden
 ESPN league (id 794521). Plain HTML in `src/`, assets in `static/`.
-Deploys to S3 + CloudFront with `make deploy` (profile `derbruden`).
+Deploys to S3 + CloudFront with `make deploy` (profile `static-sites`).
 No framework; shared page chunks are inlined at build time by
 `scripts/build.mjs` into git-ignored `pub/`.
 
@@ -48,7 +48,7 @@ No framework; shared page chunks are inlined at build time by
 - `make playoff` — regenerate `src/playoff-race.html` and
   `static/data/playoff-race.json` (playoff clinch/elimination scenarios)
   from the ESPN API. See "Playoff race" below.
-- `AWS_PROFILE=derbruden make deploy` — S3 sync + CloudFront invalidation.
+- `AWS_PROFILE=static-sites make deploy` — S3 sync + CloudFront invalidation.
   The apt `aws` binary is broken on the dev machine (old pyOpenSSL clash).
   `~/.zshenv` pins PATH to the working `~/.venvs/awscli` install, so fresh
   shells just work. If a stale session resolves `/usr/bin/aws`, run
@@ -98,7 +98,7 @@ No framework; shared page chunks are inlined at build time by
   report and `generate-analytics.mjs`. Do not classify on UA alone:
   scanners spoof browser UAs, and a UA-only rule counted a 608-request
   credential scan as human visitors in Nov 2026.
-- Enabling CloudFront logging needs admin creds; `derbruden-deploy` cannot do
+- Enabling CloudFront logging needs admin creds; `static-sites` cannot do
   it (`cloudfront:GetDistribution`, `s3:GetBucketLogging`, and every IAM and
   DynamoDB call return AccessDenied on that user).
 - Three settings must all be on or the cookie silently no-ops: output format
@@ -596,7 +596,7 @@ convenience; when in doubt, stop and ask.
   `gh` is already authenticated as dnordgren. Then stop and wait.
 - Never merge a PR without Derek's explicit instruction. He reviews every PR.
 - Never run `make deploy` without explicit instruction. Merging does not
-  deploy; site deploys are manual (`AWS_PROFILE=derbruden make deploy`).
+  deploy; site deploys are manual (`AWS_PROFILE=static-sites make deploy`).
 - No git identity is configured on the dev machine. Before committing, set it
   in the worktree:
   `git config user.name "Derek Nordgren"`

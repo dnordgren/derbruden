@@ -3,13 +3,14 @@
 BUCKET = derbruden.com
 DISTRIBUTION_ID = E3CDWEEK40CKI2
 
-# Local deploys use the static-sites IAM profile (see ~/.aws/credentials).
+# Local deploys use the shared static-sites IAM profile ([static-sites] in
+# ~/.aws/credentials); see README "Run Deploy".
 # Override on the command line if needed: make deploy AWS_PROFILE=other.
 # GitHub Actions runners have no named profiles — credentials arrive as
 # env vars via configure-aws-credentials — so only default the profile
 # outside Actions, or every aws call fails with "profile could not be found".
 ifeq ($(GITHUB_ACTIONS),)
-export AWS_PROFILE ?= static-site
+export AWS_PROFILE ?= static-sites
 endif
 export AWS_REGION ?= us-east-1
 

@@ -1,4 +1,6 @@
-# Deploy IAM user used locally (AWS_PROFILE=derbruden-deploy) and in GitHub Actions.
+# Legacy per-site deploy IAM user. Local deploys now use the shared
+# static-sites profile (AWS_PROFILE=static-sites); this user remains for
+# GitHub Actions secrets and least-privilege reference.
 # Access keys are intentionally NOT managed in Terraform so existing deploy secrets
 # stay undisturbed and never enter Terraform state.
 

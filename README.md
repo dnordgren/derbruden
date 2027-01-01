@@ -316,12 +316,12 @@ Notes:
 Regenerate and publish in one pass:
 
 ```sh
-make power && AWS_PROFILE=derbruden make deploy
+make power && AWS_PROFILE=static-sites make deploy
 ```
 
 Run after the Monday night game settles. The deploy profile lives in
-`~/.aws`. If the system `aws` binary is broken (Ubuntu apt v1 often is),
-use the local install:
+`~/.aws` under the shared `static-sites` IAM profile. If the system `aws`
+binary is broken (Ubuntu apt v1 often is), use the local install:
 
 ```sh
 export PATH="$HOME/.venvs/awscli/bin:$PATH"
@@ -363,7 +363,7 @@ unfurls into a card with the league logo.
 ### Run Deploy
 
 ```sh
-AWS_PROFILE=derbruden make deploy
+AWS_PROFILE=static-sites make deploy
 ```
 
 This:
@@ -464,8 +464,8 @@ Tests: `node --test scripts/analytics.test.mjs scripts/analytics-cookie.test.mjs
 
 ### One-time AWS setup (needs admin creds)
 
-`derbruden-deploy` only holds S3 object writes and CloudFront invalidation, so
-this part is console or admin work:
+The `static-sites` IAM profile only holds S3 object writes and CloudFront
+invalidation, so this part is console or admin work:
 
 1. Create a private S3 bucket for logs, block all public access.
 2. CloudFront > distribution `E3CDWEEK40CKI2` > Logging > Add > Amazon S3,
@@ -480,7 +480,7 @@ this part is console or admin work:
    always `-` and the report shows zero client ids while looking otherwise
    healthy.
 6. Set a 90-day lifecycle rule on the bucket.
-7. To read the reports, grant `derbruden-deploy` (or your own credential)
+7. To read the reports, grant `static-sites` (or your own credential)
    `s3:ListBucket` and `s3:GetObject` on that bucket.
 
 Steps 3 to 5 are the ones that get skipped, and each fails silently: the

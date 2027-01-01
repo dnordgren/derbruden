@@ -6,7 +6,7 @@ Defines all AWS infrastructure for **DerBruden.com** (account `354450307824`, re
 - **CloudFront** (`cloudfront.tf`): Distribution `E3CDWEEK40CKI2` (`derbruden.com`, `www.derbruden.com`), AWS `Managed-CachingOptimized` cache policy, read-only reference to existing `originMutation:1` Lambda@Edge, and existing legacy v1 logging config (which keeps `IncludeCookies = true` enabled distribution-wide).
 - **DNS & TLS** (`dns.tf`): Route 53 hosted zone (`Z067903716YSP4PCFII5B`), apex `A` alias, `www` `CNAME`, active ACM certificate (`derbruden.com` + `www.derbruden.com`), and DNS validation records.
 - **Analytics** (`analytics.tf`): Private S3 log bucket (`derbruden-logs`, 90-day lifecycle expiration, public access blocked) and CloudFront Standard Logging v2 JSON delivery (`cs(Cookie)` included) for `scripts/analytics.mjs`.
-- **IAM** (`iam.tf`): `derbruden-deploy` user and least-privilege policy covering site deploys, CloudFront invalidations, and read-only access to `derbruden-logs` for `make logs`. Access keys are intentionally left outside Terraform state.
+- **IAM** (`iam.tf`): `derbruden-deploy` IAM user (legacy per-site identity; local deploys now use the shared `static-sites` profile) and least-privilege policy covering site deploys, CloudFront invalidations, and read-only access to `derbruden-logs` for `make logs`. Access keys are intentionally left outside Terraform state.
 - **Remote State** (`backend.tf`, `bootstrap/`): Self-hosted in `s3://derbruden-terraform-state` with **native S3 lockfiles** (`use_lockfile = true`, Terraform `>= 1.11`) — no DynamoDB table required.
   - Main stack state: `prod/terraform.tfstate`
   - Bootstrap state: `bootstrap/terraform.tfstate`
@@ -14,7 +14,7 @@ Defines all AWS infrastructure for **DerBruden.com** (account `354450307824`, re
 ## Prerequisites
 
 - **Terraform CLI `>= 1.11`** (required for GA S3 native state locking; validated with `1.17.2`).
-- **Admin AWS credentials** (e.g., `AWS_PROFILE=<admin-profile>`). The `derbruden-deploy` IAM user only holds site S3 writes, CloudFront invalidations, and read-only access to `derbruden-logs` — it cannot run Terraform.
+- **Admin AWS credentials** (e.g., `AWS_PROFILE=<admin-profile>`). Neither `static-sites` nor the legacy `derbruden-deploy` IAM user can run Terraform — both only hold site S3 writes, CloudFront invalidations, and read-only access to `derbruden-logs`.
 
 ## Day-2 usage
 
@@ -46,10 +46,10 @@ Once verified, you can delete the leftover local `terraform/bootstrap/terraform.
 
 ## Analytics logs
 
-CloudFront continuously delivers gzipped NDJSON logs to `derbruden-logs` (and S3 automatically expires them after 90 days). Pull and summarize anytime using the `derbruden` deploy profile:
+CloudFront continuously delivers gzipped NDJSON logs to `derbruden-logs` (and S3 automatically expires them after 90 days). Pull and summarize anytime using the shared `static-sites` profile:
 
 ```sh
-AWS_PROFILE=derbruden make logs CLOUDFRONT_LOG_BUCKET=s3://derbruden-logs/AWSLogs/354450307824/CloudFront/
+AWS_PROFILE=static-sites make logs CLOUDFRONT_LOG_BUCKET=s3://derbruden-logs/AWSLogs/354450307824/CloudFront/
 make analytics
 ```
 

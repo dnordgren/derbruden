@@ -3,7 +3,7 @@
 BUCKET = derbruden.com
 DISTRIBUTION_ID = E3CDWEEK40CKI2
 
-# Local deploys use the derbruden-deploy IAM profile (see ~/.aws/credentials).
+# Local deploys use the static-sites IAM profile (see ~/.aws/credentials).
 # Override on the command line if needed: make deploy AWS_PROFILE=other.
 # GitHub Actions runners have no named profiles — credentials arrive as
 # env vars via configure-aws-credentials — so only default the profile

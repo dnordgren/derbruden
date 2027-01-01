@@ -9,7 +9,7 @@ DISTRIBUTION_ID = E3CDWEEK40CKI2
 # env vars via configure-aws-credentials — so only default the profile
 # outside Actions, or every aws call fails with "profile could not be found".
 ifeq ($(GITHUB_ACTIONS),)
-export AWS_PROFILE ?= derbruden-deploy
+export AWS_PROFILE ?= static-site
 endif
 export AWS_REGION ?= us-east-1
 
